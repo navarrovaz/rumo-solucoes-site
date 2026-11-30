@@ -55,6 +55,12 @@
   --text-h1--letter-spacing: -0.035em;
   --text-h1--font-weight: 600;
 
+  /* Título de hero em linha larga (v0.8.9, E44): duas linhas, a primeira de ponta a ponta do grid de 1440px */
+  --text-hero-wide: clamp(2.25rem, 4.1vw, 3.75rem);
+  --text-hero-wide--line-height: 1.04;
+  --text-hero-wide--letter-spacing: -0.035em;
+  --text-hero-wide--font-weight: 600;
+
   --text-h2: clamp(2rem, 3.4vw, 3rem);
   --text-h2--line-height: 1.08;
   --text-h2--letter-spacing: -0.03em;
@@ -267,6 +273,27 @@
   --rd-nova: #4C6CBB;
   --rd-texto: #212429;
   --rd-meta: #636E7C;
+
+  /* Demonstrações interativas e selos de segmentos da página Softwares e Aplicativos (seção 2.12, v0.8.10) */
+  --dm-surface: #F8FAFC;
+  --dm-surface-alt: #EEF2F6;
+  --dm-border: #E2E8F0;
+  --dm-line: #CBD5E1;
+  --dm-muted: #64748B;
+  --dm-ink: #1E293B;
+  --dm-ink-strong: #0F172A;
+  --dm-blue: #0A77D6;
+  --dm-blue-soft: #DBEAFE;
+  --dm-indigo: #6366F1;
+  --dm-teal: #14B8A6;
+  --dm-green: #10B981;
+  --dm-green-soft: #DCFCE7;
+  --dm-purple: #820AD1;
+  --dm-purple-soft: #F3E8FF;
+  --dm-rose: #E11D48;
+  --dm-rose-soft: #FFE4E6;
+  --dm-amber: #F59E0B;
+  --dm-amber-soft: #FEF3C7;
 }
 
 /* ============ WORDMARK EM VIDRO (guia, seção 2.8). Uso restrito à S19 (.vb) ============ */
