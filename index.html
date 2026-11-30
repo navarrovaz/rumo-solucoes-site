@@ -296,7 +296,7 @@ p{margin:0}
 .vb-cols{display:grid;grid-template-columns:1fr calc(var(--wordmark-size) + 96px) 1fr;margin-top:96px}
 .vb-col{grid-column:1;display:flex;flex-direction:column;gap:40px}
 .vb-col-r{grid-column:3;padding-top:320px}
-.vb-card{position:relative;aspect-ratio:3 / 4;perspective:1600px}
+.vb-card{position:relative;aspect-ratio:3 / 4;perspective:1600px;cursor:pointer}
 .vb-flip{position:absolute;inset:0;transform-style:preserve-3d;transition:transform var(--dur-slow) var(--ease-in-out)}
 .vb-card.virado .vb-flip{transform:rotateY(180deg)}
 @media (hover:hover) and (pointer:fine){ .vb-card:hover .vb-flip{transform:rotateY(180deg)} }
@@ -402,7 +402,7 @@ p{margin:0}
 .stack .track .set{gap:0;padding-right:0}
 .stack .tech{height:88px;padding:0 44px;box-shadow:inset -1px 0 0 rgba(255,255,255,.1)}
 .marquee{position:relative;overflow:hidden;margin-top:28px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
-.track{display:flex;width:max-content;animation:marquee 56s linear infinite}
+.track{display:flex;width:max-content;animation:marquee 36s linear infinite}
 .track .set{display:flex;align-items:center;gap:72px;padding-right:72px}
 .marquee:hover .track{animation-play-state:paused}
 .tech{display:inline-flex;align-items:center;gap:14px;color:var(--fg-subtle);font-size:20px;font-weight:500;letter-spacing:-.015em;white-space:nowrap;transition:color .2s var(--ease-out)}
@@ -681,7 +681,7 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding-block:96px 40px}
       <span class="line-mask"><span class="azul">Seu time de TI,</span></span>
       <span class="line-mask"><span class="tone">sem complicações.</span></span>
     </h1>
-    <p class="lead rv-h">Você diz o que precisa, e a Rumo entrega: <span class="grifo">terceirização de profissionais</span>, <span class="grifo">desenvolvimento de software e aplicativos</span>, <span class="grifo">soluções com IA</span> e <span class="grifo">suporte de infraestrutura</span>, com a equipe no tamanho que você quiser.</p>
+    <p class="lead rv-h">Você diz o que precisa, e a Rumo entrega: <span class="grifo">terceirização de profissionais</span>, <span class="grifo">desenvolvimento de software e aplicativos</span>, <span class="grifo">soluções com IA</span> e <span class="grifo">suporte de infraestrutura</span>, tudo sob medida para a sua operação.</p>
     <div class="hero-acts rv-h"><a class="btn btn-primary btn-luz lg" href="contato/">Falar com um especialista <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="btn btn-secondary lg" href="#historia">Conheça a nossa história</a></div>
   </div>
   <div class="hud hud-scroll" aria-hidden="true"><i></i>01 / 06 · role para explorar</div>
@@ -723,12 +723,12 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding-block:96px 40px}
     <div class="wrap">
       <div class="vb-fhd">
         <span class="vb-pill2 micro">Serviços</span>
-        <h3 class="h2">Cinco frentes.<br><span class="tone azul">Uma parceira para a operação inteira.</span></h3>
+        <h3 class="h2">Cinco frentes.<br><span class="tone azul">Uma parceira completa.</span></h3>
         <p class="lead">Especialistas qualificados, infraestrutura confiável e continuidade operacional, com a mesma Rumo do primeiro contato à sustentação.</p>
       </div>
       <div class="vb-cols">
         <div class="vb-col">
-          <article class="vb-card" id="outsourcing" aria-labelledby="vbc-outsourcing">
+          <article class="vb-card" id="outsourcing" aria-labelledby="vbc-outsourcing" data-href="servicos/terceirizacao/">
             <div class="vb-flip">
               <div class="vb-face vb-front"><span class="vb-giro" aria-hidden="true"></span>
                 <img src="assets/servicos/outsourcing.webp" alt="" width="720" height="960" loading="lazy" decoding="async">
@@ -743,11 +743,11 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding-block:96px 40px}
                 <p class="h4 vb-back-t">Outsourcing de TI</p>
                 <p>Profissionais e squads de tecnologia alocados com corresponsabilidade operacional, sem vínculo trabalhista com a sua empresa.</p>
                 <ul class="vb-list"><li>Alocação individual em equipes existentes</li><li>Squads ágeis multidisciplinares</li><li>Hunting, onboarding e acompanhamento contínuo</li><li>Remoto, presencial ou híbrido</li></ul>
-                <div class="vb-back-ft"><a class="btn btn-primary lg" href="contato/">Contatar <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><button class="vb-turn vb-volta" type="button">Voltar</button></div>
+                <div class="vb-back-ft"><a class="btn btn-primary lg" href="servicos/terceirizacao/">Saber mais <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><button class="vb-turn vb-volta" type="button">Voltar</button></div>
               </div>
             </div>
           </article>
-          <article class="vb-card" id="software" aria-labelledby="vbc-software">
+          <article class="vb-card" id="software" aria-labelledby="vbc-software" data-href="servicos/softwares-e-aplicativos/">
             <div class="vb-flip">
               <div class="vb-face vb-front"><span class="vb-giro" aria-hidden="true"></span>
                 <img src="assets/servicos/software.webp" alt="" width="720" height="960" loading="lazy" decoding="async">
@@ -762,11 +762,11 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding-block:96px 40px}
                 <p class="h4 vb-back-t">Desenvolvimento de software</p>
                 <p>A experiência, os especialistas e a estrutura técnica para desenvolver e sustentar as soluções que movimentam o seu negócio.</p>
                 <ul class="vb-list"><li>Sistemas web e portais corporativos</li><li>Modernização de sistemas legados</li><li>Integrações, microsserviços e APIs</li></ul>
-                <div class="vb-back-ft"><a class="btn btn-primary lg" href="contato/">Contatar <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><button class="vb-turn vb-volta" type="button">Voltar</button></div>
+                <div class="vb-back-ft"><a class="btn btn-primary lg" href="servicos/softwares-e-aplicativos/">Saber mais <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><button class="vb-turn vb-volta" type="button">Voltar</button></div>
               </div>
             </div>
           </article>
-          <article class="vb-card" id="ia" aria-labelledby="vbc-ia">
+          <article class="vb-card" id="ia" aria-labelledby="vbc-ia" data-href="servicos/inteligencia-artificial/">
             <div class="vb-flip">
               <div class="vb-face vb-front"><span class="vb-giro" aria-hidden="true"></span>
                 <img src="assets/servicos/ia.webp" alt="" width="720" height="960" loading="lazy" decoding="async">
@@ -781,13 +781,13 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding-block:96px 40px}
                 <p class="h4 vb-back-t">Inteligência artificial</p>
                 <p>A Rumo AI implementa e gerencia serviços com inteligência artificial, integrados a ERPs e CRMs sem parar a operação.</p>
                 <ul class="vb-list"><li>Agentes de vendas multicanal</li><li>Atendimento multicanal</li><li>Agente de RH com triagem e entrevista</li><li>Integração não invasiva aos sistemas atuais</li></ul>
-                <div class="vb-back-ft"><a class="btn btn-primary lg" href="https://rumoai.io" target="_blank" rel="noopener">Conhecer a Rumo AI <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><button class="vb-turn vb-volta" type="button">Voltar</button></div>
+                <div class="vb-back-ft"><a class="btn btn-primary lg" href="servicos/inteligencia-artificial/">Saber mais <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><button class="vb-turn vb-volta" type="button">Voltar</button></div>
               </div>
             </div>
           </article>
         </div>
         <div class="vb-col vb-col-r">
-          <article class="vb-card" id="infraestrutura" aria-labelledby="vbc-infraestrutura">
+          <article class="vb-card" id="infraestrutura" aria-labelledby="vbc-infraestrutura" data-href="contato/">
             <div class="vb-flip">
               <div class="vb-face vb-front"><span class="vb-giro" aria-hidden="true"></span>
                 <img src="assets/servicos/infraestrutura.webp" alt="" width="720" height="960" loading="lazy" decoding="async">
@@ -802,11 +802,11 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding-block:96px 40px}
                 <p class="h4 vb-back-t">Infraestrutura e Cibersegurança</p>
                 <p>Uma equipe especializada no ambiente que mantém a sua operação de pé, sem precisar estruturar essas competências dentro de casa.</p>
                 <ul class="vb-list"><li>Suporte técnico e resolução de incidentes</li><li>Nuvem, redes e servidores</li><li>Gestão de acessos e segurança da informação</li><li>Por hora ou por projeto, remoto ou presencial</li></ul>
-                <div class="vb-back-ft"><a class="btn btn-primary lg" href="contato/">Pedir um diagnóstico <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><button class="vb-turn vb-volta" type="button">Voltar</button></div>
+                <div class="vb-back-ft"><a class="btn btn-primary lg" href="contato/">Saber mais <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><button class="vb-turn vb-volta" type="button">Voltar</button></div>
               </div>
             </div>
           </article>
-          <article class="vb-card" id="aplicativos" aria-labelledby="vbc-aplicativos">
+          <article class="vb-card" id="aplicativos" aria-labelledby="vbc-aplicativos" data-href="servicos/softwares-e-aplicativos/">
             <div class="vb-flip">
               <div class="vb-face vb-front"><span class="vb-giro" aria-hidden="true"></span>
                 <img src="assets/servicos/aplicativos.webp" alt="" width="720" height="960" loading="lazy" decoding="async">
@@ -821,7 +821,7 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding-block:96px 40px}
                 <p class="h4 vb-back-t">Desenvolvimento de aplicativos</p>
                 <p>Aplicativos móveis para empresas, com a experiência dos produtos próprios da Rumo.</p>
                 <ul class="vb-list"><li>Android e iOS</li><li>Nativos ou híbridos</li><li>Integração com os sistemas da empresa</li><li>Experiência em apps publicados, como o Startvet</li></ul>
-                <div class="vb-back-ft"><a class="btn btn-primary lg" href="contato/">Contatar <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><button class="vb-turn vb-volta" type="button">Voltar</button></div>
+                <div class="vb-back-ft"><a class="btn btn-primary lg" href="servicos/softwares-e-aplicativos/">Saber mais <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><button class="vb-turn vb-volta" type="button">Voltar</button></div>
               </div>
             </div>
           </article>
@@ -832,8 +832,8 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding-block:96px 40px}
   <div class="vb-end" id="vbEnd">
     <canvas class="vb-sand" id="vbSand" aria-hidden="true"></canvas>
     <div class="vb-end-cta">
-      <a class="btn btn-primary lg" href="contato/">Agendar diagnóstico gratuito <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-      <a class="link" href="contato/">Falar com um especialista <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <a class="btn btn-primary lg" href="contato/">Entrar em contato <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <a class="link" href="sobre/">Saber mais <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
     </div>
   </div>
   </div>
@@ -846,7 +846,7 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding-block:96px 40px}
   <section class="sec av" id="avaliacoes" aria-labelledby="av">
     <h2 class="vb-sr" id="av">Avaliações da Rumo no Google</h2>
     <!-- Avaliações reais do perfil da Rumo no Google (lidas em 2026-11-30): cinco de clientes e a de Giovanni N., que trabalhou na Rumo, por pedido do usuário; texto como está no Google, nome com a inicial do sobrenome, foto de perfil do Google com autorização (usuário, 2026-11-30) ou iniciais -->
-    <p class="av-resumo rv"><b>5,0</b> <span class="av-est" aria-hidden="true">★★★★★</span> 28 avaliações no Google</p>
+    <p class="av-resumo rv"><b>5,0</b> <span class="av-est" aria-hidden="true">★★★★★</span> google live</p>
     <div class="av-rows rv">
         <div class="marquee av-row"><div class="track"><div class="set"><article class="av-card"><div class="av-top"><img class="av-ava av-foto" src="assets/avaliacoes/maria-eduarda-q.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="av-who"><b>Maria Eduarda Q.</b><span>Avaliação no Google</span></span><span class="av-tag av-nota" aria-label="5 de 5 estrelas">★★★★★</span></div><p class="av-txt">Sou muito bem atendida em todas as minhas demandas, possuem profissionais atenciosos e muito bem qualificados, recomendo.</p></article><article class="av-card"><div class="av-top"><img class="av-ava av-foto" src="assets/avaliacoes/kenia-n.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="av-who"><b>Kenia N.</b><span>Avaliação no Google</span></span><span class="av-tag av-nota" aria-label="5 de 5 estrelas">★★★★★</span></div><p class="av-txt">Ótimo atendimento!</p></article><article class="av-card"><div class="av-top"><img class="av-ava av-foto" src="assets/avaliacoes/guilherme-m.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="av-who"><b>Guilherme M.</b><span>Avaliação no Google</span></span><span class="av-tag av-nota" aria-label="5 de 5 estrelas">★★★★★</span></div><p class="av-txt">Empresa competente de total qualidade e confiabilidade... Funcionários educados e comprometidos.</p></article></div><div class="set" aria-hidden="true"><article class="av-card" aria-hidden="true"><div class="av-top"><img class="av-ava av-foto" src="assets/avaliacoes/maria-eduarda-q.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="av-who"><b>Maria Eduarda Q.</b><span>Avaliação no Google</span></span><span class="av-tag av-nota" aria-label="5 de 5 estrelas">★★★★★</span></div><p class="av-txt">Sou muito bem atendida em todas as minhas demandas, possuem profissionais atenciosos e muito bem qualificados, recomendo.</p></article><article class="av-card" aria-hidden="true"><div class="av-top"><img class="av-ava av-foto" src="assets/avaliacoes/kenia-n.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="av-who"><b>Kenia N.</b><span>Avaliação no Google</span></span><span class="av-tag av-nota" aria-label="5 de 5 estrelas">★★★★★</span></div><p class="av-txt">Ótimo atendimento!</p></article><article class="av-card" aria-hidden="true"><div class="av-top"><img class="av-ava av-foto" src="assets/avaliacoes/guilherme-m.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="av-who"><b>Guilherme M.</b><span>Avaliação no Google</span></span><span class="av-tag av-nota" aria-label="5 de 5 estrelas">★★★★★</span></div><p class="av-txt">Empresa competente de total qualidade e confiabilidade... Funcionários educados e comprometidos.</p></article></div></div></div>
         <div class="marquee av-row av-inv"><div class="track"><div class="set"><article class="av-card"><div class="av-top"><img class="av-ava av-foto" src="assets/avaliacoes/antonio-f.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="av-who"><b>Antonio F.</b><span>Avaliação no Google</span></span><span class="av-tag av-nota" aria-label="5 de 5 estrelas">★★★★★</span></div><p class="av-txt">Muito bom! Empresa séria, altamente focada nos seus clientes e funcionários e com muita transparência nas suas atitudes e decisões.</p></article><article class="av-card"><div class="av-top"><img class="av-ava av-foto" src="assets/avaliacoes/douglas-w.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="av-who"><b>Douglas W.</b><span>Avaliação no Google</span></span><span class="av-tag av-nota" aria-label="5 de 5 estrelas">★★★★★</span></div><p class="av-txt">Ótima empresa.</p></article><article class="av-card"><div class="av-top"><span class="av-ava av-ini" aria-hidden="true">GN</span><span class="av-who"><b>Giovanni N.</b><span>Avaliação no Google</span></span><span class="av-tag av-nota" aria-label="5 de 5 estrelas">★★★★★</span></div><p class="av-txt">A melhor empresa onde já trabalhei. RH muito presente, gestores super participativos, liderança eficiente e estagiários com grandes responsabilidades.</p></article></div><div class="set" aria-hidden="true"><article class="av-card" aria-hidden="true"><div class="av-top"><img class="av-ava av-foto" src="assets/avaliacoes/antonio-f.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="av-who"><b>Antonio F.</b><span>Avaliação no Google</span></span><span class="av-tag av-nota" aria-label="5 de 5 estrelas">★★★★★</span></div><p class="av-txt">Muito bom! Empresa séria, altamente focada nos seus clientes e funcionários e com muita transparência nas suas atitudes e decisões.</p></article><article class="av-card" aria-hidden="true"><div class="av-top"><img class="av-ava av-foto" src="assets/avaliacoes/douglas-w.jpg" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="av-who"><b>Douglas W.</b><span>Avaliação no Google</span></span><span class="av-tag av-nota" aria-label="5 de 5 estrelas">★★★★★</span></div><p class="av-txt">Ótima empresa.</p></article><article class="av-card" aria-hidden="true"><div class="av-top"><span class="av-ava av-ini" aria-hidden="true">GN</span><span class="av-who"><b>Giovanni N.</b><span>Avaliação no Google</span></span><span class="av-tag av-nota" aria-label="5 de 5 estrelas">★★★★★</span></div><p class="av-txt">A melhor empresa onde já trabalhei. RH muito presente, gestores super participativos, liderança eficiente e estagiários com grandes responsabilidades.</p></article></div></div></div>
@@ -858,7 +858,7 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding-block:96px 40px}
       <div class="shead" style="align-items:flex-end">
         <div class="l">
           <span class="eyebrow rv"><span class="dot"></span>Notícias</span>
-          <h2 class="h2 rv" id="ct">Acontece na Rumo.<br><span class="tone">Novidades e conquistas.</span></h2>
+          <h2 class="h2 rv" id="ct">Rumo News.<br><span class="tone">Destaque na mídia.</span></h2>
         </div>
         <a class="link rv" href="noticias/">Ver todas as notícias <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
       </div>
@@ -891,8 +891,8 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding-block:96px 40px}
   <span class="lt"></span><span class="veil"></span>
   <div class="wrap in">
     <span class="eyebrow rv"><span class="dot"></span>Vamos conversar</span>
-    <h2 class="h2 rv" id="ctaT">Não estamos presentes apenas na entrega.<br><span class="tone">Estamos presentes na continuidade.</span></h2>
-    <p class="lead rv" style="max-width:560px">Fale com quem sustenta sistemas de missão crítica em bancos, seguradoras e indústrias.</p>
+    <h2 class="h2 rv" id="ctaT">Não sabe por onde iniciar<br><span class="tone">ou como automatizar?</span></h2>
+    <p class="lead rv" style="max-width:560px">Conversamos com você, mapeamos prioridades e mostramos o caminho mais seguro para estruturar ou escalar a sua operação.</p>
     <div class="acts rv">
       <a class="btn btn-primary lg" href="contato/">Agendar diagnóstico gratuito <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
       <a class="link" href="contato/">Falar com um especialista <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
@@ -1332,6 +1332,7 @@ if (!hasGsap) window.__tickets();
     volta.addEventListener('click', () => { virar(false); ir.focus({ preventScroll: true }); });
     verso.addEventListener('focusin', () => virar(true));
     card.addEventListener('keydown', e => { if (e.key === 'Escape' && card.classList.contains('virado')) { virar(false); ir.focus({ preventScroll: true }); } });
+    card.addEventListener('click', e => { if (e.target.closest('a,button')) return; const url = card.dataset.href; if (url) location.href = url; });
   });
 })();
 
