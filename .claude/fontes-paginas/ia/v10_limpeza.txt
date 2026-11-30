@@ -1,0 +1,5 @@
+# ================== v10: limpeza do código da Sófi, que saiu da página ==================
+_i = css.index('/* ---------- S07 · Sófi em operação'); _j = css.index('/* ---------- S11 · CTA final', _i)
+css = css[:_i] + css[_j:]
+_i = js.index('/* ---------- Sófi: o quadro fica fixo'); _j = js.index('/* ----------', _i + 20)
+js = js[:_i] + js[_j:]

@@ -1,0 +1,217 @@
+# ================== v13: lógica de venda, menos texto, WhatsApp real em loop num card de destaque ==================
+css += r"""
+/* ---------- v13 · categorias como blocos clicáveis e agentes da categoria ---------- */
+.cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.cat{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:18px;padding:28px;border:0;border-radius:var(--radius-lg);background:none;box-shadow:inset 0 0 0 1px var(--border-strong);text-align:left;color:var(--fg);cursor:pointer;transition:background-color var(--dur-base) var(--ease-out),box-shadow var(--dur-base) var(--ease-out),color var(--dur-base) var(--ease-out)}
+.cat .cir{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(0,172,229,.12);color:var(--brand);transition:background-color var(--dur-base),color var(--dur-base)}
+.cat .cir .ico{width:22px;height:22px}
+.cat b{font-size:var(--text-h3);font-weight:500;letter-spacing:var(--text-h3--letter-spacing);line-height:var(--text-h3--line-height)}
+.cat .tag{color:inherit;opacity:.7}
+.cat:hover{box-shadow:inset 0 0 0 1px var(--brand)}
+.cat[aria-selected="true"]{background:linear-gradient(150deg,var(--color-rumo-400),var(--brand) 45%,var(--color-rumo-600));color:var(--on-brand);box-shadow:0 24px 60px -28px rgba(0,172,229,.8)}
+.cat[aria-selected="true"] .cir{background:var(--color-ink-950);color:var(--brand)}
+.cat:focus-visible{outline:0;box-shadow:0 0 0 3px rgba(0,172,229,.45)}
+.ags-cat{margin-top:16px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.ags-cat[hidden]{display:none}
+.ags-cat.in{animation:cfEntra var(--dur-base) var(--ease-out)}
+.ag1{display:flex;flex-direction:column;gap:10px;padding:24px;border-radius:var(--radius-lg);box-shadow:inset 0 0 0 1px var(--border)}
+.ag1 b{font-weight:500;font-size:var(--text-body)}
+.ag1 span{color:var(--fg-muted);font-size:var(--text-small)}
+
+/* ---------- v13 · destaque: card ciano com o celular e o WhatsApp real, em loop ---------- */
+.destaque{position:relative;border-radius:var(--radius-lg);overflow:hidden;background:linear-gradient(150deg,var(--color-rumo-400) 0%,var(--brand) 42%,var(--color-rumo-700) 100%);color:var(--on-brand);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:center;padding:64px;min-height:680px}
+.destaque .tx{grid-column:1/7;display:flex;flex-direction:column;align-items:flex-start;gap:24px}
+.destaque .micro-l{color:var(--on-brand)}
+.destaque .micro-l::before{background:var(--on-brand)}
+.destaque .h2 .tone{color:rgba(5,5,5,.6)}
+.fila-ag{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:8px;width:100%;max-width:420px}
+.fila-ag li{display:flex;align-items:center;gap:14px;height:56px;padding:0 18px;border-radius:var(--radius-pill);background:rgba(5,5,5,.08);font-weight:500;transition:background-color var(--dur-base) var(--ease-out),color var(--dur-base)}
+.fila-ag li i{width:10px;height:10px;border-radius:50%;background:rgba(5,5,5,.3);transition:background-color var(--dur-base)}
+.fila-ag li.on{background:var(--color-ink-950);color:var(--fg)}
+.fila-ag li.on i{background:var(--brand)}
+.destaque .vis{grid-column:8/13;display:flex;justify-content:center}
+.fone{width:340px;border-radius:var(--radius-panel);padding:12px;background:var(--color-ink-950);box-shadow:0 40px 80px -30px rgba(5,5,5,.75),inset 0 0 0 1px rgba(255,255,255,.12)}
+.wa{border-radius:var(--radius-lg);overflow:hidden;background:var(--wa-fundo);display:flex;flex-direction:column;height:560px}
+.wa-h{display:flex;align-items:center;gap:12px;padding:44px 16px 12px;background:var(--wa-cabecalho);color:var(--wa-entrada)}
+.wa-h .av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--wa-entrada);color:var(--wa-cabecalho)}
+.wa-h .av .ico{width:20px;height:20px}
+.wa-h b{display:block;font-weight:500;font-size:var(--text-body)}
+.wa-h small{font-size:var(--text-caption);opacity:.85}
+.wa-c{flex:1;padding:16px 12px;display:flex;flex-direction:column;gap:8px;overflow:hidden;background-image:radial-gradient(rgba(17,27,33,.06) 1px,transparent 1.2px);background-size:18px 18px}
+.wa-d{align-self:center;padding:5px 12px;border-radius:var(--radius-md);background:var(--wa-entrada);color:var(--wa-meta);font-size:var(--text-caption);box-shadow:0 1px 1px rgba(17,27,33,.12)}
+.wb{position:relative;max-width:80%;padding:7px 10px 18px;border-radius:var(--radius-md);font-size:var(--text-small);line-height:1.4;color:var(--wa-texto);box-shadow:0 1px 1px rgba(17,27,33,.12);opacity:0;transform:translateY(6px);transition:opacity var(--dur-fast) var(--ease-out),transform var(--dur-fast) var(--ease-out)}
+.wb.on{opacity:1;transform:none}
+.wb.in{align-self:flex-start;background:var(--wa-entrada);border-top-left-radius:0}
+.wb.out{align-self:flex-end;background:var(--wa-saida);border-top-right-radius:0}
+.wb .hr{position:absolute;right:8px;bottom:4px;display:flex;align-items:center;gap:3px;font-size:var(--text-mono-micro);color:var(--wa-meta)}
+.wb .hr svg{width:16px;height:11px;fill:none;stroke:var(--wa-check);stroke-width:1.6}
+.wa-p{display:flex;align-items:center;gap:8px;padding:8px 10px 18px}
+.wa-p span{flex:1;height:40px;border-radius:var(--radius-pill);background:var(--wa-entrada);display:flex;align-items:center;padding:0 16px;color:var(--wa-meta);font-size:var(--text-small)}
+.wa-p i{width:40px;height:40px;border-radius:50%;background:var(--wa-cabecalho)}
+.destaque small.nota{font-size:var(--text-caption);opacity:.7}
+
+/* ---------- v13 · como trabalhamos: fluxo interativo, sem caixa preta ---------- */
+#como-funciona .cf-wrap{border-top:1px solid var(--border)}
+#como-funciona .cf-p{padding:40px 0 0;min-height:0}
+#como-funciona .cf-card{background:none;box-shadow:inset 0 0 0 1px var(--border)}
+
+/* ---------- v13 · consultoria ---------- */
+.consult{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:center;padding:56px 64px;border-radius:var(--radius-lg);background:radial-gradient(80% 140% at 100% 0%,rgba(0,172,229,.35),rgba(0,172,229,0) 60%),var(--color-ink-925);box-shadow:inset 0 0 0 1px rgba(0,172,229,.35)}
+.consult .tx{grid-column:1/8;display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.consult .tx p{color:var(--fg-muted);max-width:560px}
+.consult .acao{grid-column:9/13;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.consult .acao small{font-size:var(--text-caption);color:var(--fg-subtle)}
+
+@media (max-width:960px){
+  .cats,.ags-cat{grid-template-columns:1fr 1fr}
+  .destaque{padding:32px;min-height:0;row-gap:40px}.destaque .tx,.destaque .vis{grid-column:1/-1}
+  .consult{padding:32px;row-gap:24px}.consult .tx,.consult .acao{grid-column:1/-1}
+}
+@media (max-width:640px){.cats,.ags-cat{grid-template-columns:1fr}.fone{width:100%;max-width:320px}}
+"""
+
+ICO_CAT = {'Vendas e marketing': I['chat'], 'Operações e processos': I['layers'], 'Inteligência e decisão': I['chart']}
+abre = r"""<!-- S03 · Manifesto e prova: frase de efeito comprovada por números do mercado -->
+<section class="sec abre" id="sobre" aria-label="Sobre a Rumo AI">
+  <div class="wrap">
+    <p class="frase rv">Enquanto muitos só usam ferramentas prontas, <span class="tone">a Rumo constrói agentes de IA sob medida para a sua operação.</span></p>
+    <div class="nums3 rv">
+""" + ''.join('      <div><span class="big"><span data-conta="%s">%s</span>%%</span><span class="leg">%s</span><span class="fonte">Fonte: <a href="%s" rel="noopener" target="_blank">%s</a></span></div>\n'
+              % (v.rstrip('%'), v.rstrip('%'), l, u, f) for v, l, f, u in NUMS) + r"""    </div>
+  </div>
+</section>
+
+"""
+cats = ''.join('<button class="cat" type="button" role="tab" id="cat%d" aria-controls="agc%d" aria-selected="%s" tabindex="%s"><span class="cir">%s</span><b>%s</b><span class="tag">4 agentes</span></button>'
+               % (k, k, 'true' if k == 0 else 'false', '0' if k == 0 else '-1', svg(ICO_CAT[a]), a) for k, (a, _) in enumerate(AG))
+listas = ''.join('      <div class="ags-cat" role="tabpanel" id="agc%d" aria-labelledby="cat%d"%s>%s</div>\n'
+                 % (k, k, '' if k == 0 else ' hidden', ''.join('<div class="ag1"><b>%s</b><span>%s</span></div>' % (n, d) for n, d in ags)) for k, (a, ags) in enumerate(AG))
+agentes = abre + r"""<!-- S04 · Serviços: as três áreas e, ao escolher uma, os agentes dela -->
+<section class="sec" id="agentes" aria-labelledby="agT">
+  <div class="wrap">
+    <div class="cab-e rv">
+      <h2 class="h2" id="agT">Construímos agentes para cada área da operação</h2>
+      <p>Escolha uma área e veja os agentes dela.</p>
+    </div>
+    <div class="cats rv" role="tablist" aria-label="Áreas">""" + cats + r"""</div>
+""" + listas + r"""  </div>
+</section>
+
+"""
+
+LOOP = [('Agente Qualificador 24/7', 'Vendas e marketing'), ('Agente de Suporte “Nível Humano”', 'Operações e processos'), ('Agente de Recrutamento', 'Operações e processos')]
+CHAT = {
+ 'Agente Qualificador 24/7': ('Loja Exemplo', [('out', 'Oi, queria saber o valor para a minha empresa.'), ('in', 'Olá! Claro. Quantas pessoas vão usar no dia a dia?'), ('out', 'Umas 30.'), ('in', 'Perfeito! Já passei o seu contato para um consultor. Ele fala com você em instantes.')]),
+ 'Agente de Suporte “Nível Humano”': ('Loja Exemplo', [('out', 'Meu pedido ainda não chegou, e já é a segunda vez.'), ('in', 'Sinto muito, Ana. O pedido 4821 saiu ontem e chega amanhã até as 18h.'), ('in', 'Para compensar, liberei frete grátis na sua próxima compra.'), ('out', 'Obrigada pela atenção!')]),
+ 'Agente de Recrutamento': ('RH Exemplo', [('in', 'Olá, Pedro! Seu currículo foi selecionado para a vaga de analista. Posso fazer três perguntas rápidas?'), ('out', 'Claro!'), ('in', 'Ótimo. Você tem disponibilidade para trabalho híbrido?'), ('out', 'Tenho sim.')]),
+}
+fila = ''.join('<li%s><i aria-hidden="true"></i>%s</li>' % (' class="on"' if k == 0 else '', n) for k, (n, _) in enumerate(LOOP))
+integ = r"""<!-- S06 · Destaque Rumo AI: um agente trabalhando no WhatsApp, em loop -->
+<section class="sec" id="destaque" aria-labelledby="dsT">
+  <div class="wrap">
+    <div class="destaque rv" id="destaqueAg">
+      <div class="tx">
+        <span class="micro-l">Na prática</span>
+        <h2 class="h2" id="dsT">Veja um agente <span class="tone">atendendo no WhatsApp.</span></h2>
+        <ol class="fila-ag" id="filaAg">""" + fila + r"""</ol>
+        <small class="nota">Conversas ilustrativas.</small>
+      </div>
+      <div class="vis" aria-hidden="true">
+        <div class="fone"><div class="wa">
+          <div class="wa-h"><span class="av">""" + svg(I['bot']) + r"""</span><div><b id="waNome">Loja Exemplo</b><small id="waStatus">online</small></div></div>
+          <div class="wa-c" id="waConversa"><span class="wa-d">Hoje</span></div>
+          <div class="wa-p"><span>Mensagem</span><i></i></div>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+"""
+grade = sofi = ''
+
+ck = '<span class="ck">' + svg(CHK) + '</span>'
+row = lambda t: '<div class="cf-r"><span class="l">' + ck + t + '</span></div>'
+ETAPAS2 = [
+ ('Diagnóstico', 'Gratuito', 'Entendemos o seu processo e apontamos onde um agente gera mais resultado.', [row('Processo mapeado'), row('Ganho identificado')]),
+ ('MVP', 'Primeiro recorte', 'O agente roda numa parte do processo para validar com uso real.', [row('Agente treinado com os seus dados'), row('Teste com uso real')]),
+ ('Operação', 'No seu fluxo', 'O agente entra no dia a dia da equipe, nos canais que ela já usa.', [row('Canal conectado'), row('Equipe usando')]),
+ ('Evolução', 'Contínuo', 'Acompanhamos o uso e ensinamos novas tarefas ao agente.', [row('Uso monitorado'), row('Novas tarefas')]),
+]
+nav2 = ''.join('<button class="cf-s" type="button" role="tab" id="cfS%d" aria-controls="cfP%d" aria-selected="%s" tabindex="%s"><span class="n">%02d</span><span>%s</span><span class="tag">%s</span></button>'
+               % (i + 1, i + 1, 'true' if i == 0 else 'false', '0' if i == 0 else '-1', i + 1, t, q) for i, (t, q, _, _) in enumerate(ETAPAS2))
+pans2 = ''.join('      <div class="cf-p" role="tabpanel" id="cfP%d" aria-labelledby="cfS%d"%s><div class="cf-t"><h3 class="h3">%s</h3><p>%s</p></div><div class="cf-v"><div class="cf-card">%s</div></div></div>\n'
+                % (i + 1, i + 1, '' if i == 0 else ' hidden', t, d, ''.join(v)) for i, (t, _, d, v) in enumerate(ETAPAS2))
+MAILR = 'mailto:comercial@rumosolucoes.com?subject=' + 'Agendar%20reuni%C3%A3o%20sobre%20IA'
+como = r"""<!-- S05 · Narrativa: como trabalhamos, em fluxo interativo -->
+<section class="sec" id="como-funciona" aria-labelledby="hwT">
+  <div class="wrap">
+    <div class="cab-e rv">
+      <h2 class="h2" id="hwT">Como trabalhamos</h2>
+      <p>Um fluxo em quatro etapas. Clique para ver cada uma.</p>
+    </div>
+    <div class="cf-nav rv" role="tablist" aria-label="Etapas"><span class="cf-linha" aria-hidden="true"><i id="cfLinha"></i></span>""" + nav2 + r"""</div>
+    <div class="cf-wrap">
+""" + pans2 + r"""    </div>
+  </div>
+</section>
+
+<!-- S14 · CTA final: consultoria para descobrir o que automatizar -->
+<section class="sec" id="contato" aria-labelledby="ctT">
+  <div class="wrap">
+    <div class="consult rv">
+      <div class="tx">
+        <span class="micro-l">Consultoria</span>
+        <h2 class="h2" id="ctT">Ainda não sabe o que automatizar?</h2>
+        <p>Agende uma reunião. Um especialista da Rumo mapeia com você o que dá para automatizar na sua empresa.</p>
+      </div>
+      <div class="acao">""" + '<a class="btn btn-primary" href="' + MAILR + '">Agendar uma reunião ' + SETA + '</a>' + r"""<small>Sem custo e sem compromisso.</small></div>
+    </div>
+  </div>
+</section>
+
+"""
+faq = faq.replace('Perguntas antes de começar', 'Perguntas frequentes')
+form = "</main>\n\n<!--RODAPE-->\n\n"
+
+js = js.replace("/* ---------- abertura: os números contam ao entrar na tela ---------- */", r"""/* ---------- agentes: as áreas funcionam como abas; a escolhida mostra os seus agentes ---------- */
+(function categorias(){
+  const bs = $$('.cat'); if (!bs.length) return;
+  const ativar = (b, foco) => { bs.forEach(o => { const on = o === b; o.setAttribute('aria-selected', on ? 'true' : 'false'); o.tabIndex = on ? 0 : -1; const p = $('#' + o.getAttribute('aria-controls')); p.hidden = !on; if (on) { p.classList.remove('in'); void p.offsetWidth; p.classList.add('in'); } }); if (foco) b.focus(); };
+  bs.forEach((b, i) => {
+    b.addEventListener('click', () => ativar(b));
+    b.addEventListener('keydown', e => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { e.preventDefault(); ativar(bs[(i + d + bs.length) % bs.length], true); } });
+  });
+})();
+
+/* ---------- destaque: o WhatsApp mostra os agentes em loop; pausa fora da tela e com o cursor sobre o card ---------- */
+(function whatsapp(){
+  const box = $('#waConversa'), card = $('#destaqueAg'); if (!box) return;
+  const LOOP = """ + _json.dumps([n for n, _ in LOOP], ensure_ascii=False) + r""", CHAT = """ + _json.dumps(CHAT, ensure_ascii=False) + r""";
+  const itens = $$('#filaAg li'), nome = $('#waNome'), status = $('#waStatus');
+  const TICK = '<svg viewBox="0 0 16 11" aria-hidden="true"><path d="M1 6l3 3 6-7"/><path d="M6 9l1 1 7-8"/></svg>';
+  let i = 0, fila = [], visivel = false, pausado = false, tocando = false;
+  const hora = n => '10:' + String(12 + n).padStart(2, '0');
+  const limpar = () => { fila.forEach(clearTimeout); fila = []; box.innerHTML = '<span class="wa-d">Hoje</span>'; };
+  const bolha = (lado, txt, n) => { const b = document.createElement('div'); b.className = 'wb ' + lado; b.textContent = txt; const h = document.createElement('span'); h.className = 'hr'; h.innerHTML = hora(n) + (lado === 'out' ? TICK : ''); b.appendChild(h); box.appendChild(b); requestAnimationFrame(() => b.classList.add('on')); };
+  const tocar = () => {
+    if (!visivel || pausado) { tocando = false; return; }
+    tocando = true; limpar();
+    const ag = LOOP[i], c = CHAT[ag]; nome.textContent = c[0]; status.textContent = 'online';
+    itens.forEach((li, k) => li.classList.toggle('on', k === i));
+    let t = 500;
+    c[1].forEach(([lado, txt], n) => {
+      if (lado === 'in') { fila.push(setTimeout(() => { status.textContent = 'digitando...'; }, t)); t += 900; }
+      fila.push(setTimeout(() => { bolha(lado, txt, n); status.textContent = 'online'; }, t));
+      t += lado === 'in' ? 1400 : 1100;
+    });
+    fila.push(setTimeout(() => { i = (i + 1) % LOOP.length; tocar(); }, t + 1800));
+  };
+  if (reduce) { visivel = true; const c = CHAT[LOOP[0]]; c[1].forEach(([l, x], n) => bolha(l, x, n)); $$('.wb', box).forEach(b => b.classList.add('on')); return; }
+  card.addEventListener('pointerenter', () => { pausado = true; });
+  card.addEventListener('pointerleave', () => { pausado = false; if (!tocando) tocar(); });
+  if (!('IntersectionObserver' in window)) { visivel = true; tocar(); return; }
+  new IntersectionObserver(es => { visivel = es[0].isIntersecting; if (visivel && !tocando) tocar(); }, { threshold: .3 }).observe(card);
+})();
+
+/* ---------- abertura: os números contam ao entrar na tela ---------- */""")

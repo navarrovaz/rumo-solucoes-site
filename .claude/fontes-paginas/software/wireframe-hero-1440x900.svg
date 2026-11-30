@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" font-family="Arial, Helvetica, sans-serif">
+  <title>Hero Softwares e Aplicativos · wireframe 1440 × 900</title>
+  <!-- fundo da seção -->
+  <rect width="1440" height="900" fill="#050505"/>
+
+  <!-- grid de 12 colunas: margens de 79,2 px, colunas de 84,8 px, calhas de 24 px -->
+  <g fill="#00ACE5" fill-opacity="0.06">
+    <rect x="79.2" y="0" width="84.8" height="900"/><rect x="188" y="0" width="84.8" height="900"/><rect x="296.8" y="0" width="84.8" height="900"/>
+    <rect x="405.6" y="0" width="84.8" height="900"/><rect x="514.4" y="0" width="84.8" height="900"/><rect x="623.2" y="0" width="84.8" height="900"/>
+    <rect x="732" y="0" width="84.8" height="900"/><rect x="840.8" y="0" width="84.8" height="900"/><rect x="949.6" y="0" width="84.8" height="900"/>
+    <rect x="1058.4" y="0" width="84.8" height="900"/><rect x="1167.2" y="0" width="84.8" height="900"/><rect x="1276" y="0" width="84.8" height="900"/>
+  </g>
+  <g font-size="11" fill="#00ACE5" fill-opacity="0.6" text-anchor="middle">
+    <text x="121.6" y="890">1</text><text x="230.4" y="890">2</text><text x="339.2" y="890">3</text><text x="448" y="890">4</text><text x="556.8" y="890">5</text><text x="665.6" y="890">6</text>
+    <text x="774.4" y="890">7</text><text x="883.2" y="890">8</text><text x="992" y="890">9</text><text x="1100.8" y="890">10</text><text x="1209.6" y="890">11</text><text x="1318.4" y="890">12</text>
+  </g>
+
+  <!-- área da foto: 1037 × 900 (72% da largura), encostada à esquerda e no topo -->
+  <rect x="0" y="0" width="1037" height="900" fill="#1a2a33" fill-opacity="0.55" stroke="#7FD8F5" stroke-width="2" stroke-dasharray="10 6"/>
+  <!-- esmaecimentos aplicados por cima da foto -->
+  <defs>
+    <linearGradient id="fadeDir" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.42" stop-color="#050505" stop-opacity="0"/><stop offset="0.70" stop-color="#050505" stop-opacity="0.55"/><stop offset="1" stop-color="#050505" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="fadeV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#050505" stop-opacity="0.55"/><stop offset="0.22" stop-color="#050505" stop-opacity="0"/><stop offset="0.70" stop-color="#050505" stop-opacity="0"/><stop offset="1" stop-color="#050505" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1037" height="900" fill="url(#fadeDir)"/>
+  <rect x="0" y="0" width="1037" height="900" fill="url(#fadeV)"/>
+
+  <!-- zona segura para o rosto: fora dos esmaecimentos, do menu e dos cards -->
+  <rect x="80" y="110" width="340" height="460" fill="none" stroke="#3DDC97" stroke-width="2"/>
+  <text x="90" y="132" font-size="14" fill="#3DDC97">Zona segura do rosto · 340 × 460 (x 80–420, y 110–570)</text>
+
+  <!-- linhas de referência dos esmaecimentos -->
+  <g stroke="#9B8CFF" stroke-width="1" stroke-dasharray="4 4">
+    <line x1="435" y1="0" x2="435" y2="900"/><line x1="726" y1="0" x2="726" y2="900"/>
+    <line x1="0" y1="198" x2="1037" y2="198"/><line x1="0" y1="630" x2="1037" y2="630"/>
+  </g>
+  <g font-size="12" fill="#9B8CFF">
+    <text x="440" y="890">435 · começa a escurecer</text>
+    <text x="731" y="872">726 · 55% preto</text>
+    <text x="8" y="214">198 · fim do véu do topo</text>
+    <text x="8" y="646">630 · começa o esmaecimento da base</text>
+  </g>
+
+  <!-- menu fixo por cima -->
+  <rect x="0" y="0" width="1440" height="73" fill="#FFFFFF" fill-opacity="0.05"/>
+  <line x1="0" y1="73" x2="1440" y2="73" stroke="#FFFFFF" stroke-opacity="0.25"/>
+  <text x="1360" y="45" font-size="13" fill="#B4B2A9" text-anchor="end">Menu fixo · 73 px de altura</text>
+
+  <!-- elementos flutuantes sobre a foto -->
+  <rect x="446" y="153" width="136" height="40" rx="8" fill="#050505" stroke="#00ACE5"/>
+  <text x="514" y="178" font-size="12" fill="#E5E5E5" text-anchor="middle">{ } Ver código</text>
+  <text x="446" y="146" font-size="11" fill="#7FD8F5">446, 153 · 136 × 40</text>
+  <rect x="173" y="594" width="330" height="122" rx="12" fill="#050505" stroke="#00ACE5"/>
+  <text x="338" y="660" font-size="13" fill="#E5E5E5" text-anchor="middle">Card de commit · 330 × 122</text>
+  <text x="173" y="732" font-size="11" fill="#7FD8F5">173, 594</text>
+  <text x="80" y="862" font-size="11" fill="#B4B2A9">Dica do cursor · x 80, base a 32 px</text>
+
+  <!-- coluna de texto: colunas 6 a 12 -->
+  <rect x="623.2" y="186" width="737.6" height="596" fill="#FFFFFF" fill-opacity="0.04" stroke="#E5E5E5" stroke-width="1.5"/>
+  <g fill="#E5E5E5">
+    <text x="638" y="214" font-size="13">// selo mono · y 186</text>
+    <text x="638" y="262" font-size="34" font-weight="bold">Título (4 linhas, até 208 px)</text>
+    <text x="638" y="300" font-size="14" fill="#B4B2A9">colunas 6–12 · x 623 a 1361 · 738 px de largura</text>
+    <text x="638" y="486" font-size="15" fill="#B4B2A9">Texto de apoio · até 540 px de largura</text>
+    <rect x="638" y="582" width="200" height="52" rx="26" fill="#00ACE5"/><rect x="850" y="582" width="230" height="52" rx="26" fill="none" stroke="#E5E5E5"/>
+    <text x="738" y="613" font-size="13" fill="#050505" text-anchor="middle">Solicitar proposta</text><text x="965" y="613" font-size="13" text-anchor="middle">Fale com um especialista</text>
+    <line x1="638" y1="682" x2="1346" y2="682" stroke="#E5E5E5" stroke-opacity="0.3"/>
+    <text x="638" y="730" font-size="28">5</text><text x="886" y="730" font-size="28">21</text><text x="1134" y="730" font-size="28">5</text>
+  </g>
+
+  <!-- cotas gerais -->
+  <g font-size="13" fill="#7FD8F5">
+    <text x="12" y="96">FOTO · 1037 × 900 px (72% de 1440) · cover, alinhada à esquerda, 40% na vertical</text>
+  </g>
+  <text x="1430" y="96" font-size="13" fill="#E5E5E5" text-anchor="end">SEÇÃO · 1440 × 900</text>
+</svg>

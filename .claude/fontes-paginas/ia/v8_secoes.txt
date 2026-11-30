@@ -1,0 +1,188 @@
+# ================== v8: blocagem editorial (referência consultant-website): abertura com números, agentes em linhas, em operação, linha do tempo, perguntas e contato ==================
+css += r"""
+/* ---------- v8 · blocagem editorial ---------- */
+.big{font-size:var(--text-stat);font-weight:var(--text-stat--font-weight);letter-spacing:var(--text-stat--letter-spacing);line-height:var(--text-stat--line-height)}
+.cab-e{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;column-gap:24px;row-gap:12px;margin-bottom:48px}
+.cab-e .h2{grid-column:1;max-width:760px}
+.cab-e p{grid-column:1;color:var(--fg-muted)}
+.cab-e .link{grid-column:2;grid-row:1/3;align-self:end;white-space:nowrap}
+.abre{padding-block:var(--section-y) 0}
+.frase{max-width:1080px;font-size:var(--text-h2);font-weight:500;letter-spacing:var(--text-h2--letter-spacing);line-height:1.18}
+.frase .tone{color:var(--fg-subtle)}
+.nums3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:72px}
+.nums3 div{display:flex;flex-direction:column;gap:10px;padding-top:24px;border-top:1px solid var(--border)}
+.nums3 .big{font-variant-numeric:tabular-nums}
+.nums3 div > span:last-child{color:var(--fg-muted);font-size:var(--text-small)}
+.linhas{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--border)}
+.linhas li a{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:center;padding:30px 0;border-top:1px solid var(--border);transition:background-color var(--dur-fast) var(--ease-out)}
+.linhas .t{grid-column:1/6;font-size:var(--text-h3);font-weight:500;letter-spacing:var(--text-h3--letter-spacing);line-height:var(--text-h3--line-height);transition:transform var(--dur-base) var(--ease-out),color var(--dur-fast)}
+.linhas .d{grid-column:6/9;color:var(--fg-muted);font-size:var(--text-small)}
+.linhas .m{grid-column:9/12;display:flex;flex-direction:column;gap:2px;font-size:var(--text-caption);color:var(--fg-subtle)}
+.linhas .m b{font-weight:500;color:var(--fg)}
+.linhas .seta{grid-column:12;justify-self:end;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;box-shadow:inset 0 0 0 1px var(--border-strong);color:var(--fg);transition:background-color var(--dur-fast),color var(--dur-fast),box-shadow var(--dur-fast)}
+.linhas .seta .ico{width:16px;height:16px}
+.linhas li a:hover .t,.linhas li a:focus-visible .t{transform:translateX(8px);color:var(--brand-text)}
+.linhas li a:hover .seta,.linhas li a:focus-visible .seta{background:var(--brand);color:var(--on-brand);box-shadow:none}
+.linhas li a:focus-visible{outline:0}
+.casos{display:flex;flex-direction:column;gap:16px}
+.caso{padding:36px 40px;min-height:300px;display:flex;flex-direction:column;justify-content:space-between;gap:48px}
+.caso .topo{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.caso .meta{display:flex;align-items:center;gap:12px;font-size:var(--text-small);color:var(--fg-muted)}
+.caso .meta i{width:24px;height:24px;border-radius:50%;background:radial-gradient(circle at 30% 30%,var(--color-light-near),var(--brand) 60%,var(--color-rumo-800))}
+.caso .base{display:flex;justify-content:space-between;align-items:flex-end;gap:32px}
+.caso .base h3{font-size:var(--text-h3);font-weight:500;letter-spacing:var(--text-h3--letter-spacing);line-height:var(--text-h3--line-height)}
+.caso .base p{color:var(--fg-muted);font-size:var(--text-small);margin-top:6px}
+.caso .num{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.caso .num span:last-child{font-size:var(--text-caption);color:var(--fg-muted);max-width:260px}
+.tempo{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-top:40px}
+.tempo::before{content:"";position:absolute;left:5px;right:0;top:5px;height:1px;background:linear-gradient(90deg,var(--brand),var(--color-light-near) 50%,var(--color-rumo-800))}
+.tempo li{position:relative;list-style:none;display:flex;flex-direction:column;gap:10px}
+.tempo li::before{content:"";position:absolute;left:0;top:-40px;width:11px;height:11px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--bg),0 0 14px rgba(0,172,229,.8)}
+.tempo li:nth-child(2)::before{background:var(--color-light-near)}
+.tempo li:nth-child(3)::before{background:var(--color-light-core)}
+.tempo li:nth-child(4)::before{background:var(--color-rumo-600)}
+.tempo .tag{color:var(--fg-subtle)}
+.tempo h3{font-size:var(--text-h4);font-weight:500;line-height:var(--text-h4--line-height)}
+.tempo p{color:var(--fg-muted);font-size:var(--text-small)}
+.tempo{margin:0;padding-left:0}
+#faq .faq{max-width:none;gap:0;border-bottom:1px solid var(--border)}
+#faq .qa,#faq .qa.open{border-radius:0;background:none;box-shadow:none;border-top:1px solid var(--border)}
+#faq .qa-q{padding:24px 0}
+#faq .qa-q .pm{box-shadow:inset 0 0 0 1px var(--border-strong)}
+#faq .qa-a p{padding:0 0 24px;max-width:760px}
+.contato{text-align:center;display:flex;flex-direction:column;align-items:center;gap:24px;max-width:820px;margin:0 auto}
+.contato .lead{max-width:560px}
+.contato .acts{display:flex;gap:16px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:8px}
+@media (max-width:960px){
+  .cab-e{grid-template-columns:1fr}.cab-e .link{grid-column:1;grid-row:auto}
+  .nums3{grid-template-columns:1fr;margin-top:48px}
+  .linhas .t{grid-column:1/12}.linhas .d,.linhas .m{grid-column:1/12;margin-top:10px}.linhas .seta{grid-column:12;grid-row:1}
+  .caso{padding:28px;min-height:0}.caso .base{flex-direction:column;align-items:flex-start}.caso .num{text-align:left;align-items:flex-start}
+  .tempo{grid-template-columns:1fr 1fr;row-gap:56px}
+}
+@media (max-width:640px){.tempo{grid-template-columns:1fr}.tempo::before{display:none}.tempo li::before{top:-24px}}
+"""
+
+ARROW = svg('<path d="M7 17 17 7"/><path d="M8 7h9v9"/>')
+
+abre = r"""<!-- S03 · Manifesto e prova: a frase de abertura e três números -->
+<section class="sec abre" id="sobre" aria-label="Sobre a Rumo AI">
+  <div class="wrap">
+    <p class="frase rv">Enquanto muitos só integram ferramentas prontas, a Rumo constrói. São quase três décadas desenvolvendo software e sustentando TI de missão crítica, <span class="tone">agora aplicadas a agentes que operam sozinhos e decidem em tempo real.</span></p>
+    <div class="nums3 rv">
+      <div><span class="big" data-conta="1997" data-de="1970">1997</span><span>Ano em que a Rumo começou a desenvolver software</span></div>
+      <div><span class="big">+<span data-conta="70">70</span></span><span>Especialistas em atuação</span></div>
+      <div><span class="big">24/7</span><span>Agentes atendendo pelo WhatsApp e por voz</span></div>
+    </div>
+  </div>
+</section>
+
+"""
+
+DESC = {'Vendas e marketing': 'Qualificam leads, prospectam, ajustam preços e testam anúncios.',
+        'Operações e processos': 'Leem documentos, atendem com contexto, fazem triagem e analisam contratos.',
+        'Inteligência e decisão': 'Antecipam churn e demanda, monitoram a marca e detectam fraudes.'}
+linhas = ''.join('      <li><a href="#contato" data-area="%s"><span class="t">%s</span><span class="d">%s</span><span class="m">%s</span><span class="seta">%s</span></a></li>\n'
+                 % (area, area, DESC[area], ''.join('<b>%s</b>' % n for n, _ in ags), ARROW) for area, t1, t2, txt, ags in AREAS)
+agentes = abre + r"""<!-- S04 · Serviços: os agentes, em linhas por área -->
+<section class="sec" id="agentes" aria-labelledby="agT">
+  <div class="wrap">
+    <div class="cab-e rv">
+      <h2 class="h2" id="agT">Um agente para cada área da sua empresa</h2>
+      <p>Construídos sob medida, a partir de um diagnóstico gratuito.</p>
+      <a class="link" href="#contato">Falar com um especialista """ + SETA + r"""</a>
+    </div>
+    <ul class="linhas rv">
+""" + linhas + r"""    </ul>
+  </div>
+</section>
+
+"""
+
+CASOS = [
+ ('Assistente virtual', 'Produto próprio · em operação', 'Sófi', 'Atende clientes e o time da Rumo pelo WhatsApp e faz a triagem antes de passar para um especialista.', '5', 'formatos que ela entende: áudio, vídeo, print, PDF e texto'),
+ ('Recursos humanos', 'Agente de IA para RH', 'Recrutamento', 'Triagem de currículos, entrevista pelo WhatsApp e agendamento, num ecossistema que fica com o cliente.', 'Centenas', 'de currículos triados sem trabalho manual'),
+]
+casos = ''.join(
+    '      <article class="caso cd lum rv"><div class="topo"><span class="meta"><i aria-hidden="true"></i>%s · %s</span></div>'
+    '<div class="base"><div><h3>%s</h3><p>%s</p></div><div class="num"><span class="big">%s</span><span>%s</span></div></div></article>\n'
+    % (a, b, t, d, n, l) for a, b, t, d, n, l in CASOS)
+integ = grade = ''
+sofi = r"""<!-- S07 · Produtos: agentes em operação -->
+<section class="sec" id="operacao" aria-labelledby="opT">
+  <div class="wrap">
+    <div class="cab-e rv">
+      <h2 class="h2" id="opT">Agentes que já estão trabalhando</h2>
+      <p>O que eles fazem no dia a dia.</p>
+    </div>
+    <div class="casos">
+""" + casos + r"""    </div>
+  </div>
+</section>
+
+"""
+
+TEMPO = [('Gratuito', 'Diagnóstico', 'Um especialista entende o seu processo e aponta onde um agente gera mais resultado.'),
+         ('Primeiro recorte', 'MVP do agente', 'O agente roda numa parte do processo para validar com uso real.'),
+         ('No seu fluxo', 'Entrada na operação', 'O agente passa a trabalhar com a sua equipe, nos canais que ela já usa.'),
+         ('Contínuo', 'Evolução', 'Acompanhamos o uso e ensinamos novas tarefas ao agente.')]
+como = r"""<!-- S05 · Narrativa: como um projeto acontece -->
+<section class="sec" id="como-funciona" aria-labelledby="hwT">
+  <div class="wrap">
+    <div class="cab-e rv">
+      <h2 class="h2" id="hwT">Como um projeto acontece</h2>
+      <p>Do diagnóstico ao agente em operação, com a Rumo ao lado em cada etapa.</p>
+    </div>
+    <ol class="tempo rv">""" + ''.join('<li><span class="tag">%s</span><h3>%s</h3><p>%s</p></li>' % t for t in TEMPO) + r"""</ol>
+  </div>
+</section>
+
+"""
+
+FAQ2 = [
+ ('Preciso trocar os meus sistemas?', 'Não. A Rumo conecta a IA a ERPs, CRMs e sistemas legados com uma integração não invasiva, sem reestruturar a infraestrutura e sem parar a operação.'),
+ ('Os agentes são prontos?', 'São pontos de partida. Cada agente é construído e treinado sob medida para o processo, os dados e os sistemas da sua empresa.'),
+ ('O agente e os dados ficam com quem?', 'Com a sua empresa. O ecossistema é seu, sem depender de plataformas de terceiros.'),
+ ('Em quais canais os agentes atendem?', 'WhatsApp, voz, e-mail e redes sociais, conforme o processo. Um mesmo agente pode atender em mais de um canal.'),
+]
+faq = ('<!-- S13 · Perguntas frequentes -->\n<section class="sec" id="faq" aria-labelledby="fqT">\n  <div class="wrap">\n'
+       '    <div class="cab-e rv"><h2 class="h2" id="fqT">Perguntas antes de começar</h2><p>Não achou a sua? Escreva para o time e um especialista responde.</p><a class="link" href="mailto:comercial@rumosolucoes.com">comercial@rumosolucoes.com ' + SETA + '</a></div>\n    <div class="faq rv">\n'
+       + ''.join('      <div class="qa"><h3><button class="qa-q" type="button" aria-expanded="false" aria-controls="a%d">%s%s</button></h3><div class="qa-a" id="a%d" role="region"><div><p>%s</p></div></div></div>\n'
+                 % (i, q, PM, i, a) for i, (q, a) in enumerate(FAQ2))
+       + '    </div>\n  </div>\n</section>\n\n')
+
+MAIL = 'mailto:comercial@rumosolucoes.com?subject=' + 'Diagn%C3%B3stico%20de%20IA'
+form = r"""<!-- S14 · CTA final: contato com um especialista -->
+<section class="sec" id="contato" aria-labelledby="ctT">
+  <div class="wrap">
+    <div class="contato rv">
+      <span class="micro-l">Diagnóstico gratuito</span>
+      <h2 class="h1" id="ctT">Conte o que você quer <span class="tone">automatizar.</span></h2>
+      <p class="lead">Um especialista da Rumo responde e mapeia, sem custo, onde um agente gera mais resultado para a sua empresa.</p>
+      <div class="acts">""" + '<a class="btn btn-primary" href="' + MAIL + '">Quero meu diagnóstico ' + SETA + r"""</a><a class="link" href="https://rumoai.io" rel="noopener">Conheça a Rumo AI """ + SETA + r"""</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!--RODAPE-->
+
+"""
+hero = hero.replace('href="#proposta"', 'href="#contato"')
+
+# JS: sem formulário e sem os exemplos antigos; números contam ao entrar na tela
+js = js.replace("(function exemplos(){\n  const doc = $('#doc'), bi = $('#bi');", "(function exemplos(){\n  const doc = $('#doc'), bi = $('#bi'); if (!doc || !bi) return;")
+i = js.index('/* ---------- agentes: o link do card leva ao formulário')
+js = js[:i] + r"""/* ---------- abertura: os números contam ao entrar na tela ---------- */
+(function contar(){
+  const els = $$('[data-conta]'); if (!els.length) return;
+  const rodar = el => { const fim = +el.dataset.conta, de = +(el.dataset.de || 0), t0 = performance.now(), dur = 1200; const f = t => { const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = Math.round(de + (fim - de) * e); if (k < 1) requestAnimationFrame(f); }; requestAnimationFrame(f); };
+  if (reduce || !('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { io.unobserve(e.target); rodar(e.target); } }), { threshold: .6 });
+  els.forEach(el => io.observe(el));
+})();
+
+"""
+js_form_base = ''
+js_submit = "})();\n</script>\n</body></html>\n"

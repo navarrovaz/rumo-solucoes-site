@@ -1,0 +1,102 @@
+# ================== v15: áreas em cards grandes, agentes em acordeão e ícones no padrão da Terceirização ==================
+css += r"""
+/* ---------- v15 · ícone no padrão da Terceirização: disco escuro com aro, ícone ciano; acende e redesenha o traço no hover ---------- */
+.ict{width:56px;height:56px;border-radius:50%;flex:none;display:grid;place-items:center;background:radial-gradient(circle at 30% 25%,var(--color-ink-800),var(--color-ink-950) 70%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);color:var(--brand);transition:background-color var(--dur-fast) var(--ease-out),color var(--dur-fast) var(--ease-out),box-shadow var(--dur-base) var(--ease-out)}
+.ict .ico{width:22px;height:22px}
+.ict .ico *{stroke-dasharray:1;stroke-dashoffset:0}
+.ict.p{width:44px;height:44px}
+.ict.p .ico{width:18px;height:18px}
+.acende:hover .ict,.acende.on .ict,.acende[aria-expanded="true"] .ict,.acende:focus-visible .ict{background:var(--brand);color:var(--on-brand);box-shadow:0 0 0 6px rgba(0,172,229,.12),0 0 28px -6px rgba(0,172,229,.7)}
+.acende:hover .ict .ico *{animation:traca var(--dur-slow) var(--ease-out)}
+@keyframes traca{from{stroke-dashoffset:1}}
+
+/* ---------- v15 · áreas: título pequeno de apoio e três cards grandes ---------- */
+.areas-top{display:flex;flex-direction:column;gap:12px;margin-bottom:32px}
+.areas-top p{color:var(--fg-muted);font-size:var(--text-lead);line-height:var(--text-lead--line-height)}
+.areas3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.area3{display:flex;flex-direction:column;gap:28px;min-height:300px;padding:32px}
+.area3 .topo{display:flex;justify-content:space-between;align-items:center}
+.area3 .n{font-family:var(--font-mono);font-size:var(--text-label);color:var(--fg-subtle)}
+.area3 .nome{font-size:var(--text-h2);font-weight:500;letter-spacing:var(--text-h2--letter-spacing);line-height:var(--text-h2--line-height);margin-top:auto}
+.area3 .base{display:flex;justify-content:space-between;align-items:center;padding-top:20px;border-top:1px solid var(--border)}
+.area3 .base .tag{color:var(--fg-muted)}
+.area3 .ir{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;box-shadow:inset 0 0 0 1px var(--border-strong);color:var(--fg);transition:background-color var(--dur-fast),color var(--dur-fast),box-shadow var(--dur-fast)}
+.area3 .ir .ico{width:16px;height:16px}
+.area3:hover .ir{background:var(--brand);color:var(--on-brand);box-shadow:none}
+
+/* ---------- v15 · agentes de cada área em acordeão ---------- */
+.cat-tx .tagq{color:var(--fg-subtle)}
+.acc{list-style:none;margin:12px 0 0;padding:0;width:100%;border-top:1px solid var(--border)}
+.acc > li{border-bottom:1px solid var(--border)}
+.acc-b{width:100%;display:flex;align-items:center;gap:16px;padding:18px 0;background:none;border:0;text-align:left;color:var(--fg);cursor:pointer}
+.acc-b b{flex:1;font-size:var(--text-h4);font-weight:500;line-height:var(--text-h4--line-height);transition:color var(--dur-fast)}
+.acc-b .mais{width:32px;height:32px;border-radius:50%;flex:none;display:grid;place-items:center;box-shadow:inset 0 0 0 1px var(--border-strong);color:var(--fg-muted);transition:transform var(--dur-base) var(--ease-out),color var(--dur-fast),box-shadow var(--dur-fast)}
+.acc-b .mais .ico{width:14px;height:14px}
+.acc-b:hover b,.acc-b[aria-expanded="true"] b{color:var(--brand-text)}
+.acc-b[aria-expanded="true"] .mais{transform:rotate(45deg);color:var(--brand);box-shadow:inset 0 0 0 1px var(--brand)}
+.acc-b:focus-visible{outline:0}
+.acc-p{display:grid;grid-template-rows:0fr;transition:grid-template-rows var(--dur-base) var(--ease-out)}
+.acc-p.on{grid-template-rows:1fr}
+.acc-p > div{overflow:hidden}
+.acc-p .in{padding:0 0 22px 60px;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.acc-p p{color:var(--fg-muted)}
+@media (max-width:960px){.areas3{grid-template-columns:1fr}.area3{min-height:0}.acc-p .in{padding-left:0}}
+"""
+
+ICO_AREA2 = {'Vendas e marketing': I['chat'], 'Operações e processos': I['layers'], 'Inteligência e decisão': I['chart']}
+PLUS = svg('<path d="M12 5v14"/><path d="M5 12h14"/>')
+
+def icone(d, pequeno=False):
+    return '<span class="ict%s">%s</span>' % (' p' if pequeno else '', svg(d))
+
+intro = abre + r"""<!-- S04 · Serviços: as três áreas em que construímos agentes -->
+<section class="sec intro-cat" id="agentes" aria-labelledby="agT">
+  <div class="wrap">
+    <div class="areas-top rv">
+      <span class="micro-l" id="agT">Áreas de atuação</span>
+      <p>Construímos agentes de IA para três áreas da operação.</p>
+    </div>
+    <div class="areas3">
+""" + ''.join('      <a class="area3 cd lum acende rv" href="#%s"><span class="topo">%s<span class="n">%02d</span></span><span class="nome">%s</span><span class="base"><span class="tag">%d agentes</span><span class="ir">%s</span></span></a>\n'
+              % (IDS[a], icone(ICO_AREA2[a]), k + 1, a, len(ags), SETA) for k, (a, ags) in enumerate(AG)) + r"""    </div>
+  </div>
+</section>
+
+"""
+
+secs = ''
+for k, (area, ags) in enumerate(AG):
+    itens = ''
+    for j, (n, d) in enumerate(ags):
+        pid = 'ac%d_%d' % (k, j)
+        aberto = j == 0
+        itens += ('<li><button class="acc-b acende" type="button" aria-expanded="%s" aria-controls="%s">%s<b>%s</b><span class="mais">%s</span></button>'
+                  '<div class="acc-p%s" id="%s" role="region"><div><div class="in"><p>%s</p><a class="link" href="#contato">Quero este agente %s</a></div></div></div></li>'
+                  % ('true' if aberto else 'false', pid, icone(I2[n], True), n, PLUS, ' on' if aberto else '', pid, d, SETA))
+    secs += ('<!-- S04 · Serviços: agentes de %s -->\n<section class="sec" id="%s" aria-labelledby="ct%d">\n  <div class="wrap">\n    <div class="g12 cat-g%s">\n'
+             % (area.lower(), IDS[area], k, ' inv' if k == 1 else '')
+             + '      <div class="cat-tx rv"><span class="micro-l">%02d · Área</span><h2 class="h2" id="ct%d">%s</h2><p class="sub">%s</p><span class="tag tagq">%d agentes</span>' % (k + 1, k, area, SUB[area], len(ags))
+             + '<ul class="acc">' + itens + '</ul></div>\n'
+             + '      <div class="cat-vis rv">' + fone(CONVS[area]) + '</div>\n'
+             + '    </div>\n  </div>\n</section>\n\n')
+agentes = intro + secs
+
+# Como trabalhamos: ícones no mesmo padrão
+for ic, t, d, e in FL:
+    pass
+passos = ''.join('<button class="passo acende%s" type="button" data-i="%d"><span class="n">%02d</span>%s<span class="t">%s</span><span class="pp">%s</span><span class="entrega"><span class="tag">O que você recebe</span><b>%s</b></span></button>'
+                 % (' on' if i == 0 else '', i, i + 1, icone(I[ic]), t, d, e) for i, (ic, t, d, e) in enumerate(FL))
+como = como[:como.index('<div class="fluxo4 rv" id="fluxo4">')] + '<div class="fluxo4 rv" id="fluxo4"><span class="barra" aria-hidden="true"><i id="fluxoBarra"></i></span>' + passos + como[como.index('</div>\n  </div>\n</section>', como.index('<div class="fluxo4 rv" id="fluxo4">')):]
+css += ".passo .ict{margin:4px 0}\n.passo.on .ict{background:var(--brand);color:var(--on-brand);box-shadow:0 0 0 6px rgba(0,172,229,.12),0 0 28px -6px rgba(0,172,229,.7)}\n"
+
+js = js.replace("/* ---------- abertura: os números contam ao entrar na tela ---------- */", r"""/* ---------- agentes: acordeão por área, um aberto por vez; o traço dos ícones redesenha no hover ---------- */
+$$('.ict .ico *').forEach(p => p.setAttribute('pathLength', '1'));
+$$('.acc').forEach(acc => {
+  const bs = $$('.acc-b', acc);
+  bs.forEach(b => b.addEventListener('click', () => {
+    const abrir = b.getAttribute('aria-expanded') !== 'true';
+    bs.forEach(o => { const on = o === b && abrir; o.setAttribute('aria-expanded', on ? 'true' : 'false'); $('#' + o.getAttribute('aria-controls')).classList.toggle('on', on); });
+  }));
+});
+
+/* ---------- abertura: os números contam ao entrar na tela ---------- */""")

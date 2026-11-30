@@ -1,0 +1,126 @@
+# ================== v11: agentes em cards empilhados (padrão da Terceirização) com abas por agente e conversa ilustrativa (referência Octadesk) ==================
+css += r"""
+/* ---------- v11 · agentes: três cards empilhados, abas por agente e conversa ao lado ---------- */
+.pilha-ag{position:relative}
+.ag-c{position:sticky;display:block;margin-bottom:28px;min-height:620px}
+.ag-c:nth-child(1){top:96px}.ag-c:nth-child(2){top:168px}.ag-c:nth-child(3){top:240px}
+.ag-h{display:flex;align-items:center;gap:14px;height:72px;padding:0 24px;border-bottom:1px solid rgba(255,255,255,.08)}
+.ag-h .q{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 30% 25%,var(--color-ink-800),var(--color-ink-950) 70%);box-shadow:inset 0 0 0 1px rgba(0,172,229,.45),0 0 18px -6px rgba(0,172,229,.6);color:var(--brand)}
+.ag-h .q .ico{width:18px;height:18px}
+.ag-h b{font-weight:500}
+.ag-h .tag{margin-left:8px}
+.ag-h .btn{margin-left:auto}
+.ag-b{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;padding:48px;align-items:start}
+.ag-t{grid-column:1/7;display:flex;flex-direction:column;align-items:flex-start;gap:20px}
+.ag-v{grid-column:7/13}
+.abas-ag{list-style:none;margin:8px 0 0;padding:0;width:100%;border-top:1px solid var(--border)}
+.abas-ag li{border-bottom:1px solid var(--border)}
+.aba-ag{width:100%;display:flex;flex-direction:column;align-items:flex-start;gap:0;padding:16px 0;background:none;border:0;text-align:left;cursor:pointer;color:var(--fg-muted)}
+.aba-ag .nm{display:flex;align-items:center;gap:12px;font-size:var(--text-body);font-weight:500;transition:color var(--dur-fast) var(--ease-out)}
+.aba-ag .nm i{width:8px;height:8px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--border-strong);transition:background-color var(--dur-fast),box-shadow var(--dur-fast)}
+.aba-ag .ds{display:grid;grid-template-rows:0fr;transition:grid-template-rows var(--dur-base) var(--ease-out);font-size:var(--text-small);color:var(--fg-muted)}
+.aba-ag .ds > span{overflow:hidden;padding-left:20px}
+.aba-ag:hover .nm{color:var(--fg)}
+.aba-ag[aria-selected="true"] .nm{color:var(--fg)}
+.aba-ag[aria-selected="true"] .nm i{background:var(--brand);box-shadow:0 0 10px rgba(0,172,229,.8)}
+.aba-ag[aria-selected="true"] .ds{grid-template-rows:1fr}
+.aba-ag[aria-selected="true"] .ds > span{padding-top:8px}
+.aba-ag:focus-visible{outline:0}
+.aba-ag:focus-visible .nm{color:var(--brand-text)}
+.ag-v .palco{min-height:470px}
+.ag-v .msgs{min-height:320px}
+.ag-v .msg.sis{margin-top:4px}
+@media (max-width:960px){
+  .ag-c{position:relative;top:auto!important;min-height:0}
+  .ag-b{padding:28px}
+  .ag-t,.ag-v{grid-column:1/-1}
+  .ag-v{margin-top:28px}
+  .ag-h .tag{display:none}
+}
+@media (max-width:640px){.ag-h .btn{display:none}}
+"""
+
+ICO_AREA = {'Vendas e marketing': I['chat'], 'Operações e processos': I['layers'], 'Inteligência e decisão': I['chart']}
+TIT_AREA = {'Vendas e marketing': ('Leads atendidos', '24 horas por dia.'),
+            'Operações e processos': ('Tarefas repetitivas', 'fora da fila da equipe.'),
+            'Inteligência e decisão': ('Decisões com os dados', 'que você já tem.')}
+# conversas ilustrativas: (canal, [(quem, texto)]); quem = c (cliente ou equipe), a (agente), s (sistema)
+CONV = {
+ 'Agente Qualificador 24/7': ('WhatsApp', [('c', 'Oi, queria saber o valor para a minha empresa.'), ('a', 'Claro! Quantas pessoas vão usar no dia a dia?'), ('c', 'Umas 30.'), ('a', 'Perfeito. Passei o seu contato para um consultor, ele fala com você em instantes.'), ('s', 'Lead qualificado · enviado ao CRM')]),
+ 'Agente de Social Selling': ('Instagram', [('a', 'Vi que vocês abriram uma nova unidade, parabéns! Posso mostrar como outras lojas automatizam o atendimento?'), ('c', 'Pode sim, manda aí.'), ('a', 'Te enviei um resumo de 1 minuto. Quer marcar uma conversa?'), ('s', 'Conversa iniciada · Instagram')]),
+ 'Agente de Precificação Dinâmica': ('Equipe comercial', [('c', 'Qual o melhor preço para o produto X hoje?'), ('a', 'A demanda subiu e o estoque está baixo. Sugiro R$ 189, 6% acima do preço atual.'), ('c', 'Pode aplicar no site.'), ('s', 'Preço atualizado · e-commerce')]),
+ 'Agente de Marketing Preditivo': ('Equipe de marketing', [('c', 'Crie variações para a campanha de lançamento.'), ('a', 'Criei 24 variações e coloquei todas em teste. A versão 7 está convertendo o dobro.'), ('c', 'Concentra a verba nela.'), ('s', 'Campanha otimizada')]),
+ 'Agente de RPA Cognitivo': ('Financeiro', [('a', 'Li 42 e-mails de fornecedores hoje. Lancei 38 notas no ERP e separei 4 para revisão.'), ('c', 'Me mostra as 4.'), ('a', 'Enviei a lista com o motivo de cada uma.'), ('s', 'Notas lançadas · ERP')]),
+ 'Agente de Suporte “Nível Humano”': ('WhatsApp', [('c', 'Meu pedido ainda não chegou, e já é a segunda vez.'), ('a', 'Sinto muito, Ana. O pedido 4821 saiu ontem e chega amanhã até as 18h. Liberei frete grátis na sua próxima compra.'), ('c', 'Obrigada pela atenção!'), ('s', 'Atendimento resolvido')]),
+ 'Agente de Recrutamento': ('WhatsApp', [('a', 'Olá, Pedro! Seu currículo foi selecionado para a vaga de analista. Posso fazer três perguntas rápidas?'), ('c', 'Claro!'), ('a', 'Ótimo. Você tem disponibilidade para trabalho híbrido?'), ('s', 'Entrevista em andamento · RH')]),
+ 'Agente de Análise Contratual': ('Jurídico', [('c', 'Esse contrato tem multa por rescisão?'), ('a', 'Tem. A cláusula 9 prevê multa de 20% do valor restante, com aviso prévio de 30 dias.'), ('c', 'E o reajuste?'), ('a', 'Anual, pelo IPCA, na cláusula 5.')]),
+ 'Agente de Análise Preditiva': ('Equipe comercial', [('c', 'Quais clientes podem cancelar este mês?'), ('a', 'Encontrei 37 clientes com risco alto, a maioria sem uso há 15 dias. Quer uma campanha de retenção?'), ('c', 'Quero.'), ('s', 'Campanha criada · CRM')]),
+ 'Agente de Análise de Sentimento': ('Marketing', [('a', 'Alerta: as menções negativas à marca triplicaram nas últimas 2 horas, todas sobre atraso na entrega.'), ('c', 'De onde veio?'), ('a', 'De um post no Instagram com 12 mil visualizações. Já avisei o time de atendimento.'), ('s', 'Alerta enviado · atendimento')]),
+ 'Agente “Jarvis” de BI': ('Diretoria', [('c', 'Quanto vendemos em outubro por região?'), ('a', 'Sudeste R$ 1,2 mi, Sul R$ 640 mil e Nordeste R$ 410 mil. O Sul cresceu 18% sobre setembro.'), ('c', 'Gera o relatório.'), ('s', 'Relatório enviado · PDF')]),
+ 'Agente de Segurança': ('Segurança', [('a', 'Bloqueei uma compra de R$ 4.900 com o cartão de um cliente, 10 minutos depois de um login suspeito.'), ('c', 'Libera?'), ('a', 'Recomendo confirmar com o cliente. Enviei a verificação por SMS.'), ('s', 'Transação em análise')]),
+}
+import json as _json
+cards_ag = ''
+for k, (area, ags) in enumerate(AG):
+    t1, t2 = TIT_AREA[area]
+    abas = ''.join('<li><button class="aba-ag" type="button" role="tab" aria-selected="%s" tabindex="%s" data-ag="%s"><span class="nm"><i aria-hidden="true"></i>%s</span><span class="ds"><span>%s</span></span></button></li>'
+                   % ('true' if j == 0 else 'false', '0' if j == 0 else '-1', n.replace('"', '&quot;'), n, d) for j, (n, d) in enumerate(ags))
+    cards_ag += ('      <article class="ag-c cd lum" aria-labelledby="agC%d">\n' % k
+                 + '        <div class="ag-h"><span class="q">%s</span><b id="agC%d">%s</b><span class="tag">%d agentes</span><a class="btn btn-secondary sm" href="#contato">Quero um agente</a></div>\n' % (svg(ICO_AREA[area]), k, area, len(ags))
+                 + '        <div class="ag-b">\n'
+                 + '          <div class="ag-t"><span class="micro-l">%02d · %s</span><h3 class="h2">%s <span class="tone">%s</span></h3><ul class="abas-ag" role="tablist" aria-label="Agentes de %s">%s</ul></div>\n' % (k + 1, area, t1, t2, area.lower(), abas)
+                 + '          <div class="ag-v"><div class="palco"><div class="jan"><div class="jan-h"><div class="ag"><span class="cir">' + svg(I['bot']) + '</span><div><b class="jn"></b><br><span class="tag jc"></span></div></div><span class="tag">// exemplo</span></div>'
+                 + '<div class="msgs" aria-live="off"></div><div class="jan-p"><span>Conversa ilustrativa.</span><button class="rep" type="button" hidden>' + svg(I['refresh']) + 'Repetir</button></div></div></div></div>\n'
+                 + '        </div>\n      </article>\n')
+
+agentes = abre + r"""<!-- S04 · Serviços: os agentes em cards empilhados por área, com abas e conversa ilustrativa -->
+<section class="sec" id="agentes" aria-labelledby="agT">
+  <div class="wrap">
+    <div class="cab-e rv">
+      <h2 class="h2" id="agT">Um agente para cada área da sua empresa</h2>
+      <p>Escolha um agente e veja como ele trabalha.</p>
+      <a class="link" href="#contato">Falar com um especialista """ + SETA + r"""</a>
+    </div>
+    <div class="pilha-ag">
+""" + cards_ag + r"""    </div>
+  </div>
+</section>
+
+"""
+
+js = js.replace("/* ---------- abertura: os números contam ao entrar na tela ---------- */", r"""/* ---------- agentes: cada card tem abas; a aba escolhida mostra a descrição e digita a conversa ilustrativa ---------- */
+(function cardsAgentes(){
+  const CONV = """ + _json.dumps(CONV, ensure_ascii=False) + r""";
+  $$('.ag-c').forEach(card => {
+    const abas = $$('.aba-ag', card), box = $('.msgs', card), rep = $('.rep', card), nome = $('.jn', card), canal = $('.jc', card);
+    let fila = [], atual = abas[0];
+    const limpar = () => { fila.forEach(clearTimeout); fila = []; box.textContent = ''; rep.hidden = true; };
+    const bolha = (quem, txt) => { const m = document.createElement('div'); m.className = 'msg ' + (quem === 'a' ? 'age' : quem === 's' ? 'sis' : 'cli'); m.textContent = quem === 'a' ? '' : txt; box.appendChild(m); return m; };
+    const tocar = ab => {
+      limpar(); const c = CONV[ab.dataset.ag]; if (!c) return;
+      nome.textContent = ab.dataset.ag; canal.textContent = c[0];
+      if (reduce) { c[1].forEach(([q, t]) => { const m = bolha(q, t); m.textContent = t; m.classList.add('on'); }); return; }
+      let t = 250;
+      c[1].forEach(([q, txt]) => {
+        fila.push(setTimeout(() => {
+          const m = bolha(q, txt); requestAnimationFrame(() => m.classList.add('on'));
+          if (q === 'a') { const car = document.createElement('i'); car.className = 'car'; for (let k = 1; k <= txt.length; k++) fila.push(setTimeout(() => { m.textContent = txt.slice(0, k); if (k < txt.length) m.appendChild(car); }, 150 + k * 22)); }
+        }, t));
+        t += q === 'a' ? 150 + txt.length * 22 + 500 : 800;
+      });
+      fila.push(setTimeout(() => { rep.hidden = false; }, t));
+    };
+    const ativar = (ab, foco) => { abas.forEach(o => { const on = o === ab; o.setAttribute('aria-selected', on ? 'true' : 'false'); o.tabIndex = on ? 0 : -1; }); atual = ab; tocar(ab); if (foco) ab.focus(); };
+    abas.forEach((ab, i) => {
+      ab.addEventListener('click', () => ativar(ab));
+      ab.addEventListener('keydown', e => { const d = (e.key === 'ArrowDown' || e.key === 'ArrowRight') ? 1 : (e.key === 'ArrowUp' || e.key === 'ArrowLeft') ? -1 : 0; if (d) { e.preventDefault(); ativar(abas[(i + d + abas.length) % abas.length], true); } });
+    });
+    rep.addEventListener('click', () => tocar(atual));
+    nome.textContent = atual.dataset.ag; canal.textContent = (CONV[atual.dataset.ag] || [''])[0];
+    if (!('IntersectionObserver' in window)) { tocar(atual); return; }
+    const io = new IntersectionObserver(es => { if (es[0].isIntersecting) { io.disconnect(); tocar(atual); } }, { threshold: .35 });
+    io.observe(card);
+  });
+})();
+
+/* ---------- abertura: os números contam ao entrar na tela ---------- */""")

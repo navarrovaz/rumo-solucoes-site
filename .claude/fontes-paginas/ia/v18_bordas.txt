@@ -1,0 +1,24 @@
+# ================== v18: sem brilho externo; borda animada no card de área selecionado e no agente aberto, uma cor por área ==================
+css += r"""
+/* ---------- v18 · borda animada por área (ciano, verde, violeta; tokens da 2.9) e sem brilho externo ---------- */
+.area3{position:relative;overflow:hidden;isolation:isolate}
+.area3 > .topo,.area3 > .nome,.area3 > .base{position:relative;z-index:1}
+.area3 .giro::after{background:linear-gradient(180deg,var(--color-ink-925) 0%,var(--color-ink-950) 100%)}
+.area3[aria-selected="true"]{box-shadow:none}
+.area3[aria-selected="true"]::before,.area3[aria-selected="true"]::after{opacity:0}
+.area3[aria-selected="true"] .giro{opacity:1}
+.lista-ag .acc > li:has(.acc-b[aria-expanded="true"]){box-shadow:none}
+.c-ciano .giro::before{background:conic-gradient(from 0deg,rgba(0,172,229,0) 0deg,rgba(0,172,229,0) 200deg,var(--color-rumo-600) 260deg,var(--color-light-near) 320deg,var(--color-light-core) 345deg,rgba(0,172,229,0) 360deg)}
+.c-verde .giro::before{background:conic-gradient(from 0deg,rgba(61,220,151,0) 0deg,rgba(61,220,151,0) 200deg,rgba(61,220,151,.45) 260deg,var(--color-neon-green) 320deg,var(--color-light-core) 345deg,rgba(61,220,151,0) 360deg)}
+.c-violeta .giro::before{background:conic-gradient(from 0deg,rgba(155,140,255,0) 0deg,rgba(155,140,255,0) 200deg,rgba(155,140,255,.45) 260deg,var(--color-neon-violet) 320deg,var(--color-light-core) 345deg,rgba(155,140,255,0) 360deg)}
+"""
+COR = ['c-ciano', 'c-verde', 'c-violeta']
+GIRO = '<span class="giro" aria-hidden="true"></span>'
+for k in range(3):
+    a = 'role="tab" id="ar%d"' % k
+    assert agentes.count(a) == 1
+    agentes = agentes.replace('<button class="area3 cd lum acende" type="button" ' + a, '<button class="area3 cd lum acende %s" type="button" ' % COR[k] + a)
+    b = '<ul class="acc" role="tabpanel" id="ls%d"' % k
+    assert agentes.count(b) == 1
+    agentes = agentes.replace(b, '<ul class="acc %s" role="tabpanel" id="ls%d"' % (COR[k], k))
+agentes = agentes.replace('<span class="topo"><span class="ict">', GIRO + '<span class="topo"><span class="ict">')

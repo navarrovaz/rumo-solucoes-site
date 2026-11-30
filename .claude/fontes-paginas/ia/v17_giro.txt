@@ -1,0 +1,14 @@
+# ================== v17: o agente aberto ganha a luz neon girando sozinha pela borda (exceção à 9.5, pedido do usuário) ==================
+css += r"""
+/* ---------- v17 · agente aberto: luz neon girando pela borda ---------- */
+.lista-ag .acc > li{background:var(--color-ink-900);overflow:hidden;isolation:isolate}
+.lista-ag .acc > li:hover{background:var(--color-ink-850)}
+.lista-ag .acc-b,.lista-ag .acc-p{position:relative;z-index:1}
+.giro{position:absolute;inset:0;border-radius:inherit;overflow:hidden;z-index:0;opacity:0;pointer-events:none;transition:opacity var(--dur-base) var(--ease-out)}
+.giro::before{content:"";position:absolute;left:50%;top:50%;width:160%;aspect-ratio:1;transform:translate(-50%,-50%);background:conic-gradient(from 0deg,rgba(0,172,229,0) 0deg,rgba(0,172,229,0) 200deg,var(--color-rumo-600) 260deg,var(--color-light-near) 320deg,var(--color-light-core) 345deg,rgba(0,172,229,0) 360deg);animation:volta calc(var(--dur-cinematic) * 3) linear infinite}
+.giro::after{content:"";position:absolute;inset:1px;border-radius:inherit;background:var(--color-ink-900)}
+.lista-ag .acc > li:has(.acc-b[aria-expanded="true"]) .giro{opacity:1}
+.lista-ag .acc > li:has(.acc-b[aria-expanded="true"])::before,.lista-ag .acc > li:has(.acc-b[aria-expanded="true"])::after{opacity:0}
+.lista-ag .acc > li:has(.acc-b[aria-expanded="true"]){background:var(--color-ink-900);box-shadow:0 0 40px -14px rgba(0,172,229,.6)}
+"""
+agentes = agentes.replace('<li class="lum"><button class="acc-b"', '<li class="lum"><span class="giro" aria-hidden="true"></span><button class="acc-b"')

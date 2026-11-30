@@ -48,28 +48,28 @@
   --text-display: clamp(2.75rem, 5.6vw, 5rem);
   --text-display--line-height: 1.02;
   --text-display--letter-spacing: -0.04em;
-  --text-display--font-weight: 600;
+  --text-display--font-weight: 500;
 
   --text-h1: clamp(2.5rem, 4.4vw, 4rem);
   --text-h1--line-height: 1.04;
-  --text-h1--letter-spacing: -0.035em;
-  --text-h1--font-weight: 600;
+  --text-h1--letter-spacing: -0.04em;
+  --text-h1--font-weight: 500;
 
   /* Título de hero em linha larga (v0.8.9, E44): duas linhas, a primeira de ponta a ponta do grid de 1440px */
   --text-hero-wide: clamp(2.25rem, 4.1vw, 3.75rem);
   --text-hero-wide--line-height: 1.04;
-  --text-hero-wide--letter-spacing: -0.035em;
-  --text-hero-wide--font-weight: 600;
+  --text-hero-wide--letter-spacing: -0.04em;
+  --text-hero-wide--font-weight: 500;
 
   --text-h2: clamp(2rem, 3.4vw, 3rem);
   --text-h2--line-height: 1.08;
-  --text-h2--letter-spacing: -0.03em;
-  --text-h2--font-weight: 600;
+  --text-h2--letter-spacing: -0.04em;
+  --text-h2--font-weight: 500;
 
   --text-h3: clamp(1.375rem, 2vw, 1.75rem);
   --text-h3--line-height: 1.2;
   --text-h3--letter-spacing: -0.02em;
-  --text-h3--font-weight: 600;
+  --text-h3--font-weight: 500;
 
   --text-h4: clamp(1.125rem, 1.4vw, 1.25rem);
   --text-h4--line-height: 1.3;

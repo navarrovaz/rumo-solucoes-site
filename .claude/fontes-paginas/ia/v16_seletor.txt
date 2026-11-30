@@ -1,0 +1,78 @@
+# ================== v16: as áreas viram seletores e a seção seguinte mostra só o acordeão da área escolhida ==================
+css += r"""
+/* ---------- v16 · áreas como seletores: a escolhida fica grifada, as outras esmaecidas ---------- */
+.area3{font:inherit;width:100%;border:0;text-align:left;color:var(--fg);cursor:pointer;opacity:.42;transition:opacity var(--dur-base) var(--ease-out),box-shadow var(--dur-base) var(--ease-out)}
+.area3:hover{opacity:.75}
+.area3[aria-selected="true"]{opacity:1;box-shadow:inset 0 0 0 1px rgba(0,172,229,.65),0 0 48px -16px rgba(0,172,229,.55)}
+.area3[aria-selected="true"] .ict{background:var(--brand);color:var(--on-brand);box-shadow:0 0 0 6px rgba(0,172,229,.12),0 0 28px -6px rgba(0,172,229,.7)}
+.area3[aria-selected="true"] .ir{background:var(--brand);color:var(--on-brand);box-shadow:none}
+.area3:focus-visible{outline:0;opacity:1;box-shadow:0 0 0 3px rgba(0,172,229,.45)}
+
+/* ---------- v16 · acordeão limpo, de ponta a ponta do grid ---------- */
+.lista-ag{padding-top:48px}
+.lista-ag .acc{margin:0}
+.lista-ag .acc[hidden]{display:none}
+.lista-ag .acc.in{animation:cfEntra var(--dur-base) var(--ease-out)}
+.lista-ag::before{display:none}
+.lista-ag .acc{border-top:0;display:flex;flex-direction:column;gap:10px}
+.lista-ag .acc > li{position:relative;border-bottom:0;border-radius:var(--radius-lg);background:rgba(255,255,255,.045);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);transition:background-color var(--dur-fast) var(--ease-out),box-shadow var(--dur-base) var(--ease-out)}
+.lista-ag .acc > li:hover{background:rgba(255,255,255,.075)}
+.lista-ag .acc > li:has(.acc-b[aria-expanded="true"]){box-shadow:0 0 0 1px rgba(0,172,229,.08),0 0 36px -12px rgba(0,172,229,.55)}
+.lista-ag .acc > li:has(.acc-b[aria-expanded="true"])::before{background:linear-gradient(135deg,rgba(191,239,255,.75),rgba(0,172,229,.55) 35%,rgba(0,90,120,.25) 65%,rgba(127,216,245,.6))}
+.lista-ag .acc-b:hover b,.lista-ag .acc-b[aria-expanded="true"] b{color:var(--fg)}
+.lista-ag .acc-b[aria-expanded="true"] .mais{color:var(--fg);box-shadow:inset 0 0 0 1px var(--border-strong)}
+.lista-ag .acc-b{padding:22px 28px;gap:24px}
+.lista-ag .acc-b b{font-size:var(--text-h4)}
+.lista-ag .acc-p .in{padding:0 28px 24px;flex-direction:row;justify-content:space-between;align-items:flex-end;gap:48px}
+.lista-ag .acc-p p{max-width:720px;font-size:var(--text-body)}
+.lista-ag .acc-p .link{white-space:nowrap}
+@media (max-width:960px){.lista-ag .acc-p .in{flex-direction:column;align-items:flex-start;gap:14px}}
+"""
+
+intro = abre + r"""<!-- S04 · Serviços: as três áreas; a escolhida define os agentes listados logo abaixo -->
+<section class="sec intro-cat" id="agentes" aria-labelledby="agT">
+  <div class="wrap">
+    <div class="areas-top rv">
+      <span class="micro-l" id="agT">Áreas de atuação</span>
+      <p>Construímos agentes de IA para três áreas da operação. Escolha uma para ver os agentes.</p>
+    </div>
+    <div class="areas3 rv" role="tablist" aria-label="Áreas de atuação">
+""" + ''.join('      <button class="area3 cd lum acende" type="button" role="tab" id="ar%d" aria-controls="ls%d" aria-selected="%s" tabindex="%s"><span class="topo">%s<span class="n">%02d</span></span><span class="nome">%s</span><span class="base"><span class="tag">%d agentes</span><span class="ir">%s</span></span></button>\n'
+              % (k, k, 'true' if k == 0 else 'false', '0' if k == 0 else '-1', icone(ICO_AREA2[a]), k + 1, a, len(ags), svg('<path d="M12 5v14"/><path d="m19 12-7 7-7-7"/>')) for k, (a, ags) in enumerate(AG)) + r"""    </div>
+  </div>
+</section>
+
+"""
+
+listas = ''
+for k, (area, ags) in enumerate(AG):
+    itens = ''
+    for j, (n, d) in enumerate(ags):
+        pid = 'ac%d_%d' % (k, j)
+        aberto = j == 0
+        itens += ('<li class="lum"><button class="acc-b" type="button" aria-expanded="%s" aria-controls="%s"><b>%s</b><span class="mais">%s</span></button>'
+                  '<div class="acc-p%s" id="%s" role="region"><div><div class="in"><p>%s</p><a class="link" href="#contato">Quero este agente %s</a></div></div></div></li>'
+                  % ('true' if aberto else 'false', pid, n, PLUS, ' on' if aberto else '', pid, d, SETA))
+    listas += '    <ul class="acc" role="tabpanel" id="ls%d" aria-labelledby="ar%d"%s>%s</ul>\n' % (k, k, '' if k == 0 else ' hidden', itens)
+agentes = intro + r"""<!-- S04 · Serviços: os agentes da área escolhida, em acordeão -->
+<section class="sec lista-ag" id="lista-agentes" aria-label="Agentes da área escolhida">
+  <div class="wrap">
+""" + listas + r"""  </div>
+</section>
+
+"""
+
+js = js.replace("/* ---------- abertura: os números contam ao entrar na tela ---------- */", r"""/* ---------- áreas: o card escolhido define a lista de agentes da seção seguinte ---------- */
+(function areas(){
+  const bs = $$('.area3[role="tab"]'); if (!bs.length) return;
+  const ativar = (b, foco) => {
+    bs.forEach(o => { const on = o === b; o.setAttribute('aria-selected', on ? 'true' : 'false'); o.tabIndex = on ? 0 : -1; const p = $('#' + o.getAttribute('aria-controls')); p.hidden = !on; if (on) { p.classList.remove('in'); void p.offsetWidth; p.classList.add('in'); } });
+    if (foco) b.focus();
+  };
+  bs.forEach((b, i) => {
+    b.addEventListener('click', () => { ativar(b); if (innerWidth < 961) $('#lista-agentes').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); });
+    b.addEventListener('keydown', e => { const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { e.preventDefault(); ativar(bs[(i + d + bs.length) % bs.length], true); } });
+  });
+})();
+
+/* ---------- abertura: os números contam ao entrar na tela ---------- */""")

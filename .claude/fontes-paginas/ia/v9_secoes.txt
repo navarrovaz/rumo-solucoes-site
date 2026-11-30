@@ -1,0 +1,82 @@
+# ================== v9: números de mercado com fonte, agentes separados com a característica de cada um, sem Sófi e Recrutamento ==================
+css += r"""
+/* ---------- v9 · números de mercado e agentes por área ---------- */
+.nums3 .fonte{font-family:var(--font-mono);font-size:var(--text-mono-micro);letter-spacing:var(--text-mono-micro--letter-spacing);text-transform:uppercase;color:var(--fg-subtle)}
+.nums3 .fonte a{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--border-strong)}
+.nums3 .fonte a:hover{color:var(--fg)}
+.areas-ag{border-bottom:1px solid var(--border)}
+.area-ag{padding:48px 0;border-top:1px solid var(--border);align-items:start}
+.area-ag .cab-a{grid-column:1/5;display:flex;flex-direction:column;gap:14px;position:sticky;top:120px}
+.area-ag .cab-a .n{font-family:var(--font-mono);font-size:var(--text-label);color:var(--brand-text)}
+.area-ag .cab-a h3{font-size:var(--text-h3);font-weight:500;letter-spacing:var(--text-h3--letter-spacing);line-height:var(--text-h3--line-height)}
+.area-ag .cab-a .tag{color:var(--fg-subtle)}
+.ags4{grid-column:5/13;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));list-style:none;margin:0;padding:0;border-top:1px solid var(--border);border-left:1px solid var(--border)}
+.ags4 li{border-right:1px solid var(--border);border-bottom:1px solid var(--border)}
+.ags4 a{position:relative;display:flex;flex-direction:column;gap:10px;height:100%;padding:28px 56px 28px 28px;transition:background-color var(--dur-fast) var(--ease-out)}
+.ags4 b{font-weight:500;font-size:var(--text-h4);line-height:var(--text-h4--line-height);transition:color var(--dur-fast) var(--ease-out)}
+.ags4 span{color:var(--fg-muted);font-size:var(--text-small)}
+.ags4 .ir{position:absolute;right:20px;top:26px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:var(--fg-subtle);box-shadow:inset 0 0 0 1px var(--border);transition:background-color var(--dur-fast),color var(--dur-fast),box-shadow var(--dur-fast)}
+.ags4 .ir .ico{width:13px;height:13px}
+.ags4 a:hover,.ags4 a:focus-visible{background:rgba(0,172,229,.05);outline:0}
+.ags4 a:hover b,.ags4 a:focus-visible b{color:var(--brand-text)}
+.ags4 a:hover .ir,.ags4 a:focus-visible .ir{background:var(--brand);color:var(--on-brand);box-shadow:none}
+@media (max-width:960px){.area-ag .cab-a{grid-column:1/-1;position:static;margin-bottom:24px}.ags4{grid-column:1/-1}}
+@media (max-width:640px){.ags4{grid-template-columns:1fr}}
+"""
+
+NUMS = [
+ ('88%', 'das empresas já usam IA em pelo menos uma área do negócio', 'McKinsey, The State of AI 2025', 'https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-2025'),
+ ('17%', 'das empresas brasileiras usam aplicações de IA', 'Cetic.br, TIC Empresas 2025', 'https://cetic.br/media/docs/publicacoes/2/pt-br/20260831091252/TIC_EMPRESAS_2025_PT_RE.pdf'),
+ ('80%', 'dos atendimentos de rotina devem ser resolvidos por agentes de IA até 2029', 'Gartner, 2025', 'https://www.gartner.com/en/newsroom/press-releases/2025-03-05-gartner-predicts-agentic-ai-will-autonomously-resolve-80-percent-of-common-customer-service-issues-without-human-intervention-by-20290'),
+]
+abre = r"""<!-- S03 · Manifesto e prova: a frase de abertura e três números do mercado, com fonte -->
+<section class="sec abre" id="sobre" aria-label="Sobre a Rumo AI">
+  <div class="wrap">
+    <p class="frase rv">Enquanto muitos só integram ferramentas prontas, a Rumo constrói. São quase três décadas desenvolvendo software e sustentando TI de missão crítica, <span class="tone">agora aplicadas a agentes que operam sozinhos e decidem em tempo real.</span></p>
+    <div class="nums3 rv">
+""" + ''.join('      <div><span class="big"><span data-conta="%s">%s</span>%%</span><span class="leg">%s</span><span class="fonte">Fonte: <a href="%s" rel="noopener" target="_blank">%s</a></span></div>\n'
+              % (v.rstrip('%'), v.rstrip('%'), l, u, f) for v, l, f, u in NUMS) + r"""    </div>
+  </div>
+</section>
+
+"""
+css += ".nums3 div > span.leg{color:var(--fg-muted);font-size:var(--text-small)}\n.nums3 div > span:last-child.fonte{font-size:var(--text-mono-micro);color:var(--fg-subtle)}\n"
+
+AG = [
+ ('Vendas e marketing', [
+   ('Agente Qualificador 24/7', 'Converte leads via WhatsApp e Voz, entregando clientes prontos para o time comercial.'),
+   ('Agente de Social Selling', 'Prospecção e engajamento automático no Instagram de forma humanizada e contínua.'),
+   ('Agente de Precificação Dinâmica', 'Otimiza o valor de produtos e serviços em tempo real com base em dados e comportamento de mercado.'),
+   ('Agente de Marketing Preditivo', 'Cria e testa centenas de anúncios com foco em máxima conversão.')]),
+ ('Operações e processos', [
+   ('Agente de RPA Cognitivo', 'Automatiza tarefas repetitivas lendo e interpretando documentos e e-mails complexos.'),
+   ('Agente de Suporte “Nível Humano”', 'Atende com empatia, memória e contexto, reproduzindo a qualidade do seu melhor atendente.'),
+   ('Agente de Recrutamento', 'Realiza triagem de currículos e conduz entrevistas iniciais automaticamente.'),
+   ('Agente de Análise Contratual', 'Lê PDFs jurídicos e responde dúvidas sobre cláusulas e termos contratuais.')]),
+ ('Inteligência e decisão', [
+   ('Agente de Análise Preditiva', 'Antecipação de churn, demanda de mercado e comportamento do cliente (LTV).'),
+   ('Agente de Análise de Sentimento', 'Monitora a reputação da marca nas redes e analisa emoções em tempo real.'),
+   ('Agente “Jarvis” de BI', 'Permite conversar com os dados da sua empresa e gerar relatórios em linguagem natural.'),
+   ('Agente de Segurança', 'Detecta fraudes e comportamentos suspeitos automaticamente.')]),
+]
+blocos = ''
+for k, (area, ags) in enumerate(AG):
+    blocos += ('      <div class="area-ag g12">\n        <div class="cab-a"><span class="n">%02d</span><h3>%s</h3><span class="tag">%d agentes</span></div>\n        <ul class="ags4">'
+               % (k + 1, area, len(ags))
+               + ''.join('<li><a href="#contato"><b>%s</b><span>%s</span><span class="ir">%s</span></a></li>' % (n, d, ARROW) for n, d in ags)
+               + '</ul>\n      </div>\n')
+agentes = abre + r"""<!-- S04 · Serviços: os agentes, separados por área, cada um com a sua característica -->
+<section class="sec" id="agentes" aria-labelledby="agT">
+  <div class="wrap">
+    <div class="cab-e rv">
+      <h2 class="h2" id="agT">Um agente para cada área da sua empresa</h2>
+      <p>Construídos sob medida, a partir de um diagnóstico gratuito.</p>
+      <a class="link" href="#contato">Falar com um especialista """ + SETA + r"""</a>
+    </div>
+    <div class="areas-ag rv">
+""" + blocos + r"""    </div>
+  </div>
+</section>
+
+"""
+sofi = ''

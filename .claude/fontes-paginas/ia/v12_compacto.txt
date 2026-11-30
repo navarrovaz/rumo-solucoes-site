@@ -1,0 +1,9 @@
+# ================== v12: cards dos agentes mais compactos ==================
+css += r"""
+.ag-c{min-height:0;margin-bottom:20px}
+.ag-b{padding:36px 48px 40px}
+.ag-v .palco{min-height:0;padding:20px}
+.ag-v .msgs{min-height:268px;padding:16px}
+.ag-t{gap:16px}
+.aba-ag{padding:13px 0}
+"""

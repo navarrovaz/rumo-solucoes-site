@@ -1,0 +1,104 @@
+# ================== v22: consultoria com a ampulheta de pixels da Home por trás e o card no padrão do "Vamos conversar" ==================
+css += r"""
+/* ---------- v22 · consultoria: pixels da Home (ampulheta) atrás do card; card no padrão do CTA final da Home ---------- */
+.cs{position:relative;overflow:hidden;isolation:isolate;padding-block:var(--section-y)}
+.cs-areia{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:-1;pointer-events:none}
+.cs-card{position:relative;min-height:480px;border-radius:var(--radius-panel);overflow:hidden;isolation:isolate;background:var(--color-ink-950);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),0 40px 90px -40px rgba(5,5,5,.95);display:flex;align-items:center;justify-content:center;text-align:center;padding:72px 48px}
+.cs-dots{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.cs-lt{position:absolute;inset:0 0 auto 0;height:360px;z-index:-1;pointer-events:none;mix-blend-mode:screen;background:linear-gradient(90deg,transparent 18%,rgba(127,216,245,.35) 35%,rgba(242,251,255,.8) 50%,rgba(127,216,245,.35) 65%,transparent 82%) top/100% 1px no-repeat,radial-gradient(38% 80% at 50% 0%,rgba(191,239,255,.22),rgba(127,216,245,.16) 14%,rgba(0,172,229,.1) 38%,rgba(0,90,120,.04) 68%,transparent 100%)}
+.cs-veil{position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(46% 44% at 50% 52%,rgba(5,5,5,.92),rgba(5,5,5,.6) 55%,rgba(5,5,5,0) 100%)}
+.cs-in{display:flex;flex-direction:column;align-items:center;gap:24px;max-width:720px}
+.cs-in .lead{max-width:560px}
+.cs-acts{display:flex;gap:24px;align-items:center;flex-wrap:wrap;justify-content:center;margin-top:8px}
+@media (max-width:640px){.cs-card{padding:48px 24px;min-height:0}}
+"""
+MAILR2 = 'mailto:comercial@rumosolucoes.com?subject=' + 'Agendar%20reuni%C3%A3o%20sobre%20IA'
+MAILE = 'mailto:comercial@rumosolucoes.com?subject=' + 'Falar%20com%20um%20especialista%20em%20IA'
+novo_cs = (r"""<!-- S14 · CTA final: consultoria para descobrir o que automatizar, com os pixels da Home por trás -->
+<section class="cs" id="contato" aria-labelledby="ctT">
+  <canvas class="cs-areia" id="csAreia" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="cs-card rv" id="csCard">
+      <canvas class="cs-dots" id="csDots" aria-hidden="true"></canvas>
+      <span class="cs-lt" aria-hidden="true"></span><span class="cs-veil" aria-hidden="true"></span>
+      <div class="cs-in">
+        <span class="micro-l">Consultoria</span>
+        <h2 class="h2" id="ctT">Ainda não sabe <span class="tone">o que automatizar?</span></h2>
+        <p class="lead">Agende uma reunião. Um especialista da Rumo mapeia com você o que dá para automatizar na sua empresa, sem custo.</p>
+        <div class="cs-acts">""" + '<a class="btn btn-primary lg" href="' + MAILR2 + '">Agendar uma reunião ' + SETA + '</a><a class="link" href="' + MAILE + '">Falar com um especialista ' + SETA + '</a>' + r"""</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+""")
+_i = como.index('<!-- S14 · CTA final')
+como = como[:_i] + novo_cs
+
+js = js.replace("/* ---------- abertura: os números contam ao entrar na tela ---------- */", r"""/* ---------- consultoria: ampulheta de pixels da Home (S19) atrás do card ---------- */
+(function areia(){
+  const cv = $('#csAreia'); if (!cv) return;
+  const box = cv.parentElement, ctx = cv.getContext('2d');
+  const tok = getComputedStyle(document.documentElement);
+  const rgb = n => { const h = tok.getPropertyValue(n).trim().replace('#', ''); return [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16)).join(','); };
+  const CI = rgb('--color-rumo-500'), CL = rgb('--color-light-near'), CE = rgb('--color-rumo-800'), CW = rgb('--color-light-core');
+  const G = 6;
+  let W = 0, H = 0, cx = 0, cy = 0, meia = 0, cintura = 0, campo = null, parts = [], rodando = false, last = 0;
+  const altura = x => cintura + (meia - cintura) * Math.pow(Math.min(1, Math.abs(x - cx) / cx), 1.35);
+  const snap = v => Math.round(v / G) * G;
+  function montar(){
+    const r = box.getBoundingClientRect(); W = r.width; H = r.height;
+    const dpr = Math.min(1.5, devicePixelRatio || 1); cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    cx = W / 2; cy = H / 2; meia = Math.min(H * .34, 300); cintura = 60;
+    campo = document.createElement('canvas'); campo.width = cv.width; campo.height = cv.height;
+    const c = campo.getContext('2d'); c.setTransform(dpr, 0, 0, dpr, 0, 0);
+    for (let x = 0; x <= W; x += G) { const h = altura(x); for (let y = snap(cy - h); y <= cy + h; y += G) { const borda = Math.abs(y - cy) / h, perto = 1 - Math.min(1, Math.abs(x - cx) / cx), a = (.05 + .22 * perto) * (1 - borda * .6) * (.4 + Math.random() * .6); c.fillStyle = 'rgba(' + (Math.random() < .5 ? CE : CI) + ',' + a.toFixed(3) + ')'; c.fillRect(x - 1.5, y - 1.5, 3, 3); } }
+    parts = Array.from({ length: Math.round(W / 4) }, () => nova(Math.random() * W));
+  }
+  const nova = x => ({ x, v: (Math.random() * 2 - 1), s: 50 + Math.random() * 110, b: Math.random() < .08 });
+  function quadro(dt){
+    ctx.clearRect(0, 0, W, H); ctx.drawImage(campo, 0, 0, W, H);
+    for (const p of parts) {
+      p.x += p.s * dt * (1 + 1.4 * (1 - Math.min(1, Math.abs(p.x - cx) / cx)));
+      if (p.x > W + 12) Object.assign(p, nova(-12));
+      for (let k = 3; k >= 0; k--) { const x = p.x - k * G, h = altura(x), y = snap(cy + p.v * h), perto = 1 - Math.min(1, Math.abs(x - cx) / cx); const a = (1 - k / 4) * (.35 + .65 * perto); ctx.fillStyle = 'rgba(' + (k === 0 ? (p.b ? CW : CL) : CI) + ',' + a.toFixed(3) + ')'; ctx.fillRect(snap(x) - 1.5, y - 1.5, 3, 3); }
+    }
+    for (let k = 0; k < 24; k++) { const x = snap(cx + (Math.random() * 2 - 1) * cx * .5), h = altura(x), y = snap(cy + (Math.random() * 2 - 1) * h); ctx.fillStyle = 'rgba(' + CL + ',' + (.3 + Math.random() * .5).toFixed(2) + ')'; ctx.fillRect(x - 1.5, y - 1.5, 3, 3); }
+  }
+  function laco(ts){ if (!rodando) return; const dt = Math.min(.05, (ts - (last || ts)) / 1000); last = ts; quadro(dt); requestAnimationFrame(laco); }
+  montar(); quadro(0);
+  addEventListener('resize', () => { montar(); quadro(0); });
+  if (reduce || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(es => { const v = es[0].isIntersecting; if (v && !rodando) { rodando = true; last = 0; requestAnimationFrame(laco); } rodando = v; }).observe(box);
+})();
+
+/* ---------- consultoria: grade de pontos com foco de luz que segue o cursor, como o CTA final da Home ---------- */
+(function pontos(){
+  const cv = $('#csDots'), card = $('#csCard'); if (!cv) return;
+  const c = cv.getContext('2d');
+  const tok = getComputedStyle(document.documentElement);
+  const rgb = n => { const h = tok.getPropertyValue(n).trim().replace('#', ''); return [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16)).join(','); };
+  const CW = rgb('--color-light-core'), CL = rgb('--color-light-near');
+  let W, H, sx, sy, tx, ty, rodando = false;
+  function medir(){ const r = cv.getBoundingClientRect(); W = r.width; H = r.height; const dpr = Math.min(1.5, devicePixelRatio || 1); cv.width = W * dpr; cv.height = H * dpr; c.setTransform(dpr, 0, 0, dpr, 0, 0); sx = tx = W / 2; sy = ty = H * .42; }
+  function desenhar(t){
+    c.clearRect(0, 0, W, H);
+    if (!fine && !reduce) { tx = W / 2 + Math.sin(t * .0004) * W * .18; ty = H * .42 + Math.cos(t * .0003) * H * .12; }
+    sx += (tx - sx) * .12; sy += (ty - sy) * .12;
+    const R = 320;
+    for (let x = 12; x < W; x += 24) for (let y = 12; y < H; y += 24) {
+      const d = Math.hypot(x - sx, y - sy), k = Math.max(0, 1 - d / R), e = k * k * (3 - 2 * k);
+      c.fillStyle = 'rgba(' + (e > .02 ? CL : CW) + ',' + (.1 + e * .55).toFixed(3) + ')';
+      c.beginPath(); c.arc(x, y, .8 + e * 1.1, 0, 6.283); c.fill();
+    }
+  }
+  function laco(t){ if (rodando) desenhar(t); requestAnimationFrame(laco); }
+  medir(); addEventListener('resize', medir);
+  card.addEventListener('pointermove', e => { const r = cv.getBoundingClientRect(); tx = e.clientX - r.left; ty = e.clientY - r.top; });
+  card.addEventListener('pointerleave', () => { tx = W / 2; ty = H * .42; });
+  if (reduce || !('IntersectionObserver' in window)) { desenhar(0); return; }
+  new IntersectionObserver(es => { rodando = es[0].isIntersecting; }).observe(card);
+  requestAnimationFrame(laco);
+})();
+
+/* ---------- abertura: os números contam ao entrar na tela ---------- */""")

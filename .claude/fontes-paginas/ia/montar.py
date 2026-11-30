@@ -39,7 +39,7 @@ head = r'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta n
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="../../design-system/tokens.css">
 <style>
-/* Inteligência Artificial (Rumo AI): hero de referência aigentx e blocagem de referência taskxen, no escuro da Rumo, grid de 12 colunas do .wrap (1440px), acento ciano (2.5). Valores em design-system/tokens.css · design system v0.8.7 */
+/* Inteligência Artificial (Rumo AI): hero de referência aigentx e blocagem de referência taskxen, no escuro da Rumo, grid de 12 colunas do .wrap (1440px), acento ciano (2.5). Valores em design-system/tokens.css · design system v0.8.13 */
 :root{color-scheme:dark}
 /*CSS_BASE*/
 
@@ -2366,5 +2366,7 @@ js = js.replace("/* ---------- abertura: os números contam ao entrar na tela --
 
 saida = (head + comum + pill + marquee + css + etapas_faq_form + resp + hero + agentes + integ + grade + sofi + como + faq + form
          + js_base + js + js_etapas + js_faq + js_form_base.replace('/* ---------- formulário (envio desligado) ---------- */', '/* ---------- formulário (envio pelo e-mail do visitante) ---------- */') + js_submit)
+# perguntas frequentes no celular: cabeçalho em uma coluna (a regra precisa vir depois das duas definições de .cab-e)
+saida = saida.replace('</style></head>', '@media (max-width:960px){.cab-e{grid-template-columns:1fr}.cab-e .link{grid-column:1;grid-row:auto}}\n</style></head>', 1)
 io.open(os.path.join(aqui, 'modelo.html'), 'w', encoding='utf-8').write(saida)
 print('ok', len(saida))

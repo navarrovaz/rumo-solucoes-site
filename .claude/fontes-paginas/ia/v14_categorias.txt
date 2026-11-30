@@ -1,0 +1,154 @@
+# ================== v14: uma seção por categoria (clean) com o celular do WhatsApp solto, e o Como trabalhamos refeito ==================
+css += r"""
+/* ---------- v14 · categorias: uma seção por área, lista clean e celular solto ---------- */
+.intro-cat{padding-bottom:0}
+.atalhos{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.atalhos a{display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 18px;border-radius:var(--radius-pill);box-shadow:inset 0 0 0 1px var(--border-strong);font-size:var(--text-small);font-weight:500;color:var(--fg);transition:box-shadow var(--dur-fast),color var(--dur-fast)}
+.atalhos a .n{font-family:var(--font-mono);font-size:var(--text-mono-micro);color:var(--brand-text)}
+.atalhos a:hover{box-shadow:inset 0 0 0 1px var(--brand);color:var(--brand-text)}
+.cat-g{align-items:center}
+.cat-tx{grid-column:1/7;display:flex;flex-direction:column;align-items:flex-start;gap:20px}
+.cat-tx .sub{color:var(--fg-muted);font-size:var(--text-lead);line-height:var(--text-lead--line-height);max-width:520px}
+.cat-vis{grid-column:8/13;position:relative;display:flex;justify-content:center}
+.cat-g.inv .cat-tx{grid-column:7/13;grid-row:1}
+.cat-g.inv .cat-vis{grid-column:1/6;grid-row:1}
+.cat-vis::before{content:"";position:absolute;left:50%;top:50%;width:520px;height:520px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(0,172,229,.32),rgba(0,172,229,.1) 55%,rgba(0,172,229,0));pointer-events:none}
+.cat-vis .fone{position:relative}
+.ag-l{list-style:none;margin:8px 0 0;padding:0;width:100%;border-top:1px solid var(--border)}
+.ag-l li{display:grid;grid-template-columns:40px 1fr;gap:4px 16px;padding:20px 0;border-bottom:1px solid var(--border)}
+.ag-l .cir{grid-row:1/3;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:rgba(0,172,229,.12);color:var(--brand)}
+.ag-l .cir .ico{width:18px;height:18px}
+.ag-l b{font-weight:500}
+.ag-l span.d{grid-column:2;color:var(--fg-muted);font-size:var(--text-small)}
+
+/* ---------- v14 · como trabalhamos: quatro etapas em cards, com o que o cliente recebe em cada uma ---------- */
+.fluxo4{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding-top:28px}
+.fluxo4 .barra{position:absolute;left:0;right:0;top:0;height:2px;border-radius:var(--radius-xs);background:var(--border)}
+.fluxo4 .barra i{position:absolute;inset:0;transform-origin:left;transform:scaleX(.25);background:linear-gradient(90deg,var(--color-rumo-700),var(--brand),var(--color-light-near));transition:transform var(--dur-slow) var(--ease-out)}
+.passo{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:16px;min-height:340px;padding:28px;border:0;border-radius:var(--radius-lg);background:none;box-shadow:inset 0 0 0 1px var(--border);text-align:left;color:var(--fg);cursor:pointer;transition:background-color var(--dur-base) var(--ease-out),box-shadow var(--dur-base) var(--ease-out)}
+.passo .n{font-family:var(--font-mono);font-size:var(--text-label);color:var(--fg-subtle);transition:color var(--dur-base)}
+.passo .cir{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.06);color:var(--fg-muted);transition:background-color var(--dur-base),color var(--dur-base),box-shadow var(--dur-base)}
+.passo .cir .ico{width:22px;height:22px}
+.passo .t{font-size:var(--text-h3);font-weight:500;letter-spacing:var(--text-h3--letter-spacing);line-height:var(--text-h3--line-height)}
+.passo .pp{color:var(--fg-muted);font-size:var(--text-small)}
+.passo .entrega{margin-top:auto;display:flex;flex-direction:column;gap:6px;width:100%;padding-top:16px;border-top:1px solid var(--border)}
+.passo .entrega .tag{color:var(--fg-subtle)}
+.passo .entrega b{font-weight:500;font-size:var(--text-small)}
+.passo:hover{box-shadow:inset 0 0 0 1px var(--border-strong)}
+.passo.on{background:radial-gradient(90% 70% at 50% 0%,rgba(0,172,229,.16),rgba(0,172,229,0) 70%),var(--color-ink-925);box-shadow:inset 0 0 0 1px rgba(0,172,229,.55),0 30px 60px -30px rgba(0,172,229,.55)}
+.passo.on .n{color:var(--brand-text)}
+.passo.on .cir{background:var(--brand);color:var(--on-brand);box-shadow:0 0 0 6px rgba(0,172,229,.14),0 0 28px -6px rgba(0,172,229,.8)}
+.passo:focus-visible{outline:0;box-shadow:0 0 0 3px rgba(0,172,229,.45)}
+
+@media (max-width:960px){
+  .cat-tx,.cat-vis,.cat-g.inv .cat-tx,.cat-g.inv .cat-vis{grid-column:1/-1;grid-row:auto}
+  .cat-vis{margin-top:48px}
+  .fluxo4{grid-template-columns:1fr 1fr}
+  .passo{min-height:0}
+}
+@media (max-width:640px){.fluxo4{grid-template-columns:1fr}.cat-vis::before{width:340px;height:340px}}
+"""
+
+I2 = {
+ 'Agente Qualificador 24/7': I['chat'], 'Agente de Social Selling': I['user'], 'Agente de Precificação Dinâmica': I['sliders'], 'Agente de Marketing Preditivo': I['chart'],
+ 'Agente de RPA Cognitivo': I['file'], 'Agente de Suporte “Nível Humano”': I['chat'], 'Agente de Recrutamento': I['user'], 'Agente de Análise Contratual': I['file'],
+ 'Agente de Análise Preditiva': I['chart'], 'Agente de Análise de Sentimento': I['pulse'], 'Agente “Jarvis” de BI': I['code'], 'Agente de Segurança': I['shield'],
+}
+SUB = {'Vendas e marketing': 'Para atrair, qualificar e converter clientes sem aumentar o time.',
+       'Operações e processos': 'Para tirar da equipe o trabalho repetitivo e manual.',
+       'Inteligência e decisão': 'Para decidir com base nos dados que a empresa já tem.'}
+IDS = {'Vendas e marketing': 'vendas', 'Operações e processos': 'operacoes', 'Inteligência e decisão': 'decisao'}
+TIT = {'Vendas e marketing': ('Agentes de', 'vendas e marketing.'), 'Operações e processos': ('Agentes de', 'operações e processos.'), 'Inteligência e decisão': ('Agentes de', 'inteligência e decisão.')}
+CONVS = {'Vendas e marketing': ['Agente Qualificador 24/7'], 'Operações e processos': ['Agente de Suporte “Nível Humano”', 'Agente de Recrutamento'], 'Inteligência e decisão': ['Agente “Jarvis” de BI']}
+CHAT['Agente “Jarvis” de BI'] = ('BI da Empresa', [('out', 'Quanto vendemos em outubro por região?'), ('in', 'Sudeste R$ 1,2 mi, Sul R$ 640 mil e Nordeste R$ 410 mil. O Sul cresceu 18% sobre setembro.'), ('out', 'Me manda o relatório?'), ('in', 'Pronto! Enviei o PDF no seu e-mail.')])
+
+def fone(convs):
+    return ('<div class="fone" data-convs="%s" aria-hidden="true"><div class="wa">'
+            '<div class="wa-h"><span class="av">%s</span><div><b class="wa-nome">%s</b><small class="wa-st">online</small></div></div>'
+            '<div class="wa-c"><span class="wa-d">Hoje</span></div><div class="wa-p"><span>Mensagem</span><i></i></div></div></div>'
+            % (_json.dumps(convs, ensure_ascii=False).replace('"', '&quot;'), svg(I['bot']), CHAT[convs[0]][0]))
+
+intro = abre + r"""<!-- S04 · Serviços: as três áreas em que construímos agentes -->
+<section class="sec intro-cat" id="agentes" aria-labelledby="agT">
+  <div class="wrap">
+    <div class="cab-e rv">
+      <h2 class="h2" id="agT">Construímos agentes para três áreas da operação</h2>
+      <div class="atalhos">""" + ''.join('<a href="#%s"><span class="n">%02d</span>%s</a>' % (IDS[a], k + 1, a) for k, (a, _) in enumerate(AG)) + r"""</div>
+    </div>
+  </div>
+</section>
+
+"""
+secs = ''
+for k, (area, ags) in enumerate(AG):
+    t1, t2 = TIT[area]
+    secs += ('<!-- S04 · Serviços: agentes de %s -->\n<section class="sec" id="%s" aria-labelledby="ct%d">\n  <div class="wrap">\n    <div class="g12 cat-g%s">\n'
+             % (area.lower(), IDS[area], k, ' inv' if k == 1 else '')
+             + '      <div class="cat-tx rv"><span class="micro-l">%02d · %s</span><h2 class="h2" id="ct%d">%s <span class="tone">%s</span></h2><p class="sub">%s</p>' % (k + 1, area, k, t1, t2, SUB[area])
+             + '<ul class="ag-l">' + ''.join('<li><span class="cir">%s</span><b>%s</b><span class="d">%s</span></li>' % (svg(I2[n]), n, d) for n, d in ags) + '</ul></div>\n'
+             + '      <div class="cat-vis rv">' + fone(CONVS[area]) + '</div>\n'
+             + '    </div>\n  </div>\n</section>\n\n')
+agentes = intro + secs
+integ = ''
+
+FL = [
+ ('search', 'Diagnóstico', 'Entendemos o seu processo e apontamos onde um agente gera mais resultado.', 'Mapa do que automatizar primeiro'),
+ ('sliders', 'MVP', 'O primeiro agente roda numa parte do processo para validar com uso real.', 'Um agente funcionando com os seus dados'),
+ ('layers', 'Operação', 'O agente entra no dia a dia da equipe, integrado aos sistemas e canais.', 'Agente integrado à sua rotina'),
+ ('pulse', 'Evolução', 'Acompanhamos o uso, ajustamos o treinamento e ensinamos novas tarefas.', 'Acompanhamento contínuo'),
+]
+I['search'] = '<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>'
+passos = ''.join('<button class="passo%s" type="button" data-i="%d"><span class="n">%02d</span><span class="cir">%s</span><span class="t">%s</span><span class="pp">%s</span><span class="entrega"><span class="tag">O que você recebe</span><b>%s</b></span></button>'
+                 % (' on' if i == 0 else '', i, i + 1, svg(I[ic]), t, d, e) for i, (ic, t, d, e) in enumerate(FL))
+consult = como[como.index('<!-- S14 · CTA final'):]
+como = r"""<!-- S05 · Narrativa: como trabalhamos, em quatro etapas -->
+<section class="sec" id="como-funciona" aria-labelledby="hwT">
+  <div class="wrap">
+    <div class="cab-e rv">
+      <h2 class="h2" id="hwT">Como trabalhamos</h2>
+      <p>Do diagnóstico à evolução contínua, com a Rumo ao lado em cada etapa.</p>
+    </div>
+    <div class="fluxo4 rv" id="fluxo4"><span class="barra" aria-hidden="true"><i id="fluxoBarra"></i></span>""" + passos + r"""</div>
+  </div>
+</section>
+
+""" + consult
+
+js = js.replace("/* ---------- abertura: os números contam ao entrar na tela ---------- */", r"""/* ---------- categorias: cada celular mostra as conversas da sua área em loop; pausa fora da tela ---------- */
+(function celulares(){
+  const CHAT2 = """ + _json.dumps(CHAT, ensure_ascii=False) + r""";
+  const TICK = '<svg viewBox="0 0 16 11" aria-hidden="true"><path d="M1 6l3 3 6-7"/><path d="M6 9l1 1 7-8"/></svg>';
+  $$('.fone[data-convs]').forEach(f => {
+    const lista = JSON.parse(f.dataset.convs), box = $('.wa-c', f), nome = $('.wa-nome', f), st = $('.wa-st', f);
+    let i = 0, fila = [], visivel = false, tocando = false;
+    const bolha = (lado, txt, n) => { const b = document.createElement('div'); b.className = 'wb ' + lado; b.textContent = txt; const h = document.createElement('span'); h.className = 'hr'; h.innerHTML = '10:' + String(12 + n).padStart(2, '0') + (lado === 'out' ? TICK : ''); b.appendChild(h); box.appendChild(b); requestAnimationFrame(() => b.classList.add('on')); };
+    const tocar = () => {
+      if (!visivel) { tocando = false; return; }
+      tocando = true; fila.forEach(clearTimeout); fila = []; box.innerHTML = '<span class="wa-d">Hoje</span>';
+      const c = CHAT2[lista[i]]; nome.textContent = c[0]; st.textContent = 'online';
+      let t = 500;
+      c[1].forEach(([lado, txt], n) => {
+        if (lado === 'in') { fila.push(setTimeout(() => { st.textContent = 'digitando...'; }, t)); t += 900; }
+        fila.push(setTimeout(() => { bolha(lado, txt, n); st.textContent = 'online'; }, t));
+        t += lado === 'in' ? 1400 : 1100;
+      });
+      fila.push(setTimeout(() => { i = (i + 1) % lista.length; tocar(); }, t + 2200));
+    };
+    if (reduce) { CHAT2[lista[0]][1].forEach(([l, x], n) => bolha(l, x, n)); $$('.wb', box).forEach(b => b.classList.add('on')); return; }
+    if (!('IntersectionObserver' in window)) { visivel = true; tocar(); return; }
+    new IntersectionObserver(es => { visivel = es[0].isIntersecting; if (visivel && !tocando) tocar(); }, { threshold: .3 }).observe(f);
+  });
+})();
+
+/* ---------- como trabalhamos: as etapas acendem em sequência uma vez ao entrar na tela; o clique escolhe a etapa ---------- */
+(function fluxo(){
+  const ps = $$('.passo'), barra = $('#fluxoBarra'); if (!ps.length) return;
+  let mexeu = false, fila = [];
+  const marcar = i => { ps.forEach((p, k) => p.classList.toggle('on', k === i)); barra.style.transform = 'scaleX(' + ((i + 1) / ps.length) + ')'; };
+  ps.forEach((p, i) => p.addEventListener('click', () => { mexeu = true; fila.forEach(clearTimeout); marcar(i); }));
+  if (reduce || !('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver(es => { if (!es[0].isIntersecting) return; io.disconnect(); [1, 2, 3].forEach((k, j) => fila.push(setTimeout(() => { if (!mexeu) marcar(k); }, 1400 * (j + 1)))); }, { threshold: .45 });
+  io.observe($('#fluxo4'));
+})();
+
+/* ---------- abertura: os números contam ao entrar na tela ---------- */""")

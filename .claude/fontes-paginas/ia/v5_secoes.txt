@@ -1,0 +1,92 @@
+# ================== v5: menos blocos, menos texto, mais hierarquia ==================
+css += r"""
+/* v5: hierarquia mais clara, menos texto por bloco */
+.c-ag{padding:64px;min-height:560px}
+.c-ag .tx{gap:24px}
+.c-ag .tx .h2{max-width:460px}
+.chips-ag{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.chips-ag span{height:36px;padding:0 16px;display:inline-flex;align-items:center;border-radius:var(--radius-pill);box-shadow:inset 0 0 0 1px var(--border);font-size:var(--text-small);color:var(--fg-muted)}
+.palco{min-height:440px}
+.difs3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;max-width:920px;margin:48px auto 0}
+.difs3 div{display:flex;align-items:center;gap:14px;font-weight:500}
+.difs3 .cir{width:44px;height:44px;border-radius:50%;flex:none;display:grid;place-items:center;background:radial-gradient(circle at 30% 25%,var(--color-ink-800),var(--color-ink-950) 70%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);color:var(--brand)}
+.difs3 .cir .ico{width:18px;height:18px}
+.prova{align-items:center}
+.prova .l{grid-column:1/6;display:flex;flex-direction:column;align-items:flex-start;gap:20px}
+.prova .l p{color:var(--fg-muted)}
+.prova .fluxo-s{grid-column:7/13}
+.passos4{list-style:none;margin:0 auto 40px;padding:0;max-width:880px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.passos4 li{display:flex;flex-direction:column;gap:10px;padding-top:16px;border-top:1px solid var(--border);font-size:var(--text-small);font-weight:500}
+.passos4 li:first-child{border-top-color:var(--brand)}
+.passos4 .n{font-family:var(--font-mono);font-size:var(--text-label);font-weight:400;color:var(--brand-text)}
+@media (max-width:1100px) and (min-width:641px){.hx{min-height:0;padding-top:520px}}
+@media (max-width:960px){.c-ag{padding:28px;min-height:0}.difs3{grid-template-columns:1fr;max-width:420px}.prova .l,.prova .fluxo-s{grid-column:1/-1}.prova .fluxo-s{margin-top:40px}.passos4{grid-template-columns:1fr 1fr}}
+"""
+
+cards = ''
+for k, (area, t1, t2, txt, ags) in enumerate(AREAS):
+    cards += ('      <article class="c-ag cd lum g12%s rv" aria-labelledby="agA%d">\n' % (' inv' if k == 1 else '', k)
+              + '        <div class="tx"><span class="micro-l">%02d · %s</span><h3 class="h2" id="agA%d">%s <span class="tone">%s</span></h3>' % (k + 1, area, k, t1, t2)
+              + '<div class="chips-ag">' + ''.join('<span>%s</span>' % n for n, _ in ags) + '</div>'
+              + '<a class="link" href="#proposta" data-area="%s">Quero um agente de %s %s</a></div>\n' % (area, area.split(' ')[0].lower(), SETA)
+              + '        <div class="vis"><div class="palco">' + VIS[k] + '</div></div>\n'
+              + '      </article>\n')
+agentes = r"""<!-- S04 · Serviços: os agentes, em três cards alternados por área -->
+<section class="sec" id="agentes" aria-labelledby="agT">
+  <div class="wrap">
+    <div class="cab rv">
+      <span class="micro-l">Agentes inteligentes</span>
+      <h2 class="h2" id="agT">Um agente para cada área <span class="tone">da sua empresa.</span></h2>
+    </div>
+    <div class="cards-ag">
+""" + cards + r"""    </div>
+  </div>
+</section>
+
+"""
+
+D3 = [('code', 'Especialistas em software e dados'), ('sliders', 'Treinados na sua realidade'), ('shield', 'Agente e dados ficam com você')]
+integ = r"""<!-- S10 · Diferenciais: integração aos sistemas que a empresa já usa -->
+<section class="sec" id="integracao" aria-labelledby="inT">
+  <div class="wrap">
+    <div class="cab rv">
+      <span class="micro-l">Integração</span>
+      <h2 class="h2" id="inT">Conecta ao que a sua empresa <span class="tone">já usa.</span></h2>
+      <p class="lead">Sem trocar sistemas e sem parar a operação.</p>
+    </div>
+    <div class="diag cd lum rv" id="diag">""" + diag + r"""</div>
+    <div class="difs3 rv">""" + ''.join('<div><span class="cir">%s</span>%s</div>' % (svg(I[k]), t) for k, t in D3) + r"""</div>
+  </div>
+</section>
+
+"""
+
+sofi = r"""<!-- S07 · Produtos: a Sófi, agente próprio em operação -->
+<section class="sec" id="sofi" aria-labelledby="sfT">
+  <div class="wrap">
+    <div class="g12 prova">
+      <div class="l rv">
+        <span class="micro-l">Em operação</span>
+        <h2 class="h2" id="sfT">A Sófi já atende <span class="tone">clientes e o time da Rumo.</span></h2>
+        <p>Entende áudio, vídeo, print, PDF e texto e faz a triagem antes de passar a conversa para um especialista.</p>
+      </div>
+      <div class="fluxo-s cd lum rv" data-p="2">
+        <div class="fs-col"><span class="tag">Chega</span>""" + ''.join('<span class="fs-in">%s%s</span>' % (svg(I[k]), t) for k, t in ENT) + r"""</div>
+        <span class="fs-seta a1" aria-hidden="true">""" + SETA + r"""</span>
+        <div class="fs-meio s1"><span class="cir">""" + svg(I['bot']) + r"""</span><b>Sófi</b><span class="tag">Triagem</span></div>
+        <span class="fs-seta a2" aria-hidden="true">""" + SETA + r"""</span>
+        <div class="fs-meio s2"><span class="cir">""" + svg(I['user']) + r"""</span><b>Especialista</b><span class="tag">Atende</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+"""
+
+P4 = ['Diagnóstico gratuito', 'MVP do agente', 'Entrada na operação', 'Evolução contínua']
+form = form.split('<div class="cab rv"><div class="selos">')[0] + (
+    '<div class="cab rv"><span class="micro-l">Proposta de IA</span><h2 class="h1" id="pdT">Vamos construir um agente <span class="tone">para o seu negócio?</span></h2></div>\n'
+    '    <ol class="passos4 rv" aria-label="Como funciona">' + ''.join('<li><span class="n">%02d</span>%s</li>' % (i + 1, t) for i, t in enumerate(P4)) + '</ol>\n'
+    '    <div class="panel cd lit" id="panel">' + form.split('<div class="panel cd lit" id="panel">')[1])
+form = form.replace('<!-- S11 · Diagnóstico gratuito (CTA final com selos e o formulário de proposta) -->', '<!-- S11 · Diagnóstico gratuito (CTA final com as etapas e o formulário de proposta) -->')
+grade = como = faq = ''

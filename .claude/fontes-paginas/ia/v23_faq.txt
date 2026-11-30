@@ -1,0 +1,11 @@
+# ================== v23: perguntas frequentes no modelo da Terceirização (padrão de todas as páginas) ==================
+for _r in ['#faq .faq{max-width:none;gap:0;border-bottom:1px solid var(--border)}\n',
+           '#faq .qa,#faq .qa.open{border-radius:0;background:none;box-shadow:none;border-top:1px solid var(--border)}\n',
+           '#faq .qa-q{padding:24px 0}\n',
+           '#faq .qa-q .pm{box-shadow:inset 0 0 0 1px var(--border-strong)}\n',
+           '#faq .qa-a p{padding:0 0 24px;max-width:760px}\n']:
+    assert css.count(_r) == 1, _r
+    css = css.replace(_r, '')
+_i = faq.index('<div class="cab-e rv">'); _j = faq.index('</div>', faq.index('</a>', _i)) + len('</div>')
+faq = faq[:_i] + '<div class="cab rv"><span class="micro-l">Perguntas frequentes</span><h2 class="h2" id="fqT">Perguntas, <span class="tone">respondidas.</span></h2></div>' + faq[_j:]
+faq = faq.replace('<div class="qa"><h3><button class="qa-q" type="button" aria-expanded="false" aria-controls="a0">', '<div class="qa open"><h3><button class="qa-q" type="button" aria-expanded="true" aria-controls="a0">', 1)

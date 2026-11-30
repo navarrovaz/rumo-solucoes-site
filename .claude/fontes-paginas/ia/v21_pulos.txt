@@ -1,0 +1,16 @@
+# ================== v21: micropulos contínuos nos cards de área não selecionados (exceção à 9.5, pedido do usuário) ==================
+css += r"""
+/* ---------- v21 · micropulos nos cards não selecionados; param no hover, no selecionado e fora da tela ---------- */
+@keyframes pulinho{0%,62%,100%{transform:translateY(0)}72%{transform:translateY(-7px)}82%{transform:translateY(0)}88%{transform:translateY(-2px)}94%{transform:translateY(0)}}
+.areas3.pula .area3:not([aria-selected="true"]){animation:pulinho calc(var(--dur-cinematic) * 2) var(--ease-out) infinite}
+.areas3.pula #ar1:not([aria-selected="true"]){animation-delay:var(--dur-base)}
+.areas3.pula #ar2:not([aria-selected="true"]){animation-delay:var(--dur-slow)}
+.areas3.pula .area3:not([aria-selected="true"]):hover,.areas3.pula .area3:not([aria-selected="true"]):focus-visible{animation:none}
+"""
+js = js.replace("/* ---------- abertura: os números contam ao entrar na tela ---------- */", r"""/* ---------- áreas: os micropulos só rodam com a seção na tela ---------- */
+(function pulos(){
+  const box = $('.areas3'); if (!box || reduce || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(es => box.classList.toggle('pula', es[0].isIntersecting), { threshold: .3 }).observe(box);
+})();
+
+/* ---------- abertura: os números contam ao entrar na tela ---------- */""")

@@ -1,0 +1,15 @@
+# ================== v20: agentes com o mesmo fundo dos cards de área; prévia da cor da área em sombra no hover ==================
+css += r"""
+/* ---------- v20 · fundo dos agentes igual ao das áreas ---------- */
+.lista-ag .acc > li,.lista-ag .acc > li:hover,.lista-ag .acc > li:has(.acc-b[aria-expanded="true"]){background:linear-gradient(180deg,var(--color-ink-925) 0%,var(--color-ink-950) 100%)}
+.lista-ag .giro::after{background:linear-gradient(180deg,var(--color-ink-925) 0%,var(--color-ink-950) 100%)}
+
+/* ---------- v20 · hover nas áreas: sombra na cor da borda animada daquela área ---------- */
+.area3.c-ciano:not([aria-selected="true"]):hover{box-shadow:0 0 0 1px rgba(0,172,229,.25),0 18px 56px -18px rgba(0,172,229,.7)}
+.area3.c-verde:not([aria-selected="true"]):hover{box-shadow:0 0 0 1px rgba(61,220,151,.25),0 18px 56px -18px rgba(61,220,151,.7)}
+.area3.c-violeta:not([aria-selected="true"]):hover{box-shadow:0 0 0 1px rgba(155,140,255,.25),0 18px 56px -18px rgba(155,140,255,.7)}
+.area3.c-verde::after{background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),rgba(242,251,255,.95),rgba(61,220,151,.9) 24%,rgba(61,220,151,0) 70%)}
+.area3.c-violeta::after{background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),rgba(242,251,255,.95),rgba(155,140,255,.9) 24%,rgba(155,140,255,0) 70%)}
+.area3.c-verde.hov::before{background:rgba(61,220,151,.35)}
+.area3.c-violeta.hov::before{background:rgba(155,140,255,.35)}
+"""

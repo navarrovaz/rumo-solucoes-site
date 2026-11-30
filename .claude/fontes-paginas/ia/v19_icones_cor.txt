@@ -1,0 +1,10 @@
+# ================== v19: ícone e seta dos cards de área na cor da área ==================
+css += r"""
+/* ---------- v19 · ícone e seta na cor da área (trinca da 2.9) ---------- */
+.area3.c-verde .ict{color:var(--color-neon-green)}
+.area3.c-violeta .ict{color:var(--color-neon-violet)}
+.area3.c-verde[aria-selected="true"] .ict,.area3.c-verde:hover .ict,.area3.c-verde:focus-visible .ict{background:var(--color-neon-green);color:var(--on-brand);box-shadow:0 0 0 6px rgba(61,220,151,.12),0 0 28px -6px rgba(61,220,151,.7)}
+.area3.c-violeta[aria-selected="true"] .ict,.area3.c-violeta:hover .ict,.area3.c-violeta:focus-visible .ict{background:var(--color-neon-violet);color:var(--on-brand);box-shadow:0 0 0 6px rgba(155,140,255,.12),0 0 28px -6px rgba(155,140,255,.7)}
+.area3.c-verde[aria-selected="true"] .ir,.area3.c-verde:hover .ir{background:var(--color-neon-green);color:var(--on-brand);box-shadow:none}
+.area3.c-violeta[aria-selected="true"] .ir,.area3.c-violeta:hover .ir{background:var(--color-neon-violet);color:var(--on-brand);box-shadow:none}
+"""
