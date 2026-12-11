@@ -5,6 +5,7 @@
 /* ============ 1. PRIMITIVAS ============ */
 :root {
   /* Neutros escuros */
+  --color-ink-1000: #000000; /* preto puro: quadros dos selos (v0.8.19, E54) e fundo da nova Home (v0.8.20, E55) */
   --color-ink-950: #050505;
   --color-ink-925: #0B0B0B;
   --color-ink-900: #121212;
@@ -172,6 +173,8 @@
   --focus-ring:     var(--color-rumo-500);
 
   --heading-secondary: var(--color-ink-500);
+  /* título em degradê [v0.8.17, E52]: radial na diagonal, do branco (alto, à esquerda) ao cinza (embaixo, à direita); aplicado com background-clip: text */
+  --heading-gradient: radial-gradient(farthest-corner at 0% 0%, var(--color-ink-0) 0%, var(--color-ink-500) 100%);
   --fg-unlit:       rgba(255, 255, 255, .22);
   --surface-soft:   var(--color-ink-850);
   --surface-soft-alt: var(--color-ink-800);
@@ -210,6 +213,8 @@
   --error:          var(--color-error-700);
 
   --heading-secondary: var(--color-ice-500);
+  /* no claro o título fica sólido em fg, sem degradê [v0.8.17, E52] */
+  --heading-gradient: linear-gradient(var(--color-ice-900), var(--color-ice-900));
   --fg-unlit:       rgba(10, 20, 25, .22);
   --surface-soft:   var(--color-ice-100);
   --surface-soft-alt: var(--color-ice-50);
@@ -217,6 +222,13 @@
 
   --grain-opacity:  .025;
   --grain-blend:    soft-light;
+}
+
+/* Preto puro no lugar de #050505: só na nova Home (v0.8.20, E55). A página marca <html data-fundo="preto-puro">.
+   ink-950 passa a valer ink-1000 nesse escopo, então fundo, fim do degradê dos cards, faixa de profissionais e texto sobre o ciano (on-brand) ficam em #000000. */
+[data-fundo="preto-puro"] {
+  --color-ink-950: var(--color-ink-1000);
+  --bg: var(--color-ink-1000);
 }
 
 /* ============ 3. ACENTO DE PRODUTO ============ */

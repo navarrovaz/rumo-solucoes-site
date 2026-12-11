@@ -246,7 +246,8 @@ function verificarDeclaracao(d, seletor, linha, arquivo, tokens, add) {
       reg('tamanho-fora-da-escala', valor, `font-size ${valor} não está na escala tipográfica`, `escala: ${[...tokens.tamanhos].sort((a, b) => a - b).join(', ')} px`);
     }
   }
-  if (prop === 'font-weight' && /^\d+$/.test(valor) && !PESOS_PERMITIDOS.has(+valor)) {
+  // 300 (Light) só nos números da lista de Desafios da Home (guia 3.2, E60)
+  if (prop === 'font-weight' && /^\d+$/.test(valor) && !PESOS_PERMITIDOS.has(+valor) && !(+valor === 300 && /^\.ds-n\b/.test(seletor))) {
     reg('peso-nao-permitido', valor, `font-weight ${valor}`, 'pesos: 400, 500 e 600');
   }
   if (prop === 'border-radius') {
