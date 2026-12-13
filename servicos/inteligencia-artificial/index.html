@@ -986,8 +986,9 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding-block:96px 40px}
 :is(h1,h2):has([data-b]){background:none}
 :is(h1,h2) [data-b]:not(.tone){background:var(--heading-gradient);-webkit-background-clip:text;background-clip:text}
 /* última seção: card da página de IA, com o rótulo e os botões dele */
-.cs-in .micro-l{display:inline-flex;align-items:center;gap:10px;font-family:var(--font-mono);font-size:var(--text-label);letter-spacing:var(--text-label--letter-spacing);text-transform:uppercase;color:var(--fg-muted)}
-.cs-in .micro-l::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--brand)}
+/* top headline: modelo da página de IA, bolinha azul + texto mono em caixa alta, sem pílula */
+.micro-l{font-weight:400;display:inline-flex;align-items:center;gap:10px;font-family:var(--font-mono);font-size:var(--text-label);letter-spacing:var(--text-label--letter-spacing);text-transform:uppercase;color:var(--fg-muted)}
+.micro-l::before{flex:none;content:"";width:6px;height:6px;border-radius:50%;background:var(--brand)}
 .cs{position:relative;overflow:hidden;isolation:isolate;padding-block:var(--section-y)}
 .cs-areia{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:-1;pointer-events:none}
 .cs-card{position:relative;min-height:480px;border-radius:var(--radius-panel);overflow:hidden;isolation:isolate;background:var(--color-ink-950);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),0 40px 90px -40px rgba(0,0,0,.95);display:flex;align-items:center;justify-content:center;text-align:center;padding:72px 48px}
@@ -1073,7 +1074,7 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding-block:96px 40px}
   <div class="wrap">
     <div class="g12 hx-txt">
       <div class="hx-tit rv">
-        <span class="olho">Inteligência artificial · Rumo AI</span>
+        <span class="micro-l">Inteligência artificial · Rumo AI</span>
         <h1 class="h1 hx-h1" id="thT"><span class="ln">Não usamos IA.</span><span class="ln tone">Nós construímos com ela.</span></h1>
       </div>
       <div class="hx-dir rv">

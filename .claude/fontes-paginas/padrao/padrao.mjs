@@ -3,8 +3,9 @@
 //   · Títulos h1 e h2 como na Home: degradê cinza (heading-gradient) intercalado com o azul da marca (brand-text).
 //   · Última seção com o card da página de IA (ampulheta de pixels por trás e grade de pontos que segue o cursor),
 //     menos na Terceirização, que mantém o formulário.
+//   · Top headline no modelo da página de IA (.micro-l): bolinha azul e texto mono em caixa alta, sem caixa em volta.
 // Os botões de CTA (luz da borda em loop) e a top headline em pílula também entraram na E72, mas o usuário pediu
-// para desfazer os dois no mesmo dia: cada página voltou a ter os botões e os rótulos que tinha.
+// para desfazer os dois no mesmo dia; os botões voltaram a ser os de cada página.
 // Usado por home-v2/montar.mjs e infraestrutura/gerar.mjs, e direto nas páginas de IA, Softwares e Terceirização:
 //   node .claude/fontes-paginas/padrao/padrao.mjs <raiz>
 // O resultado é idempotente: rodar de novo não duplica nada.
@@ -62,8 +63,9 @@ const CSS = `<style data-padrao>
 :is(h1,h2):has([data-b]){background:none}
 :is(h1,h2) [data-b]:not(.tone){background:var(--heading-gradient);-webkit-background-clip:text;background-clip:text}
 /* última seção: card da página de IA, com o rótulo e os botões dele */
-.cs-in .micro-l{display:inline-flex;align-items:center;gap:10px;font-family:var(--font-mono);font-size:var(--text-label);letter-spacing:var(--text-label--letter-spacing);text-transform:uppercase;color:var(--fg-muted)}
-.cs-in .micro-l::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--brand)}
+/* top headline: modelo da página de IA, bolinha azul + texto mono em caixa alta, sem pílula */
+.micro-l{font-weight:400;display:inline-flex;align-items:center;gap:10px;font-family:var(--font-mono);font-size:var(--text-label);letter-spacing:var(--text-label--letter-spacing);text-transform:uppercase;color:var(--fg-muted)}
+.micro-l::before{flex:none;content:"";width:6px;height:6px;border-radius:50%;background:var(--brand)}
 .cs{position:relative;overflow:hidden;isolation:isolate;padding-block:var(--section-y)}
 .cs-areia{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:-1;pointer-events:none}
 .cs-card{position:relative;min-height:480px;border-radius:var(--radius-panel);overflow:hidden;isolation:isolate;background:var(--color-ink-950);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),0 40px 90px -40px rgba(0,0,0,.95);display:flex;align-items:center;justify-content:center;text-align:center;padding:72px 48px}
@@ -181,6 +183,12 @@ export function aplicarPadrao(h, pagina) {
     .replaceAll('href="../../#servicos">Infraestrutura e Cibersegurança', 'href="../infraestrutura/">Infraestrutura e Cibersegurança');
   if (pagina === 'home') h = h.replace("const cv = $('#dots'), c = cv.getContext('2d'), sec = $('#cta');", "const cv = $('#dots'); if (!cv) return; const c = cv.getContext('2d'), sec = $('#cta');");
   h = noMain(h, m => m
+    // top headline no modelo da IA: bolinha azul + caixa alta (no lugar do ícone 3 × 3, do eyebrow, do olho em degradê e da pílula)
+    .replace(/<span class="hp-ml">\s*<svg[^>]*class="ml-i"[^>]*>[\s\S]*?<\/svg>\s*/g, '<span class="hp-ml micro-l">')
+    .replace(/<span class="ml( [^"]*)?">(?:\s*<svg[^>]*class="ml-i"[^>]*>[\s\S]*?<\/svg>\s*)?/g, '<span class="micro-l$1">')
+    .replace(/<span class="eyebrow( [^"]*)?"><span class="dot"><\/span>/g, '<span class="micro-l$1">')
+    .replace(/<span class="olho">/g, '<span class="micro-l">')
+    .replace(/<span class="pill" data-b="fill"><i aria-hidden="true"><\/i>/g, '<span class="micro-l" data-b="fill">')
     // títulos sem a parte azul
     .replace(/>Perguntas frequentes<\/h2>/g, '>Perguntas <span class="ac">frequentes</span></h2>')
     .replace(/>Como trabalhamos<\/h2>/g, '>Como <span class="ac">trabalhamos</span></h2>'));

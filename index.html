@@ -867,8 +867,9 @@ body{margin:0}
 :is(h1,h2):has([data-b]){background:none}
 :is(h1,h2) [data-b]:not(.tone){background:var(--heading-gradient);-webkit-background-clip:text;background-clip:text}
 /* última seção: card da página de IA, com o rótulo e os botões dele */
-.cs-in .micro-l{display:inline-flex;align-items:center;gap:10px;font-family:var(--font-mono);font-size:var(--text-label);letter-spacing:var(--text-label--letter-spacing);text-transform:uppercase;color:var(--fg-muted)}
-.cs-in .micro-l::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--brand)}
+/* top headline: modelo da página de IA, bolinha azul + texto mono em caixa alta, sem pílula */
+.micro-l{font-weight:400;display:inline-flex;align-items:center;gap:10px;font-family:var(--font-mono);font-size:var(--text-label);letter-spacing:var(--text-label--letter-spacing);text-transform:uppercase;color:var(--fg-muted)}
+.micro-l::before{flex:none;content:"";width:6px;height:6px;border-radius:50%;background:var(--brand)}
 .cs{position:relative;overflow:hidden;isolation:isolate;padding-block:var(--section-y)}
 .cs-areia{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:-1;pointer-events:none}
 .cs-card{position:relative;min-height:480px;border-radius:var(--radius-panel);overflow:hidden;isolation:isolate;background:var(--color-ink-950);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),0 40px 90px -40px rgba(0,0,0,.95);display:flex;align-items:center;justify-content:center;text-align:center;padding:72px 48px}
@@ -955,7 +956,7 @@ body{margin:0}
     <!-- textos na diagramação do hero da página Softwares e Aplicativos (.ml, .hx-bl, .hx-h, .hx-pe): rótulo mono com o ícone 3 × 3,
          título largo em duas linhas sem quebra, e embaixo um grid de 12 colunas com a largura exata do título:
          botões nas colunas 1 a 6 e subtítulo nas colunas 8 a 12, terminando junto com o fim do título. -->
-    <span class="hp-ml"><svg class="ml-i" viewBox="0 0 13 13" aria-hidden="true"><path class="a" d="M0 0h3v3H0zM10 0h3v3h-3zM5 5h3v3H5zM0 10h3v3H0zM10 10h3v3h-3z"/><path class="b" d="M5 0h3v3H5zM0 5h3v3H0zM10 5h3v3h-3zM5 10h3v3H5z"/></svg>Desde 1997, terceirização de profissionais de TI</span>
+    <span class="hp-ml micro-l">Desde 1997, terceirização de profissionais de TI</span>
     <div class="hp-bl">
       <h1 class="hp-h" id="hpT"><span>Profissionais de <em class="azul">tecnologia para a sua operação</em></span> <span><em class="azul">não parar nunca mais!</em></span></h1>
       <div class="hp-pe">
@@ -1218,7 +1219,7 @@ body{margin:0}
     <div class="wrap">
       <div class="shead" style="align-items:flex-end">
         <div class="l">
-          <span class="eyebrow rv"><span class="dot"></span>Notícias</span>
+          <span class="micro-l rv">Notícias</span>
           <h2 class="h2 rv" id="ct"><span class="ac">Rumo News.</span><br>Destaque na mídia.</h2>
         </div>
         <a class="link rv" href="noticias/">Ver todas as notícias <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
