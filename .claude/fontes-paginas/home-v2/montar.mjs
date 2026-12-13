@@ -11,6 +11,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { aplicarPadrao } from '../padrao/padrao.mjs';
 
 const raiz = process.argv[2] || '.';
 const aqui = dirname(fileURLToPath(import.meta.url));
@@ -32,8 +33,8 @@ let s14 = entre('<!-- S14 · CTA final -->', '</main>');
 s14 = s14.replace(/<h2 class="h2 rv" id="ctaT">[\s\S]*?<\/h2>/, '<h2 class="h2 rv" id="ctaT">Não estamos presentes<br>apenas na entrega.<br><span class="tone">Estamos presentes na continuidade.</span></h2>');
 
 // ---------------------------------------------------------------- peças
-// Geist itálico 600, só para a 2ª linha do título do card Quem somos (E49)
-troca('Plus+Jakarta+Sans:wght@500&display=swap">', 'Plus+Jakarta+Sans:wght@500&display=swap"> <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:ital,wght@1,600&display=swap">');
+// Inter itálico 600, só para a 2ª linha do título do card Quem somos (E49)
+troca('Plus+Jakarta+Sans:wght@500&display=swap">', 'Plus+Jakarta+Sans:wght@500&display=swap"> <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@1,600&display=swap">');
 const SETA = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>';
 // selos reais do rodapé, reaproveitados na seção de diferenciais
 const SELO = alt => ((h.match(new RegExp('<img src="data:[^"]+"[^>]*alt="' + alt + '"[^>]*>')) || [''])[0]);
@@ -670,6 +671,8 @@ h = h.replace('</head>', '<style>/* títulos em degradê e azul (E52, 3.4) */\n.
 
 // tudo o que era #050505 escrito à mão (véus, sombras, degradês com transparência) vira preto puro; os var(--color-ink-950) mudam pelo escopo de tokens.css (E55)
 h = h.replace(/rgba\(5,5,5,/g, 'rgba(0,0,0,').replace(/rgb\(5 5 5 \//g, 'rgb(0 0 0 /');
+// padrão do site (E72): botões, fundo, títulos, top headline e card final iguais em todas as páginas
+h = aplicarPadrao(h, 'home');
 writeFileSync(join(aqui, 'index.html'), h);
 console.log('ok', join(aqui, 'index.html'), h.length);
 // --producao: versão para o index.html da raiz (site em /rumo-solucoes-site/): sem <base>, âncoras locais e fotos em assets/home/

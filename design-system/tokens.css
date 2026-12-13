@@ -43,7 +43,7 @@
   --color-error-700:   #C4262E;
 
   /* Tipografia */
-  --font-sans: "Geist", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif; /* v0.8.27 (E63): Inter, a família do Starks, no lugar da Geist */
   --font-mono: "Geist Mono", ui-monospace, monospace;
 
   --text-display: clamp(2.75rem, 5.6vw, 5rem);

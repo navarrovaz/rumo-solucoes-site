@@ -21,7 +21,7 @@ const FORA_DA_VARREDURA = new Set(['.git', '.claude', '.github', '.githooks', 'n
 // Variáveis definidas em tempo de execução pelo JavaScript dos efeitos (cursor).
 const VARIAVEIS_DE_EXECUCAO = new Set(['x', 'mx', 'my']);
 const PESOS_PERMITIDOS = new Set([400, 500, 600]);
-const FONTES_PERMITIDAS = new Set(['Geist', 'Geist Mono', 'Plus Jakarta Sans']); // Plus Jakarta Sans: só no wordmark em vidro (S19, guia 2.8)
+const FONTES_PERMITIDAS = new Set(['Inter', 'Geist Mono', 'Plus Jakarta Sans']); // Plus Jakarta Sans: só no wordmark em vidro (S19, guia 2.8)
 const SELETORES_DE_TIPO = {
   '.display': 'display', '.h1': 'h1', '.h2': 'h2', '.h3': 'h3', '.h4': 'h4',
   'h1,h2,h3,h4': 'h1', '.label': 'label', '.micro': 'mono-micro', '.lead': 'lead',
@@ -333,7 +333,7 @@ function verificarHtml(html, arquivo, tokens, guia, add) {
     for (const f of m[1].matchAll(/family=([^:&]+)/g)) {
       const nome = decodeURIComponent(f[1].replace(/\+/g, ' '));
       if (!FONTES_PERMITIDAS.has(nome)) {
-        add({ arquivo, linha: linhaDe(html, m.index), regra: 'fonte-nao-permitida', valor: nome, contexto: 'head', msg: `a fonte ${nome} não pertence ao design system`, sugestao: 'use Geist e Geist Mono' });
+        add({ arquivo, linha: linhaDe(html, m.index), regra: 'fonte-nao-permitida', valor: nome, contexto: 'head', msg: `a fonte ${nome} não pertence ao design system`, sugestao: 'use Inter e Geist Mono' });
       }
     }
   }

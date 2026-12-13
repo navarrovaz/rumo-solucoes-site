@@ -1,6 +1,6 @@
 # Rumo Soluções · Novo site
 
-Proposta da nova Home do site da Rumo Soluções, construída a partir do design system do site (v0.8.24).
+Proposta da nova Home do site da Rumo Soluções, construída a partir do design system do site (v0.8.36).
 
 **Ver online:** https://navarrovaz.github.io/rumo-solucoes-site/
 
@@ -57,6 +57,6 @@ git config core.hooksPath .githooks
 
 ## Tecnologia
 
-HTML, CSS e JavaScript em um único arquivo. Bibliotecas por CDN: GSAP 3.12.5 com ScrollTrigger e Lenis 1.1.13. Fontes Geist e Geist Mono pelo Google Fonts.
+HTML, CSS e JavaScript em um único arquivo. Bibliotecas por CDN: GSAP 3.12.5 com ScrollTrigger e Lenis 1.1.13. Fontes Inter e Geist Mono pelo Google Fonts.
 
 © 2026 Rumo Soluções · Rumo Informática Ltda.

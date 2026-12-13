@@ -36,7 +36,7 @@ head = r'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta n
 <meta name="description" content="Agentes de IA construídos sob medida e integrados ao ERP, ao CRM e aos sistemas que a sua empresa já usa. Rumo AI, o braço de inteligência artificial da Rumo.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="../../design-system/tokens.css">
 <style>
 /* Inteligência Artificial (Rumo AI): hero de referência aigentx e blocagem de referência taskxen, no escuro da Rumo, grid de 12 colunas do .wrap (1440px), acento ciano (2.5). Valores em design-system/tokens.css · design system v0.8.13 */
@@ -581,7 +581,7 @@ $$('.lum').forEach(el => {
     const fs = Math.round(R * .78), off = document.createElement('canvas'), ow = Math.round(R * 1.6), oh = Math.round(fs * 1.1);
     off.width = ow; off.height = oh;
     const o = off.getContext('2d'); o.fillStyle = '#fff'; o.textAlign = 'center'; o.textBaseline = 'middle';
-    o.font = '600 ' + fs + 'px Geist, system-ui, sans-serif'; o.fillText('AI', ow / 2, oh / 2 + fs * .04);
+    o.font = '600 ' + fs + 'px Inter, system-ui, sans-serif'; o.fillText('AI', ow / 2, oh / 2 + fs * .04);
     const dados = o.getImageData(0, 0, ow, oh).data, passo = 2;
     for (let py = 0; py < oh; py += passo) for (let px = 0; px < ow; px += passo) {
       if (dados[(py * ow + px) * 4 + 3] < 140 || rnd() < .35) continue;
