@@ -350,7 +350,9 @@ function verificarHtml(html, arquivo, tokens, guia, add) {
     cursor = m.index + 8;
   }
 
-  for (const m of marcacao.matchAll(/data-surface="light"|class="[^"]*\blight\b[^"]*"/g)) {
+  // exceção [v0.8.37, E73]: nas páginas de produto (produtos/), faixas claras alternadas com o preto, como no portfólio de cases
+  const produto = /(^|[\\/])produtos[\\/]/.test(arquivo);
+  for (const m of produto ? [] : marcacao.matchAll(/data-surface="light"|class="[^"]*\blight\b[^"]*"/g)) {
     add({ arquivo, linha: linhaDe(html, m.index), regra: 'secao-clara-proibida', valor: m[0], contexto: 'marcação', msg: 'o site não usa superfícies claras desde a v0.5' });
   }
   if (!/class="[^"]*\bgrain\b/.test(marcacao) || !/class="[^"]*\blines\b/.test(marcacao)) {

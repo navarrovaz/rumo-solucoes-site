@@ -16,6 +16,11 @@
   --color-ink-600: #3D3D3D;
   --color-ink-500: #858585;
   --color-ink-400: #A1A1A1;
+  --color-ink-550: #616161; /* tom neutro [v0.8.37, E73]: texto de apoio no branco */
+  --color-ink-300: #CFCFCF; /* tom neutro [v0.8.37, E73]: cinzas claros sem o azul do gelo */
+  --color-ink-200: #E3E3E3;
+  --color-ink-100: #EDEDED;
+  --color-ink-50:  #F4F4F4;
   --color-ink-0:   #FFFFFF;
 
   /* Ciano Rumo */
@@ -240,6 +245,32 @@
 [data-produto="pricefleet"] [data-surface="light"],
 [data-produto="pricefleet"][data-surface="light"] {
   --accent-text: #007A37;
+}
+
+/* ============ 4. TOM NEUTRO DAS FAIXAS CLARAS: páginas de produto [v0.8.37, E73] ============
+   A página marca <html data-tom="neutro">. No preto, ela segue o padrão do site (ciano). Nas faixas claras (data-surface="light"),
+   branco e cinzas neutros no lugar do gelo azulado, e títulos 100% pretos, sem o trecho destacado em cinza ou azul.
+   Os números de tópico e os links usam brand-text, que continua azul. */
+[data-tom="neutro"] [data-surface="light"] {
+  --bg:             var(--color-ink-0);
+  --bg-sunken:      var(--color-ink-50);
+  --bg-glow-from:   var(--color-ink-0);
+  --surface:        var(--color-ink-0);
+  --surface-raised: var(--color-ink-0);
+  --surface-tint:   var(--color-ink-100);
+  --border:         var(--color-ink-200);
+  --border-strong:  var(--color-ink-300);
+  --fg:             var(--color-ink-1000);
+  --fg-muted:       var(--color-ink-600);
+  --fg-subtle:      var(--color-ink-550);
+  --heading-secondary: var(--color-ink-550);
+  --heading-gradient: linear-gradient(var(--color-ink-1000), var(--color-ink-1000));
+  --fg-unlit:       rgba(0, 0, 0, .2);
+  --surface-soft:   var(--color-ink-100);
+  --surface-soft-alt: var(--color-ink-50);
+  --disc:           var(--color-ink-1000);
+  --accent:         var(--color-ink-1000);
+  --accent-text:    var(--color-ink-1000);
 }
 
 /* ============ CORES ORIGINAIS DAS TECNOLOGIAS (guia, seção 2.7). Uso restrito à faixa .tech ============ */

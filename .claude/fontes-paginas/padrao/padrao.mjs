@@ -36,7 +36,14 @@ const CTA = {
     texto: 'Conte o que você precisa. Antes da proposta, um especialista da Rumo faz um diagnóstico gratuito do seu projeto.',
     primario: ['Solicitar proposta', MAIL + 'Proposta%20de%20software%20ou%20aplicativo'], secundario: ['Fale com um especialista', MAIL + 'Softwares%20e%20aplicativos'],
   },
+  pricefleet: {
+    id: 'contato', hid: 'ctT', olho: 'Vamos conversar',
+    titulo: 'Precifique cada contrato <span class="ac">com margem garantida.</span>',
+    texto: 'Agende uma demonstração e veja como o PriceFleet calcula uma proposta, do valor residual do veículo à aprovação da margem.',
+    primario: ['Solicitar demonstração', MAIL + 'Demonstra%C3%A7%C3%A3o%20do%20PriceFleet'], secundario: ['Conhecer o site do PriceFleet', 'https://pricefleet.com.br'],
+  },
 };
+const alvo = u => /^https?:/.test(u) ? ' target="_blank" rel="noopener"' : '';
 
 const card = c => `<!-- S14 · CTA final no padrão do site (E72): card da página de IA, com a ampulheta de pixels da Home por trás e a grade de pontos que segue o cursor -->
 <section class="cs" id="${c.id}" aria-labelledby="${c.hid}">
@@ -49,7 +56,7 @@ const card = c => `<!-- S14 · CTA final no padrão do site (E72): card da pági
         <span class="micro-l">${c.olho}</span>
         <h2 class="h2" id="${c.hid}">${c.titulo}</h2>
         <p class="lead">${c.texto}</p>
-        <div class="cs-acts"><a class="btn btn-primary lg" href="${c.primario[1]}">${c.primario[0]} ${SETA}</a><a class="link" href="${c.secundario[1]}">${c.secundario[0]} ${SETA}</a></div>
+        <div class="cs-acts"><a class="btn btn-primary lg" href="${c.primario[1]}">${c.primario[0]} ${SETA}</a><a class="link" href="${c.secundario[1]}"${alvo(c.secundario[1])}>${c.secundario[0]} ${SETA}</a></div>
       </div>
     </div>
   </div>
@@ -59,13 +66,14 @@ const CSS = `<style data-padrao>
 /* ---------- padrão do site (E72, v0.8.36) ---------- */
 /* títulos: degradê cinza intercalado com o azul da marca, como no hero da Home */
 :is(h1,h2):has(.ac,.azul,.tone){color:transparent;-webkit-text-fill-color:transparent;background:var(--heading-gradient);-webkit-background-clip:text;background-clip:text}
-:is(h1,h2) :is(.ac,.azul,.tone){color:var(--brand-text);-webkit-text-fill-color:var(--brand-text)}
+/* o trecho azul usa o acento: ciano em todas as páginas (accent = brand) e a cor do produto nas páginas de produto (data-produto, guia 2.5) */
+:is(h1,h2) :is(.ac,.azul,.tone){color:var(--accent-text);-webkit-text-fill-color:var(--accent-text)}
 :is(h1,h2):has([data-b]){background:none}
 :is(h1,h2) [data-b]:not(.tone){background:var(--heading-gradient);-webkit-background-clip:text;background-clip:text}
 /* última seção: card da página de IA, com o rótulo e os botões dele */
 /* top headline: modelo da página de IA, bolinha azul + texto mono em caixa alta, sem pílula */
 .micro-l{font-weight:400;display:inline-flex;align-items:center;gap:10px;font-family:var(--font-mono);font-size:var(--text-label);letter-spacing:var(--text-label--letter-spacing);text-transform:uppercase;color:var(--fg-muted)}
-.micro-l::before{flex:none;content:"";width:6px;height:6px;border-radius:50%;background:var(--brand)}
+.micro-l::before{flex:none;content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
 .cs{position:relative;overflow:hidden;isolation:isolate;padding-block:var(--section-y)}
 .cs-areia{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:-1;pointer-events:none}
 .cs-card{position:relative;min-height:480px;border-radius:var(--radius-panel);overflow:hidden;isolation:isolate;background:var(--color-ink-950);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),0 40px 90px -40px rgba(0,0,0,.95);display:flex;align-items:center;justify-content:center;text-align:center;padding:72px 48px}
@@ -87,11 +95,13 @@ const $ = s => document.querySelector(s);
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
 const tok = getComputedStyle(document.documentElement);
-const rgb = n => { const h = tok.getPropertyValue(n).trim().replace('#', ''); return [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16)).join(','); };
+const rgb = (n, t = tok) => { const h = t.getPropertyValue(n).trim().replace('#', ''); return [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16)).join(','); };
+// página de produto (data-produto): pixels e pontos na cor do produto, no lugar do ciano (guia 2.5)
+const prod = document.querySelector('main[data-produto]'), ACC = prod ? rgb('--accent', getComputedStyle(prod)) : null;
 (function areia(){
   const cv = $('#csAreia'); if (!cv) return;
   const box = cv.parentElement, ctx = cv.getContext('2d');
-  const CI = rgb('--color-rumo-500'), CL = rgb('--color-light-near'), CE = rgb('--color-rumo-800'), CW = rgb('--color-light-core');
+  const CI = ACC || rgb('--color-rumo-500'), CL = ACC || rgb('--color-light-near'), CE = ACC || rgb('--color-rumo-800'), CW = rgb('--color-light-core');
   const G = 6;
   let W = 0, H = 0, cx = 0, cy = 0, meia = 0, cintura = 0, campo = null, parts = [], rodando = false, last = 0;
   const altura = x => cintura + (meia - cintura) * Math.pow(Math.min(1, Math.abs(x - cx) / cx), 1.35);
@@ -124,7 +134,7 @@ const rgb = n => { const h = tok.getPropertyValue(n).trim().replace('#', ''); re
 (function pontos(){
   const cv = $('#csDots'), card = $('#csCard'); if (!cv || !card) return;
   const c = cv.getContext('2d');
-  const CW = rgb('--color-light-core'), CL = rgb('--color-light-near');
+  const CW = rgb('--color-light-core'), CL = ACC || rgb('--color-light-near');
   let W, H, sx, sy, tx, ty, rodando = false;
   function medir(){ const r = cv.getBoundingClientRect(); W = r.width; H = r.height; const dpr = Math.min(1.5, devicePixelRatio || 1); cv.width = W * dpr; cv.height = H * dpr; c.setTransform(dpr, 0, 0, dpr, 0, 0); sx = tx = W / 2; sy = ty = H * .42; }
   function desenhar(t){
@@ -159,7 +169,7 @@ function noMain(h, fn) {
 }
 
 export function aplicarPadrao(h, pagina) {
-  if (!['home', 'infra', 'ia', 'software', 'terceirizacao'].includes(pagina)) throw new Error('página desconhecida: ' + pagina);
+  if (!['home', 'infra', 'ia', 'software', 'terceirizacao', 'pricefleet'].includes(pagina)) throw new Error('página desconhecida: ' + pagina);
   h = h.replace(/<style data-padrao>[\s\S]*?<\/style>\n?/, '').replace(/<script data-padrao>[\s\S]*?<\/script>\n?/, '');
   // fundo no preto da Home
   h = h.replace(/<html lang="pt-BR"(?![^>]*data-fundo)/, '<html lang="pt-BR" data-fundo="preto-puro"')
@@ -181,6 +191,10 @@ export function aplicarPadrao(h, pagina) {
     .replace('id="infraestrutura" href="contato/"', 'id="infraestrutura" href="servicos/infraestrutura/"');
   if (['ia', 'software', 'terceirizacao'].includes(pagina)) h = h.replaceAll('href="../../#infraestrutura"', 'href="../infraestrutura/"')
     .replaceAll('href="../../#servicos">Infraestrutura e Cibersegurança', 'href="../infraestrutura/">Infraestrutura e Cibersegurança');
+  // links para a página do PriceFleet (2026-12-13): no menu e no rodapé apontavam para a Home; o card da Home levava direto ao site do produto
+  if (pagina === 'home') h = h.replace(/href="(?:\/\.claude\/fontes-paginas\/home-v2\/)?#(?:servicos|top)">PriceFleet</g, 'href="produtos/pricefleet/">PriceFleet<')
+    .replace('href="https://pricefleet.com.br" target="_blank" rel="noopener">Conhecer o PriceFleet', 'href="produtos/pricefleet/">Conhecer o PriceFleet');
+  if (['infra', 'ia', 'software', 'terceirizacao'].includes(pagina)) h = h.replace(/href="\.\.\/\.\.\/(?:#servicos|#top)?">PriceFleet</g, 'href="../../produtos/pricefleet/">PriceFleet<');
   if (pagina === 'home') h = h.replace("const cv = $('#dots'), c = cv.getContext('2d'), sec = $('#cta');", "const cv = $('#dots'); if (!cv) return; const c = cv.getContext('2d'), sec = $('#cta');");
   h = noMain(h, m => m
     // top headline no modelo da IA: bolinha azul + caixa alta (no lugar do ícone 3 × 3, do eyebrow, do olho em degradê e da pílula)
