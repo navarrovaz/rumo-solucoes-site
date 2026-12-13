@@ -42,6 +42,12 @@ const CTA = {
     texto: 'Agende uma demonstração e veja como o PriceFleet calcula uma proposta, do valor residual do veículo à aprovação da margem.',
     primario: ['Solicitar demonstração', MAIL + 'Demonstra%C3%A7%C3%A3o%20do%20PriceFleet'], secundario: ['Conhecer o site do PriceFleet', 'https://pricefleet.com.br'],
   },
+  sgae: {
+    id: 'contato', hid: 'ctT', olho: 'Vamos conversar',
+    titulo: 'Leve o SGAE <span class="ac">para a sua autarquia.</span>',
+    texto: 'Agende uma demonstração e veja, com um especialista da Rumo, como o sistema funciona na rotina de uma autarquia ou concessionária de saneamento.',
+    primario: ['Solicitar demonstração', MAIL + 'Demonstra%C3%A7%C3%A3o%20do%20SGAE'], secundario: ['Conheça Softwares e Aplicativos', '../../servicos/softwares-e-aplicativos/'],
+  },
 };
 const alvo = u => /^https?:/.test(u) ? ' target="_blank" rel="noopener"' : '';
 
@@ -169,7 +175,7 @@ function noMain(h, fn) {
 }
 
 export function aplicarPadrao(h, pagina) {
-  if (!['home', 'infra', 'ia', 'software', 'terceirizacao', 'pricefleet'].includes(pagina)) throw new Error('página desconhecida: ' + pagina);
+  if (!['home', 'infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae'].includes(pagina)) throw new Error('página desconhecida: ' + pagina);
   h = h.replace(/<style data-padrao>[\s\S]*?<\/style>\n?/, '').replace(/<script data-padrao>[\s\S]*?<\/script>\n?/, '');
   // fundo no preto da Home
   h = h.replace(/<html lang="pt-BR"(?![^>]*data-fundo)/, '<html lang="pt-BR" data-fundo="preto-puro"')
@@ -194,7 +200,11 @@ export function aplicarPadrao(h, pagina) {
   // links para a página do PriceFleet (2026-12-13): no menu e no rodapé apontavam para a Home; o card da Home levava direto ao site do produto
   if (pagina === 'home') h = h.replace(/href="(?:\/\.claude\/fontes-paginas\/home-v2\/)?#(?:servicos|top)">PriceFleet</g, 'href="produtos/pricefleet/">PriceFleet<')
     .replace('href="https://pricefleet.com.br" target="_blank" rel="noopener">Conhecer o PriceFleet', 'href="produtos/pricefleet/">Conhecer o PriceFleet');
-  if (['infra', 'ia', 'software', 'terceirizacao'].includes(pagina)) h = h.replace(/href="\.\.\/\.\.\/(?:#servicos|#top)?">PriceFleet</g, 'href="../../produtos/pricefleet/">PriceFleet<');
+  if (['infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae'].includes(pagina)) h = h.replace(/href="\.\.\/\.\.\/(?:#servicos|#top)?">PriceFleet</g, 'href="../../produtos/pricefleet/">PriceFleet<');
+  // links para a página do SGAE (2026-12-13): menu, rodapé e o botão do card da Home
+  if (pagina === 'home') h = h.replace(/href="(?:\/\.claude\/fontes-paginas\/home-v2\/)?#(?:servicos|top)">SGAE</g, 'href="produtos/sgae/">SGAE<')
+    .replace(/href="contato\/">Falar sobre o SGAE/, 'href="produtos/sgae/">Conhecer o SGAE');
+  if (['infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae'].includes(pagina)) h = h.replace(/href="\.\.\/\.\.\/(?:#servicos|#top)?">SGAE</g, 'href="../../produtos/sgae/">SGAE<');
   if (pagina === 'home') h = h.replace("const cv = $('#dots'), c = cv.getContext('2d'), sec = $('#cta');", "const cv = $('#dots'); if (!cv) return; const c = cv.getContext('2d'), sec = $('#cta');");
   h = noMain(h, m => m
     // top headline no modelo da IA: bolinha azul + caixa alta (no lugar do ícone 3 × 3, do eyebrow, do olho em degradê e da pílula)
