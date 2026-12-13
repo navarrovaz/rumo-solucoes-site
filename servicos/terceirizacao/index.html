@@ -141,16 +141,19 @@ p{margin:0}
 .avs .av+.av{margin-left:-8px}
 .b-squad .top{display:flex;justify-content:space-between;align-items:flex-start;gap:24px}
 
-/* ---------- S10b · clientes em marquee, o mesmo movimento da faixa de tecnologias da Home (M09) ---------- */
-.logos{padding:24px 0 88px;background:var(--bg)}
-.logos .cab{margin-bottom:36px;gap:14px}
-.logos .cab p{color:var(--fg);max-width:620px}
-.marquee{position:relative;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
-.track{display:flex;width:max-content;animation:marquee 56s linear infinite}
-.track .set{display:flex;align-items:center;gap:80px;padding-right:80px}
-.marquee:hover .track{animation-play-state:paused}
-.set img{height:36px;width:auto;filter:brightness(0) invert(1);opacity:.5;transition:opacity var(--dur-fast) var(--ease-out)}
-.set img:hover{opacity:1}
+/* ---------- S10b · clientes: título da Home (.td-sub) e o slider do hero da Home (S24 .hp-stack): bloco escuro, divisórias, 56 s por volta ---------- */
+.logos{padding:24px 0 var(--section-y-tight);background:var(--bg)}
+.logos-t{margin-bottom:40px;text-align:center;color:var(--fg);font-size:var(--text-h3);line-height:var(--text-h3--line-height);letter-spacing:var(--text-h3--letter-spacing);font-weight:var(--text-h3--font-weight)}
+.logos .marquee{position:relative;overflow:hidden;border-radius:var(--radius-lg);background:var(--color-ink-950);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),0 24px 48px -24px rgba(0,0,0,.9)}
+.logos .marquee::before,.logos .marquee::after{content:"";position:absolute;top:0;bottom:0;width:120px;z-index:1;pointer-events:none}
+.logos .marquee::before{left:0;background:linear-gradient(90deg,var(--color-ink-950),rgba(0,0,0,0));border-radius:var(--radius-lg) 0 0 var(--radius-lg)}
+.logos .marquee::after{right:0;background:linear-gradient(270deg,var(--color-ink-950),rgba(0,0,0,0));border-radius:0 var(--radius-lg) var(--radius-lg) 0}
+.logos .track{display:flex;width:max-content;animation:marquee 56s linear infinite}
+.logos .set{display:flex;align-items:center}
+.logos .marquee:hover .track{animation-play-state:paused}
+.logos .tech{display:inline-flex;align-items:center;height:88px;padding:0 44px;box-shadow:inset -1px 0 0 rgba(255,255,255,.1)}
+.logos .tech img{height:32px;width:auto;object-fit:contain;filter:brightness(0) invert(1);opacity:.52;transition:opacity var(--dur-fast) var(--ease-out)}
+.logos .tech:hover img{opacity:1}
 @keyframes marquee{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.marquee{overflow-x:auto}}
 
@@ -524,48 +527,20 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding-block:96px 40px}
   </div>
 </section>
 
-<!-- S10b · Clientes que confiam na Rumo -->
+<!-- S10b · Clientes que confiam na Rumo: só o título da Home e o slider do hero da Home (S24): bloco escuro, divisórias, 56 s por volta -->
 <section class="logos" aria-labelledby="clT">
   <div class="wrap">
-    <div class="cab rv">
-      <span class="micro-l">Clientes</span>
-      <p id="clT" class="h4">Empresas que confiam na Rumo <span class="tone">para manter seus times de tecnologia em movimento.</span></p>
-    </div>
-  </div>
-  <div class="marquee">
-    <div class="track">
-      <div class="set">
-          <img src="../../assets/clientes/mercantil.png" alt="Banco Mercantil" width="155" height="36" loading="lazy">
-          <img src="../../assets/clientes/santander.png" alt="Santander" width="155" height="36" loading="lazy">
-          <img src="../../assets/clientes/bs2.png" alt="Banco BS2" width="155" height="36" loading="lazy">
-          <img src="../../assets/clientes/ole-consignado.png" alt="Olé Consignado" width="155" height="36" loading="lazy">
-          <img src="../../assets/clientes/mrv.png" alt="MRV Engenharia" width="155" height="36" loading="lazy">
-          <img src="../../assets/clientes/grupo-barigui.png" alt="Grupo Barigui" width="155" height="36" loading="lazy">
-          <img src="../../assets/clientes/hexagon.png" alt="Hexagon" width="155" height="36" loading="lazy">
-          <img src="../../assets/clientes/carbel.png" alt="Carbel" width="154" height="36" loading="lazy">
-          <img src="../../assets/clientes/augusto-cury.png" alt="Augusto Cury" width="155" height="36" loading="lazy">
-      </div>
-      <div class="set" aria-hidden="true">
-          <img src="../../assets/clientes/mercantil.png" alt="" width="155" height="36" loading="lazy">
-          <img src="../../assets/clientes/santander.png" alt="" width="155" height="36" loading="lazy">
-          <img src="../../assets/clientes/bs2.png" alt="" width="155" height="36" loading="lazy">
-          <img src="../../assets/clientes/ole-consignado.png" alt="" width="155" height="36" loading="lazy">
-          <img src="../../assets/clientes/mrv.png" alt="" width="155" height="36" loading="lazy">
-          <img src="../../assets/clientes/grupo-barigui.png" alt="" width="155" height="36" loading="lazy">
-          <img src="../../assets/clientes/hexagon.png" alt="" width="155" height="36" loading="lazy">
-          <img src="../../assets/clientes/carbel.png" alt="" width="154" height="36" loading="lazy">
-          <img src="../../assets/clientes/augusto-cury.png" alt="" width="155" height="36" loading="lazy">
-      </div>
-    </div>
+    <p id="clT" class="logos-t rv">Empresas que confiam na Rumo</p>
+    <div class="marquee rv" role="region" aria-label="Empresas que confiam na Rumo"><div class="track"><div class="set"><span class="tech"><img src="../../assets/clientes/mercantil.png" alt="Banco Mercantil" width="155" height="36" loading="lazy" decoding="async"></span><span class="tech"><img src="../../assets/clientes/santander.png" alt="Santander" width="155" height="36" loading="lazy" decoding="async"></span><span class="tech"><img src="../../assets/clientes/bs2.png" alt="Banco BS2" width="155" height="36" loading="lazy" decoding="async"></span><span class="tech"><img src="../../assets/clientes/ole-consignado.png" alt="Olé Consignado" width="155" height="36" loading="lazy" decoding="async"></span><span class="tech"><img src="../../assets/clientes/mrv.png" alt="MRV Engenharia" width="155" height="36" loading="lazy" decoding="async"></span><span class="tech"><img src="../../assets/clientes/grupo-barigui.png" alt="Grupo Barigui" width="155" height="36" loading="lazy" decoding="async"></span><span class="tech"><img src="../../assets/clientes/hexagon.png" alt="Hexagon" width="155" height="36" loading="lazy" decoding="async"></span><span class="tech"><img src="../../assets/clientes/carbel.png" alt="Carbel" width="154" height="36" loading="lazy" decoding="async"></span><span class="tech"><img src="../../assets/clientes/augusto-cury.png" alt="Augusto Cury" width="155" height="36" loading="lazy" decoding="async"></span></div><div class="set" aria-hidden="true"><span class="tech"><img src="../../assets/clientes/mercantil.png" alt="" width="155" height="36" loading="lazy" decoding="async"></span><span class="tech"><img src="../../assets/clientes/santander.png" alt="" width="155" height="36" loading="lazy" decoding="async"></span><span class="tech"><img src="../../assets/clientes/bs2.png" alt="" width="155" height="36" loading="lazy" decoding="async"></span><span class="tech"><img src="../../assets/clientes/ole-consignado.png" alt="" width="155" height="36" loading="lazy" decoding="async"></span><span class="tech"><img src="../../assets/clientes/mrv.png" alt="" width="155" height="36" loading="lazy" decoding="async"></span><span class="tech"><img src="../../assets/clientes/grupo-barigui.png" alt="" width="155" height="36" loading="lazy" decoding="async"></span><span class="tech"><img src="../../assets/clientes/hexagon.png" alt="" width="155" height="36" loading="lazy" decoding="async"></span><span class="tech"><img src="../../assets/clientes/carbel.png" alt="" width="154" height="36" loading="lazy" decoding="async"></span><span class="tech"><img src="../../assets/clientes/augusto-cury.png" alt="" width="155" height="36" loading="lazy" decoding="async"></span></div></div></div>
   </div>
 </section>
 
 <!-- S07 · Cards: modelos de contratação em pilha -->
-<section class="sec" id="modelos" aria-labelledby="mdT" data-obra>
+<section class="sec" id="modelos" aria-labelledby="mdT">
   <div class="wrap">
     <div class="cab rv">
       <span class="micro-l">Modelos de contratação</span>
-      <h2 class="h2" id="mdT" data-b="text">Do jeito que a sua <span class="tone">operação precisa.</span></h2>
+      <h2 class="h2" id="mdT">Do jeito que a sua <span class="tone">operação precisa.</span></h2>
       <p class="lead">Toda contratação começa com uma conversa sobre o perfil e o momento do seu projeto.</p>
     </div>
     <div class="pilha">
@@ -574,7 +549,7 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding-block:96px 40px}
         <div class="pc-b">
           <div class="pc-t"><span class="micro-l">01 · Um profissional</span><h3 class="h2">Um profissional<br><span class="tone">no seu time.</span></h3><p>Desenvolvedores, DBAs, arquitetos, analistas de QA e tech leads inseridos na sua equipe.</p>
             <ul><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Remoto, presencial ou híbrido</li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Curto ou longo prazo</li></ul></div>
-          <div class="pc-v"><div class="mini" data-b="fill"><div class="mini-h"><span class="tag">// alocação · exemplo</span><span class="tag">em andamento</span></div>
+          <div class="pc-v"><div class="mini"><div class="mini-h"><span class="tag">// alocação · exemplo</span><span class="tag">em andamento</span></div>
             <div class="mini-r"><span>Perfil</span><b>Dev Back-end</b></div><div class="mini-r"><span>Senioridade</span><b>Sênior</b></div><div class="mini-r"><span>Formato</span><b>Remoto</b></div></div></div>
         </div>
       </article>
@@ -583,7 +558,7 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding-block:96px 40px}
         <div class="pc-b">
           <div class="pc-t"><span class="micro-l">02 · Um time completo</span><h3 class="h2">Um time completo<br><span class="tone">para o seu projeto.</span></h3><p>Uma equipe completa e dedicada, para tocar o seu projeto do início ao fim.</p>
             <ul><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Equipe multidisciplinar</li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Ampliada ou reduzida quando você quiser</li></ul></div>
-          <div class="pc-v"><div class="mini" data-b="fill"><div class="mini-h"><span class="tag">// squad · exemplo</span><span class="tag">7 pessoas</span></div>
+          <div class="pc-v"><div class="mini"><div class="mini-h"><span class="tag">// squad · exemplo</span><span class="tag">7 pessoas</span></div>
             <div class="mini-r"><span>Scrum Master</span><b>1</b></div><div class="mini-r"><span>Product Owner</span><b>1</b></div><div class="mini-r"><span>Devs front-end e back-end</span><b>3</b></div><div class="mini-r"><span>QA</span><b>1</b></div><div class="mini-r"><span>DevOps</span><b>1</b></div></div></div>
         </div>
       </article>
@@ -592,7 +567,7 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding-block:96px 40px}
         <div class="pc-b">
           <div class="pc-t"><span class="micro-l">03 · Entregáveis definidos</span><h3 class="h2">Escopo e prazo<br><span class="tone">definidos no contrato.</span></h3><p>Para quem prefere tudo combinado desde o início.</p>
             <ul><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Entregáveis combinados no contrato</li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Por período ou por projeto</li></ul></div>
-          <div class="pc-v"><div class="mini" data-b="fill"><div class="mini-h"><span class="tag">// entregáveis · exemplo</span><span class="tag">2 de 4</span></div>
+          <div class="pc-v"><div class="mini"><div class="mini-h"><span class="tag">// entregáveis · exemplo</span><span class="tag">2 de 4</span></div>
             <div class="mini-r"><span>Levantamento</span><b class="ok">concluído</b></div><div class="mini-r"><span>Desenvolvimento</span><b class="ok">concluído</b></div><div class="mini-r"><span>Homologação</span><b>em andamento</b></div><div class="mini-r"><span>Entrega</span><b>a seguir</b></div></div></div>
         </div>
       </article>
@@ -601,28 +576,28 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding-block:96px 40px}
 </section>
 
 <!-- S18 · Especialistas: a lista dos perfis disponíveis, por área -->
-<section class="sec" id="profissionais" aria-labelledby="prT" data-obra>
+<section class="sec" id="profissionais" aria-labelledby="prT">
   <div class="wrap">
     <div class="cab rv">
       <span class="micro-l">Profissionais disponíveis</span>
-      <h2 class="h2" id="prT" data-b="text">Do júnior ao especialista, <span class="tone">pronto para o seu time.</span></h2>
+      <h2 class="h2" id="prT">Do júnior ao especialista, <span class="tone">pronto para o seu time.</span></h2>
       <p class="lead">Escolha o perfil e a senioridade. A busca pela pessoa certa fica com a Rumo.</p>
     </div>
     <div class="lista">
-      <div class="col rv"><h3><span data-b="text">Desenvolvimento</span><span class="tag">06</span></h3><ul><li>Engenheiro de Software</li><li>Arquiteto de Sistemas e Software</li><li>Desenvolvedor Back-end</li><li>Desenvolvedor Front-end</li><li>Desenvolvedor Mobile (iOS e Android)</li><li>Desenvolvedor de RPA</li></ul></div>
-      <div class="col rv"><h3><span data-b="text">Infraestrutura</span><span class="tag">04</span></h3><ul><li>Administrador de Redes</li><li>Especialista em Cloud (AWS, Azure, GCP)</li><li>Suporte Técnico Especializado</li><li>Administrador de Banco de Dados (DBA)</li></ul></div>
-      <div class="col rv"><h3><span data-b="text">Análise</span><span class="tag">03</span></h3><ul><li>Analista de Sistemas</li><li>Analista de Testes (QA)</li><li>Analista de BI</li></ul></div>
-      <div class="col rv"><h3><span data-b="text">Gestão</span><span class="tag">03</span></h3><ul><li>Gerente de Projetos</li><li>Scrum Master</li><li>Agile Coach</li></ul></div>
+      <div class="col rv"><h3><span>Desenvolvimento</span><span class="tag">06</span></h3><ul><li>Engenheiro de Software</li><li>Arquiteto de Sistemas e Software</li><li>Desenvolvedor Back-end</li><li>Desenvolvedor Front-end</li><li>Desenvolvedor Mobile (iOS e Android)</li><li>Desenvolvedor de RPA</li></ul></div>
+      <div class="col rv"><h3><span>Infraestrutura</span><span class="tag">04</span></h3><ul><li>Administrador de Redes</li><li>Especialista em Cloud (AWS, Azure, GCP)</li><li>Suporte Técnico Especializado</li><li>Administrador de Banco de Dados (DBA)</li></ul></div>
+      <div class="col rv"><h3><span>Análise</span><span class="tag">03</span></h3><ul><li>Analista de Sistemas</li><li>Analista de Testes (QA)</li><li>Analista de BI</li></ul></div>
+      <div class="col rv"><h3><span>Gestão</span><span class="tag">03</span></h3><ul><li>Gerente de Projetos</li><li>Scrum Master</li><li>Agile Coach</li></ul></div>
     </div>
   </div>
 </section>
 
 <!-- S10 · Diferenciais: por que a Rumo -->
-<section class="sec" id="por-que-a-rumo" aria-labelledby="dfT" data-obra>
+<section class="sec" id="por-que-a-rumo" aria-labelledby="dfT">
   <div class="wrap">
     <div class="cab rv">
       <span class="micro-l">Por que a Rumo</span>
-      <h2 class="h2" id="dfT" data-b="text">Por que escolher <span class="tone">a Rumo.</span></h2>
+      <h2 class="h2" id="dfT">Por que escolher <span class="tone">a Rumo.</span></h2>
     </div>
     <div class="difs">
       <article class="dif cd rv"><div class="topo"><span class="cir"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span><span class="n">01</span></div><h3>Processo de hunting ágil e criterioso</h3><p>Processo seletivo com validação técnica, para encontrar quem tem as competências e o perfil que o seu time pede.</p></article>
@@ -636,15 +611,15 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding-block:96px 40px}
 </section>
 
 <!-- S05 · Narrativa: como funciona, em quatro etapas interativas -->
-<section class="sec" id="como-funciona" aria-labelledby="hwT" data-obra>
+<section class="sec" id="como-funciona" aria-labelledby="hwT">
   <div class="wrap">
     <div class="cab rv">
       <span class="micro-l">Como funciona</span>
-      <h2 class="h2" id="hwT" data-b="text">Do perfil ao profissional <span class="tone">no seu time.</span></h2>
+      <h2 class="h2" id="hwT">Do perfil ao profissional <span class="tone">no seu time.</span></h2>
       <p class="lead">Quatro etapas, com a Rumo ao seu lado em cada uma. Clique para ver o que acontece.</p>
     </div>
     <div class="cf-nav rv" role="tablist" aria-label="Etapas"><span class="cf-linha" aria-hidden="true"><i id="cfLinha"></i></span><button class="cf-s" type="button" role="tab" id="cfS1" aria-controls="cfP1" aria-selected="true" tabindex="0"><span class="n">01</span><span>Você define o perfil</span><span class="tag">Você</span></button><button class="cf-s" type="button" role="tab" id="cfS2" aria-controls="cfP2" aria-selected="false" tabindex="-1"><span class="n">02</span><span>Hunting com validação técnica</span><span class="tag">Rumo</span></button><button class="cf-s" type="button" role="tab" id="cfS3" aria-controls="cfP3" aria-selected="false" tabindex="-1"><span class="n">03</span><span>Onboarding e capacitação</span><span class="tag">Rumo</span></button><button class="cf-s" type="button" role="tab" id="cfS4" aria-controls="cfP4" aria-selected="false" tabindex="-1"><span class="n">04</span><span>Acompanhamento contínuo</span><span class="tag">Contínuo</span></button></div>
-    <div class="cd" data-b="fill">
+    <div class="cd">
       <div class="cf-p" role="tabpanel" id="cfP1" aria-labelledby="cfS1"><div class="cf-t"><span class="num">01 / 04</span><h3 class="h3">Você define o perfil</h3><p>Você conta qual profissional o seu time precisa e em qual senioridade. É o ponto de partida de toda a busca.</p></div><div class="cf-v"><div class="cf-card"><div class="cf-hd"><span class="tag">// pedido · exemplo</span><span class="tag">Você</span></div><div class="cf-r"><span>Perfil</span><b>Dev Back-end</b></div><div class="cf-r"><span>Senioridade</span><span class="chips"><i>Júnior</i><i>Pleno</i><i class="on">Sênior</i><i>Especialista</i></span></div></div></div></div>
       <div class="cf-p" role="tabpanel" id="cfP2" aria-labelledby="cfS2" hidden><div class="cf-t"><span class="num">02 / 04</span><h3 class="h3">Hunting com validação técnica</h3><p>Recrutamento especializado para encontrar quem tem as competências técnicas e o perfil que o seu time pede.</p></div><div class="cf-v"><div class="cf-card"><div class="cf-hd"><span class="tag">// seleção · exemplo</span><span class="tag">Rumo</span></div><div class="cf-r"><span class="l"><span class="ck"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Competências técnicas</span></div><div class="cf-r"><span class="l"><span class="ck"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Aderência ao seu time</span></div><div class="cf-r"><span class="l"><span class="ck"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Validação técnica aprovada</span></div></div></div></div>
       <div class="cf-p" role="tabpanel" id="cfP3" aria-labelledby="cfS3" hidden><div class="cf-t"><span class="num">03 / 04</span><h3 class="h3">Onboarding e capacitação</h3><p>Integração e preparação no seu ambiente, para o profissional se adaptar mais rápido.</p></div><div class="cf-v"><div class="cf-card"><div class="cf-hd"><span class="tag">// onboarding · exemplo</span><span class="tag">Rumo</span></div><div class="cf-r"><span class="l"><span class="ck"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Acessos e ambiente liberados</span></div><div class="cf-r"><span class="l"><span class="ck"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Integração com o seu time</span></div><div class="cf-r"><span class="l"><span class="ck"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Capacitação no seu ambiente</span></div></div></div></div>
@@ -668,10 +643,10 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding-block:96px 40px}
 </section>
 
 <!-- S11 · Diagnóstico gratuito (CTA final com o formulário de proposta) -->
-<section class="sec fim" id="proposta" aria-labelledby="pdT" data-obra>
+<section class="sec fim" id="proposta" aria-labelledby="pdT">
   <div class="wrap">
-    <div class="cab rv"><span class="micro-l">Proposta de terceirização</span><h2 class="h1" id="pdT" data-b="text">Vamos montar <span class="tone">o seu time.</span></h2><p class="lead">Conte o perfil que você precisa. A Rumo retorna com uma proposta para o seu cenário.</p></div>
-    <div class="panel cd lit" id="panel" data-b="fill">
+    <div class="cab rv"><span class="micro-l">Proposta de terceirização</span><h2 class="h1" id="pdT">Vamos montar <span class="tone">o seu time.</span></h2><p class="lead">Conte o perfil que você precisa. A Rumo retorna com uma proposta para o seu cenário.</p></div>
+    <div class="panel cd lit" id="panel">
       <!-- ENVIO POR E-MAIL (P12 do guia): o site está no GitHub Pages, sem servidor. O envio abre o e-mail do visitante com o pedido pronto, endereçado a DESTINO (no script). Trocar por serviço de formulários ou CRM quando houver. -->
       <form class="form" id="form" novalidate>
         <div class="f"><label for="fPerfil">Perfil</label><select id="fPerfil" name="perfil">
@@ -884,7 +859,7 @@ form.addEventListener('submit', e => {
   $('#ok').hidden = false;
 });
 
-/* ---------- enxame de cursores: constrói cada seção quando ela entra na tela ---------- */
+/* ---------- enxame de cursores: constrói só o hero ao abrir a página e depois sai; o resto da página usa o cursor normal ---------- */
 (function enxame(){
   const cv = $('#swarm');
   const revelar = el => { el.style.clipPath = ''; el.removeAttribute('data-b'); };
@@ -910,8 +885,7 @@ form.addEventListener('submit', e => {
     x: W + 40 + i * 14, y: H * .55 + (i - 4) * 22, vx: 0, vy: 0, ang: 0, want: 0, tx: W + 40, ty: H * .5, k: 120,
     tag: 0, tagAlvo: 0, job: null, fase: 'livre', t0: 0, beam: false, cx: 0, cy: 0, ch: 0 }));
   const consultor = ags[ags.length - 1], equipe = ags.filter(a => !a.rumo);
-  let px = -1, py = -1;
-  if (fine) addEventListener('pointermove', e => { px = e.clientX; py = e.clientY; }, { passive: true });
+  let heroPronto = 0;   // momento em que o hero ficou pronto; depois dele o enxame sai e a página segue com o cursor normal
 
   /* tarefas: cada elemento com data-b, agrupado pela seção (data-obra) que o contém */
   $$('[data-b]').forEach(el => { if (!el.getClientRects().length) revelar(el); });
@@ -953,7 +927,7 @@ form.addEventListener('submit', e => {
   const ease = t => t < .5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2;
   Promise.race([document.fonts ? document.fonts.ready : Promise.resolve(), new Promise(r => setTimeout(r, 300))]).then(() => { iniciado = true; });
 
-  const heroEl = $('#hero'), painel = $('#panel'), formEl = $('#form');
+  const heroEl = $('#hero');
   const ang = a => { while (a > Math.PI) a -= Math.PI * 2; while (a < -Math.PI) a += Math.PI * 2; return a; };
   let giro = 0, tPrev = performance.now();
   const anel = (a, idx, n, cx, cy, raio, k) => { const e = giro + idx / n * Math.PI * 2; a.tx = cx + Math.cos(e) * raio; a.ty = cy + Math.sin(e) * raio; a.k = k; a.want = (Math.hypot(a.vx, a.vy) > 140 ? Math.atan2(a.vy, a.vx) : Math.atan2(cy - a.y, cx - a.x)) - OFF; };
@@ -1005,25 +979,12 @@ form.addEventListener('submit', e => {
       }
     }
     if (!jobs.some(j => j.estado < 2)) document.documentElement.classList.remove('sw-on');
-    // cursores sem tarefa
+    // cursores sem tarefa: enquanto o hero é construído, os livres orbitam o bento; com o hero pronto, o enxame sai da tela
+    if (!heroPronto && iniciado && !jobs.some(j => j.estado < 2)) heroPronto = t;
     const soltos = ags.filter(a => !a.job);
-    const rh = heroEl.getBoundingClientRect(), rf = painel.getBoundingClientRect();
-    if (rf.top < H * .8 && rf.bottom > H * .2 && !jobs.some(j => j.obra && j.obra.sec.contains(painel) && j.estado < 2)) {
-      // formulário: a equipe para nos cantos do painel e o Consultor Rumo vai até o campo em foco
-      const pts = [[rf.left - 14, rf.top - 14], [rf.right + 10, rf.top - 12], [rf.right + 12, rf.top + rf.height * .5], [rf.right + 10, rf.bottom + 8], [rf.left + rf.width * .5, rf.bottom + 14], [rf.left - 14, rf.bottom + 8], [rf.left - 16, rf.top + rf.height * .5], [rf.left + rf.width * .5, rf.top - 16]];
-      const mx = rf.left + rf.width / 2, my = rf.top + rf.height / 2;
-      soltos.filter(a => !a.rumo).forEach((a, i) => { const p = pts[i % pts.length]; a.tx = p[0]; a.ty = p[1]; a.k = 90; a.want = (Math.hypot(a.vx, a.vy) > 140 ? Math.atan2(a.vy, a.vx) : Math.atan2(my - a.y, mx - a.x)) - OFF; a.tagAlvo = 0; });
-      if (!consultor.job) {
-        const f = document.activeElement && formEl.contains(document.activeElement) ? document.activeElement.closest('.f, .send') : null;
-        if (f) { const r = f.getBoundingClientRect(); consultor.tx = r.left - 4; consultor.ty = r.top + Math.min(r.height * .5, 56); consultor.k = 200; consultor.want = 0 - OFF; }
-        else { consultor.tx = rf.left + 24; consultor.ty = rf.top - 10; consultor.k = 120; consultor.want = Math.atan2(1, 1) - OFF; }
-        consultor.tagAlvo = 1;
-      }
-    } else if (rh.bottom > H * .45 && !mob) {
-      // hero: em repouso, o enxame orbita o ponteiro ou fica sobre o bento
-      const temPonteiro = px >= 0 && py < rh.bottom && py > rh.top;
-      const rb = $('.bento').getBoundingClientRect();
-      const cx = temPonteiro ? px : rb.left + rb.width * .5, cy = temPonteiro ? py : rb.top - 40;
+    const rh = heroEl.getBoundingClientRect();
+    if (!heroPronto && rh.bottom > H * .45 && !mob) {
+      const rb = $('.bento').getBoundingClientRect(), cx = rb.left + rb.width * .5, cy = rb.top - 40;
       soltos.forEach((a, i) => { anel(a, i, soltos.length, cx, cy, 58, 38 + (a.i * 37 % 11) * 9); a.tagAlvo = a.rumo ? 1 : 0; });
     } else soltos.forEach(a => sair(a, H * .5 + (a.i - n / 2) * 26));
   }
@@ -1081,7 +1042,6 @@ form.addEventListener('submit', e => {
   }
 
   function passo(t){
-    requestAnimationFrame(passo);
     const dt = Math.min(.05, Math.max(.001, (t - tPrev) / 1000)); tPrev = t;
     giro += dt * .6;
     quadro(t);
@@ -1094,8 +1054,13 @@ form.addEventListener('submit', e => {
       a.tag += (a.tagAlvo - a.tag) * Math.min(1, dt * 8);
       if (a.x < W + 30) fora = false;
     }
-    if (fora && !jobs.some(j => j.estado === 1)) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, cv.width, cv.height); return; }
+    if (fora && !jobs.some(j => j.estado === 1)) {
+      ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, cv.width, cv.height);
+      if (heroPronto) { cv.remove(); return; }   // fim do enxame: nada mais é desenhado sobre a página
+      requestAnimationFrame(passo); return;
+    }
     desenhar(t);
+    requestAnimationFrame(passo);
   }
   requestAnimationFrame(passo);
 })();
