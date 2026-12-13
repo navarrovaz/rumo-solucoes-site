@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="../../design-system/tokens.css">
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('sw-on');setTimeout(function(){if(!window.__enxame)document.documentElement.classList.remove('sw-on')},2500)}</script>
 <style>
-/* Terceirização de TI: blocagem e interações de referência (Samfund, Ofspace) no escuro da Rumo, grid de 12 colunas do .wrap (1440px). Valores em design-system/tokens.css · design system v0.8.39. */
+/* Terceirização de TI: blocagem e interações de referência (Samfund, Ofspace) no escuro da Rumo, grid de 12 colunas do .wrap (1440px). Valores em design-system/tokens.css · design system v0.8.40. */
 :root{color-scheme:dark}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
@@ -116,6 +116,15 @@ p{margin:0}
 .pill{display:inline-flex;align-items:center;gap:10px;height:32px;padding:0 14px;border-radius:var(--radius-pill);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);background:var(--bg-sunken);font-family:var(--font-mono);font-size:var(--text-mono-micro);letter-spacing:.06em;text-transform:uppercase;color:var(--fg-muted)}
 .pill i{width:6px;height:6px;border-radius:50%;background:var(--brand)}
 .th h1 .ln{display:block}
+/* texto do hero no tamanho das outras páginas (Home e Softwares): título text-hero-wide e subtítulo text-body */
+.th h1{font-size:var(--text-hero-wide);line-height:var(--text-hero-wide--line-height);letter-spacing:var(--text-hero-wide--letter-spacing);font-weight:var(--text-hero-wide--font-weight)}
+.th .lead{font-size:var(--text-body);line-height:var(--text-body--line-height)}
+/* botões do hero no padrão das outras páginas: primário com a luz que percorre a borda (.btn-luz, da página de Softwares) e tamanho lg */
+.btn-luz{overflow:hidden;isolation:isolate;background:transparent}
+.btn-luz::before{content:"";position:absolute;left:50%;top:50%;width:300%;aspect-ratio:1;z-index:-2;transform:translate(-50%,-50%) rotate(0deg);background:conic-gradient(from 0deg,rgba(0,172,229,0) 0deg,rgba(0,172,229,0) 250deg,var(--color-light-near) 310deg,var(--color-light-core) 340deg,rgba(0,172,229,0) 360deg);animation:volta var(--dur-cinematic) var(--ease-in-out) var(--dur-slow) 1 both}
+.btn-luz::after{content:"";position:absolute;inset:2px;z-index:-1;border-radius:inherit;background:var(--brand)}
+.btn-luz:hover::before{animation:volta var(--dur-cinematic) linear infinite}
+@keyframes volta{to{transform:translate(-50%,-50%) rotate(360deg)}}
 .acts{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:8px}
 .bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:230px 230px;gap:16px}
 .bento .cd{padding:22px;display:flex;flex-direction:column;justify-content:space-between}
@@ -238,6 +247,15 @@ p{margin:0}
 .dif.hov .cir{background:var(--brand);color:var(--on-brand);box-shadow:0 0 0 6px rgba(0,172,229,.12),0 0 28px -6px rgba(0,172,229,.7)}
 .dif.hov .cir .ico *{animation:traca var(--dur-slow) var(--ease-out)}
 @keyframes traca{from{stroke-dashoffset:1}}
+/* Por que a Rumo [v0.8.40, E76]: ícone no círculo, no tratamento dos ícones de Serviços da Home: fundo escuro ink-900, fio discreto
+   e só o traço do ícone na cor própria (paleta de Serviços da Home, sem vermelho). O círculo não acende; o brilho do card no hover segue no ciano */
+.dif .cir,.dif.hov .cir{background:var(--color-ink-900);box-shadow:inset 0 0 0 1px var(--border)}
+.dif:nth-child(1) .cir{color:var(--brand)}
+.dif:nth-child(2) .cir{color:var(--color-neon-green)}
+.dif:nth-child(3) .cir{color:var(--dm-amber)}
+.dif:nth-child(4) .cir{color:var(--dm-indigo)}
+.dif:nth-child(5) .cir{color:var(--color-neon-violet)}
+.dif:nth-child(6) .cir{color:var(--dm-teal)}
 .dif .n{font-family:var(--font-mono);font-size:var(--text-label);color:var(--fg-subtle);transition:color var(--dur-fast)}
 .dif.hov .n{color:var(--brand-text)}
 .dif h3{font-size:var(--text-h4);font-weight:500;line-height:var(--text-h4--line-height);max-width:380px}
@@ -493,8 +511,8 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding-block:96px 40px}
       <h1 class="display" id="thT"><span class="ln" data-b="text">Você escolhe o profissional.</span><span class="ln tone" data-b="text">A Rumo cuida do resto.</span></h1>
       <p class="lead" data-b="text">Aloque desenvolvedores, analistas, gestores e especialistas de infraestrutura no seu projeto. A Rumo faz o hunting, capacita e acompanha cada profissional.</p>
       <div class="acts">
-        <a class="btn btn-primary" href="#proposta" data-b="fill">Solicitar proposta <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-        <a class="btn btn-secondary" href="#profissionais" data-b="fill">Ver profissionais</a>
+        <a class="btn btn-primary btn-luz lg" href="#proposta" data-b="fill">Solicitar proposta <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        <a class="btn btn-secondary lg" href="#profissionais" data-b="fill">Ver profissionais</a>
       </div>
     </div>
     <div class="bento">

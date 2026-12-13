@@ -433,7 +433,7 @@ const head = `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><met
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@1,600&display=swap">
 <link rel="stylesheet" href="../../design-system/tokens.css">
 <style>
-/* Infraestrutura e Cibersegurança: base da página Softwares e Aplicativos no preto da Rumo, grid de 12 colunas do .wrap (1440px), acento ciano. Valores em design-system/tokens.css · design system v0.8.39 */
+/* Infraestrutura e Cibersegurança: base da página Softwares e Aplicativos no preto da Rumo, grid de 12 colunas do .wrap (1440px), acento ciano. Valores em design-system/tokens.css · design system v0.8.40 */
 `;
 
 const saida = head + cssComum + cssLuz + '\n' + cssFaq + cssRodape + cssSluice + cssCta + cssPagina + '</style></head><body>' + corpo
