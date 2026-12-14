@@ -30,6 +30,12 @@
   --color-rumo-700: #00759C;
   --color-rumo-800: #005A78;
 
+  /* Azul das faixas da Política de Qualidade [v0.8.42, E78]: só ali, com texto branco (4,66:1) */
+  --color-azul-600: #0077CC;
+  --color-azul-700: #0066CC; /* faixa do tempo de mercado (S09) */
+  /* Marinho da faixa da missão da Política de Qualidade [v0.8.42, E78] */
+  --color-marinho-950: #0A1628;
+
   /* Neutros frios claros */
   --color-ice-0:   #FFFFFF;
   --color-ice-50:  #F2F8FB;

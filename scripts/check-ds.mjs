@@ -351,7 +351,8 @@ function verificarHtml(html, arquivo, tokens, guia, add) {
   }
 
   // exceção [v0.8.37, E73]: nas páginas de produto (produtos/), faixas claras alternadas com o preto, como no portfólio de cases
-  const produto = /(^|[\\/])produtos[\\/]/.test(arquivo);
+  // e [v0.8.41, E77]: na Política de Qualidade (sobre/politica-de-qualidade/), na composição da página do site antigo
+  const produto = /(^|[\\/])produtos[\\/]|(^|[\\/])sobre[\\/]politica-de-qualidade[\\/]/.test(arquivo);
   for (const m of produto ? [] : marcacao.matchAll(/data-surface="light"|class="[^"]*\blight\b[^"]*"/g)) {
     add({ arquivo, linha: linhaDe(html, m.index), regra: 'secao-clara-proibida', valor: m[0], contexto: 'marcação', msg: 'o site não usa superfícies claras desde a v0.5' });
   }
