@@ -279,6 +279,8 @@ main .micro-l::before{background:var(--color-rumo-500)}
   .pq-logo{width:112px;height:112px}
 }
 @media (max-width:960px){
+  .pq-h-foto img{object-position:70% 50%}
+  .pq-h-foto::after{background:linear-gradient(0deg,var(--bg) 8%,color-mix(in srgb,var(--bg),transparent 25%) 55%,color-mix(in srgb,var(--bg),transparent 55%) 100%)}
   .pq-dest,.pq-fx-p,.pq-fotos,.pq-hist-t,.pq-cl-t,.pq-logos{grid-column:1 / -1}
   .pq-fx-p{margin-top:32px;padding-left:26px}
   .pq-hist-t{margin-top:48px}
@@ -288,8 +290,6 @@ main .micro-l::before{background:var(--color-rumo-500)}
   .nav-right .ai,.nav-right .btn{display:none}
   .menu-btn{display:inline-flex}
   .nav .wrap{gap:16px}
-  .pq-h-foto img{object-position:70% 50%}
-  .pq-h-foto::after{background:linear-gradient(0deg,var(--bg) 8%,color-mix(in srgb,var(--bg),transparent 25%) 55%,color-mix(in srgb,var(--bg),transparent 55%) 100%)}
   .pq-pil{grid-template-columns:1fr}
   .pq-card{padding:24px}
   .pq-logos{gap:10px}
