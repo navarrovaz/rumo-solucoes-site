@@ -1,0 +1,609 @@
+<!doctype html><html lang="pt-BR" data-fundo="preto-puro" data-tom="neutro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Política de Privacidade · Rumo Soluções</title>
+<meta name="description" content="Política de Privacidade da Rumo Soluções. Saiba como coletamos, utilizamos e protegemos os seus dados pessoais em conformidade com a LGPD.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../../design-system/tokens.css">
+<style>
+/* Política de Privacidade · design system v0.8.40 */
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.texture{position:fixed;inset:0;pointer-events:none;z-index:200;overflow:hidden}
+.texture .lines{position:absolute;inset:0;background:repeating-linear-gradient(180deg,var(--fg) 0 1px,transparent 1px 3px);opacity:.028}
+.texture .grain{position:absolute;inset:-80px;background-image:var(--grain-image);opacity:.06;mix-blend-mode:overlay;will-change:transform;animation:grain 1.4s steps(7) infinite}
+@keyframes grain{0%{transform:translate(0,0)}15%{transform:translate(-22px,14px)}30%{transform:translate(16px,-24px)}45%{transform:translate(-12px,-10px)}60%{transform:translate(24px,18px)}75%{transform:translate(-18px,22px)}90%{transform:translate(10px,-14px)}100%{transform:translate(0,0)}}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:120;background:var(--bg)}
+a{color:inherit;text-decoration:none}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1440px;margin:0 auto;padding-left:max(clamp(16px,5.5vw,80px),env(safe-area-inset-left,0px));padding-right:max(clamp(16px,5.5vw,80px),env(safe-area-inset-right,0px))}
+.sec{padding-block:var(--section-y);position:relative}
+.mono{font-family:var(--font-mono)}
+.label{font-family:var(--font-mono);font-size:var(--text-label);font-weight:var(--text-label--font-weight);letter-spacing:var(--text-label--letter-spacing);text-transform:uppercase}
+.micro{font-family:var(--font-mono);font-size:var(--text-mono-micro);letter-spacing:var(--text-mono-micro--letter-spacing);text-transform:uppercase}
+h1,h2,h3,h4{margin:0;font-weight:500;letter-spacing:-0.04em;line-height:var(--text-h1--line-height);text-wrap:balance}
+.muted{color:var(--fg-muted)} .subtle{color:var(--fg-subtle)}
+.ico{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.ac{color:var(--brand-text)}
+
+/* ---------- botões e links ---------- */
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 26px;border-radius:var(--radius-pill);font-size:var(--text-button);font-weight:500;letter-spacing:-.005em;white-space:nowrap;border:0;cursor:pointer;transition:background-color .2s var(--ease-out),box-shadow .2s var(--ease-out),border-color .2s var(--ease-out),transform .1s}
+.btn.sm{height:40px;padding:0 18px;font-size:var(--text-small)}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--brand);color:var(--on-brand)}
+.btn-primary:hover{background:var(--brand-hover);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 0 0 1px rgba(127,216,245,.45),0 0 12px rgba(127,216,245,.45),0 0 34px rgba(0,172,229,.38)}
+.link{display:inline-flex;align-items:center;gap:8px;color:var(--brand);font-size:15px;font-weight:500}
+.link .ico{transition:transform .2s var(--ease-out)} .link:hover .ico{transform:translateX(4px)}
+
+/* ---------- navegação ---------- */
+.nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:100;transition:background-color .4s var(--ease-out),border-color .4s var(--ease-out),backdrop-filter .4s;border-bottom:1px solid transparent}
+.nav.scrolled{background:rgba(0,0,0,.74);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom-color:rgba(255,255,255,.06)}
+.nav .wrap{height:72px;display:flex;align-items:center;gap:56px}
+.logo{display:block;height:28px;width:auto}
+.logo svg{height:100%;width:auto;display:block}
+.nav-links{display:flex;gap:32px;font-size:14px;color:rgba(255,255,255,.78)}
+.nav-links a{display:inline-flex;align-items:center;gap:6px;transition:color .2s}
+.nav-links a:hover{color:var(--fg)}
+.nav-right{margin-left:auto;display:flex;align-items:center;gap:28px;font-size:14px}
+.nav-right .ai{display:inline-flex;align-items:center;gap:6px;color:rgba(255,255,255,.78)}
+.nav-right .ai:hover{color:var(--fg)}
+.menu-btn{display:none;background:none;border:0;width:44px;height:44px;align-items:center;justify-content:center;cursor:pointer}
+.menu-btn .ico{width:22px;height:22px}
+.mobile-menu{position:fixed;inset:0;z-index:150;background:rgba(0,0,0,.97);padding:96px max(24px,env(safe-area-inset-right,0px)) 40px max(24px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:20px;overflow-y:auto;overscroll-behavior:contain}
+.mobile-menu a{font-size:28px;font-weight:600;letter-spacing:-.02em}
+.mobile-menu a.sub{font-size:var(--text-h4);font-weight:500;letter-spacing:0;color:var(--fg-muted);padding-left:16px;margin-top:-8px}
+.mobile-menu .close{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:max(16px,env(safe-area-inset-right,0px))}
+
+/* ---------- Serviços, Produtos e Sobre: lista simples ao passar o cursor ---------- */
+.nav-dd{position:relative;display:flex;align-items:center}
+.nav-dd-btn{display:inline-flex;align-items:center;gap:6px;background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;transition:color var(--dur-fast)}
+.nav-dd-btn:hover,.nav-dd-btn[aria-expanded="true"]{color:var(--fg)}
+.nav-dd-btn .ico{transition:transform var(--dur-fast) var(--ease-out)}
+.nav-dd-btn[aria-expanded="true"] .ico{transform:rotate(180deg)}
+.nav-dd-list{position:absolute;top:calc(100% + 18px);left:-14px;min-width:240px;margin:0;padding:8px;list-style:none;border-radius:var(--radius-lg);background:var(--bg-sunken);box-shadow:inset 0 0 0 1px var(--border),var(--shadow-float);animation:ddIn var(--dur-fast) var(--ease-out)}
+.nav-dd-list::before{content:"";position:absolute;left:0;right:0;top:-18px;height:18px}
+@keyframes ddIn{from{opacity:0;transform:translateY(-4px)}}
+.nav-links .nav-dd-list a{display:block;padding:10px 12px;border-radius:var(--radius-md);color:var(--fg-muted);white-space:nowrap;transition:background-color var(--dur-fast),color var(--dur-fast)}
+.nav-links .nav-dd-list a:hover,.nav-links .nav-dd-list a:focus-visible{background:rgba(255,255,255,.04);color:var(--fg)}
+.nav-links .nav-dd-list a[aria-current="page"]{color:var(--fg)}
+
+/* ---------- estrutura ---------- */
+.sec{position:relative;background:var(--bg);padding-block:var(--section-y)}
+.sec+.sec::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.08) 20%,rgba(255,255,255,.08) 80%,transparent)}
+.micro-l{font-family:var(--font-mono);font-size:var(--text-label);letter-spacing:var(--text-label--letter-spacing);text-transform:uppercase;color:var(--fg-muted);display:inline-flex;align-items:center;gap:10px}
+.micro-l::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--brand)}
+
+/* ---------- skip link ---------- */
+.skip{position:absolute;left:1rem;top:-4rem;z-index:500;background:var(--bg);color:var(--fg);padding:.5rem 1rem;border-radius:var(--radius-md);border:1px solid var(--border);font-size:14px;transition:top var(--dur-fast)}
+.skip:focus{top:1rem}
+
+/* ---------- hero do documento ---------- */
+.pp-hero{padding-top:calc(72px + var(--section-y));padding-bottom:var(--section-y-tight);border-bottom:1px solid rgba(255,255,255,.06)}
+.breadcrumb{display:flex;align-items:center;gap:8px;font-size:12px;font-family:var(--font-mono);letter-spacing:.04em;color:var(--fg-subtle);margin-bottom:40px}
+.breadcrumb a{transition:color var(--dur-fast)}
+.breadcrumb a:hover{color:var(--fg)}
+.breadcrumb span{color:var(--fg-subtle)}
+.breadcrumb .sep{color:var(--fg-subtle);opacity:.4}
+.pp-hero h1{font-size:var(--text-h1);letter-spacing:-0.04em;line-height:1.1;margin-bottom:20px}
+.pp-hero .pp-meta{display:flex;flex-wrap:wrap;gap:24px;align-items:center;margin-top:28px}
+.pp-hero .pp-updated{font-family:var(--font-mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--fg-subtle)}
+.pp-hero .pp-updated strong{color:var(--fg-muted)}
+
+/* ---------- corpo do documento ---------- */
+.pp-body{padding-block:var(--section-y)}
+.pp-layout{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:80px;align-items:start}
+.pp-toc{position:sticky;top:calc(72px + 32px);order:2}
+.pp-toc nav{display:flex;flex-direction:column;gap:4px}
+.pp-toc-title{font-family:var(--font-mono);font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--fg-subtle);margin-bottom:12px}
+.pp-toc a{font-size:13px;color:var(--fg-muted);padding:5px 10px;border-radius:var(--radius-sm);border-left:2px solid transparent;transition:color var(--dur-fast),border-color var(--dur-fast),background-color var(--dur-fast)}
+.pp-toc a:hover{color:var(--fg);background:rgba(255,255,255,.04)}
+.pp-toc a.ativo{color:var(--brand);border-left-color:var(--brand)}
+.pp-content{order:1;max-width:720px}
+.pp-content .pp-sec{padding-bottom:40px;margin-bottom:40px;border-bottom:1px solid rgba(255,255,255,.06)}
+.pp-content .pp-sec:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+.pp-sec-num{font-family:var(--font-mono);font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--brand);margin-bottom:12px}
+.pp-content h2{font-size:22px;letter-spacing:-0.03em;margin-bottom:16px}
+.pp-content h3{font-size:1rem;font-weight:500;letter-spacing:-0.02em;color:var(--fg);margin:24px 0 10px}
+.pp-content p{color:var(--fg-muted);margin-bottom:12px}
+.pp-content p:last-child{margin-bottom:0}
+.pp-content ul,
+.pp-content ol{color:var(--fg-muted);padding-left:1.4rem;margin:12px 0;display:flex;flex-direction:column;gap:6px}
+.pp-content li{line-height:1.6}
+.pp-content a{color:var(--brand);text-underline-offset:3px}
+.pp-content a:hover{text-decoration:underline}
+.pp-content strong{color:var(--fg);font-weight:500}
+.pp-email-btn{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:10px 18px;border-radius:var(--radius-pill);background:var(--surface);box-shadow:inset 0 0 0 1px var(--border);font-size:14px;font-family:var(--font-mono);letter-spacing:.02em;color:var(--fg-muted);cursor:pointer;transition:color var(--dur-fast),box-shadow var(--dur-fast)}
+.pp-email-btn:hover{color:var(--fg);box-shadow:inset 0 0 0 1px var(--border-strong)}
+.pp-email-btn.copiado{color:var(--brand)}
+
+/* ---------- revelação ---------- */
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity var(--dur-slow) var(--ease-out),transform var(--dur-slow) var(--ease-out)}
+.js .rv.in{opacity:1;transform:none}
+
+/* ---------- rodapé ---------- */
+footer{border-top:1px solid rgba(255,255,255,.06);padding-block:96px 40px}
+.foot{display:grid;grid-template-columns:4fr 2fr 2fr 2fr 3fr;gap:40px}
+.foot .brand p{margin-top:24px;font-size:18px;line-height:1.4;color:var(--fg)}
+.foot .brand p span{color:var(--heading-secondary)}
+.seals{display:flex;align-items:center;gap:20px;margin-top:32px}
+.seals img{height:56px;width:auto}
+.foot h4{font-family:var(--font-mono);font-size:11px;font-weight:400;letter-spacing:.06em;text-transform:uppercase;color:var(--fg-subtle);margin-bottom:18px}
+.foot ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;font-size:14px;color:rgba(255,255,255,.75)}
+.foot ul a:hover{color:var(--fg)}
+.foot address{font-style:normal;font-size:14px;color:rgba(255,255,255,.75);line-height:1.6}
+.legal{margin-top:72px;padding-top:24px;border-top:1px solid rgba(255,255,255,.06);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--fg-subtle)}
+
+/* ---------- responsivo ---------- */
+@media(max-width:1023px){
+  .pp-layout{grid-template-columns:1fr}
+  .pp-toc{display:none}
+  .nav-links,.nav-right .ai,.nav-right .btn{display:none!important}
+  .menu-btn{display:flex}
+}
+@media(max-width:767px){
+  .foot{grid-template-columns:1fr 1fr;gap:32px}
+  .foot .brand{grid-column:1/-1}
+  .foot .brand p{font-size:16px}
+  .legal{flex-direction:column;gap:8px}
+}
+@media(prefers-reduced-motion:reduce){
+  .texture .grain{animation:none}
+  .js .rv{transition:none}
+}
+</style>
+</head>
+<body class="js">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="texture" aria-hidden="true">
+  <div class="lines"></div>
+  <div class="grain"></div>
+</div>
+
+<!-- Navegação -->
+<header class="nav" role="banner" id="topo">
+  <div class="wrap">
+    <a href="../../" class="logo" aria-label="Rumo Soluções – página inicial">
+      <svg viewBox="0 0 148 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M0 0h8.4v10.08h5.88L19.88 0H28.7l-7.14 12.04 7.84 15.96H20L14.56 16.1H8.4V28H0V0Z" fill="white"/>
+        <path d="M31.64 0h13.44c3.08 0 5.46.84 7.14 2.52 1.4 1.4 2.1 3.22 2.1 5.46v.14c0 3.78-2.03 6.16-5.04 7.42L55.3 28h-9.38l-5.32-11.2H40.04V28h-8.4V0Zm13.02 10.64c2.38 0 3.78-1.12 3.78-2.94v-.14c0-1.96-1.47-2.94-3.85-2.94h-4.55v6.02h4.62ZM58.1 17.08V0h8.4v17.22c0 3.08 1.54 4.62 4.06 4.62s4.06-1.47 4.06-4.48V0h8.4v16.94C83.02 24.78 78.82 28.7 70.49 28.7c-8.26 0-12.39-3.99-12.39-11.62ZM86.52 0h8.19l7.42 12.11L109.55 0h8.19v28h-8.33V12.74l-7.28 11.9h-.21l-7.21-11.76V28h-8.19V0ZM148 14v.14c0 7.84-6.09 14.56-14.63 14.56-8.54 0-14.56-6.65-14.56-14.42V14C118.81 6.16 124.9-.56 133.44-.56 141.98-.56 148 6.09 148 14Zm-8.61.14c0-3.71-2.59-6.93-6.09-6.93-3.5 0-6.02 3.15-6.02 6.79v.14c0 3.71 2.59 6.93 6.09 6.93 3.5 0 6.02-3.15 6.02-6.79v-.14Z" fill="white"/>
+      </svg>
+    </a>
+    <nav class="nav-links" aria-label="Principal">
+      <div class="nav-dd">
+        <button class="nav-dd-btn" type="button" aria-expanded="false" aria-controls="ddServicos">Serviços <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <ul class="nav-dd-list" id="ddServicos" hidden>
+          <li><a href="../../servicos/terceirizacao/">Terceirização</a></li>
+          <li><a href="../../servicos/softwares-e-aplicativos/">Softwares e Aplicativos</a></li>
+          <li><a href="../../servicos/inteligencia-artificial/">Inteligência Artificial</a></li>
+          <li><a href="../../servicos/infraestrutura/">Infraestrutura</a></li>
+        </ul>
+      </div>
+      <div class="nav-dd">
+        <button class="nav-dd-btn" type="button" aria-expanded="false" aria-controls="ddProdutos">Produtos <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <ul class="nav-dd-list" id="ddProdutos" hidden>
+          <li><a href="../../produtos/pricefleet/">PriceFleet</a></li>
+          <li><a href="../../produtos/datacar/">DataCar</a></li>
+          <li><a href="../../produtos/sgae/">SGAE</a></li>
+        </ul>
+      </div>
+      <a href="../../#conteudo">Cases</a>
+      <div class="nav-dd">
+        <button class="nav-dd-btn" type="button" aria-expanded="false" aria-controls="ddSobre">Sobre <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <ul class="nav-dd-list" id="ddSobre" hidden>
+          <li><a href="../../#sobre">A empresa</a></li>
+          <li><a href="./" aria-current="page">Política de Privacidade</a></li>
+        </ul>
+      </div>
+      <a href="../../">Carreiras</a>
+      <a href="../../#conteudo">Blog</a>
+    </nav>
+    <div class="nav-right">
+      <a class="ai" href="https://rumoai.io" target="_blank" rel="noopener">Rumo AI ↗</a>
+      <a class="btn btn-primary sm" href="../../contato/">Diagnóstico gratuito</a>
+    </div>
+    <button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu" id="menuBtn">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- Menu mobile -->
+<div class="mobile-menu" hidden id="mobileMenu" role="dialog" aria-label="Menu de navegação" aria-modal="true">
+  <button class="close menu-btn" type="button" aria-label="Fechar menu" id="menuClose">
+    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+  <a href="../../servicos/terceirizacao/">Serviços</a>
+  <a class="sub" href="../../servicos/terceirizacao/">Terceirização</a><a class="sub" href="../../servicos/softwares-e-aplicativos/">Softwares e Aplicativos</a><a class="sub" href="../../servicos/inteligencia-artificial/">Inteligência Artificial</a><a class="sub" href="../../servicos/infraestrutura/">Infraestrutura</a>
+  <a href="../../#servicos">Produtos</a>
+  <a class="sub" href="../../produtos/pricefleet/">PriceFleet</a><a class="sub" href="../../produtos/datacar/">DataCar</a><a class="sub" href="../../produtos/sgae/">SGAE</a>
+  <a href="../../#conteudo">Cases</a><a href="../../#sobre">Sobre</a><a class="sub" href="./" aria-current="page">Política de Privacidade</a><a href="../../">Carreiras</a><a href="../../#conteudo">Blog</a>
+  <a class="btn btn-primary lg" href="../../contato/" style="margin-top:16px;font-size:16px">Diagnóstico gratuito</a>
+</div>
+
+<!-- S02 · Hero de página interna -->
+<section class="pp-hero">
+  <div class="wrap">
+    <nav class="breadcrumb rv" aria-label="Localização na estrutura do site">
+      <a href="../../">Início</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <a href="../../#sobre">Sobre</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <span aria-current="page">Política de Privacidade</span>
+    </nav>
+    <span class="micro-l rv">Conformidade e Transparência</span>
+    <h1 class="rv" style="margin-top:16px">Política de <span class="ac">Privacidade</span></h1>
+    <div class="pp-meta rv">
+      <p class="pp-updated">Última atualização: <strong>15 de outubro de 2026</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- Corpo do documento -->
+<main id="conteudo">
+  <div class="sec pp-body">
+    <div class="wrap">
+      <div class="pp-layout">
+
+        <!-- Sumário lateral -->
+        <aside class="pp-toc" aria-label="Sumário">
+          <p class="pp-toc-title">Nesta página</p>
+          <nav>
+            <a href="#s1">1. Introdução</a>
+            <a href="#s2">2. Coleta de dados</a>
+            <a href="#s3">3. Google Analytics</a>
+            <a href="#s4">4. Finalidades</a>
+            <a href="#s5">5. Bases legais</a>
+            <a href="#s6">6. Cookies</a>
+            <a href="#s7">7. Compartilhamento</a>
+            <a href="#s8">8. Transferência internacional</a>
+            <a href="#s9">9. Armazenamento</a>
+            <a href="#s10">10. Segurança</a>
+            <a href="#s11">11. Direitos dos titulares</a>
+            <a href="#s12">12. Incidentes de segurança</a>
+            <a href="#s13">13. Links externos</a>
+            <a href="#s14">14. Dados de crianças</a>
+            <a href="#s15">15. Canal de privacidade</a>
+            <a href="#s16">16. Atualizações</a>
+            <a href="#s17">17. Legislação aplicável</a>
+            <a href="#s18">18. Contato</a>
+          </nav>
+        </aside>
+
+        <!-- Conteúdo -->
+        <div class="pp-content">
+
+          <div class="pp-sec" id="s1">
+            <div class="pp-sec-num">01</div>
+            <h2>Introdução</h2>
+            <p>A <strong>Rumo Soluções</strong> (Rumo Informática Ltda., CNPJ 06.198.864/0001-46) tem o compromisso de proteger e respeitar a privacidade e os dados pessoais de quem acessa o seu site institucional.</p>
+            <p>Esta Política de Privacidade descreve como coletamos, utilizamos, armazenamos e protegemos os dados pessoais, em conformidade com a <strong>Lei Geral de Proteção de Dados Pessoais – LGPD (Lei nº 13.709/2018)</strong>, o Marco Civil da Internet (Lei nº 12.965/2014) e as resoluções da Autoridade Nacional de Proteção de Dados (ANPD).</p>
+            <p>Esta política aplica-se exclusivamente ao site institucional <strong>rumosolucoes.com</strong> e não se estende a sistemas, plataformas ou aplicações de terceiros integradas ou referenciadas neste site.</p>
+          </div>
+
+          <div class="pp-sec" id="s2">
+            <div class="pp-sec-num">02</div>
+            <h2>Coleta de dados pessoais</h2>
+            <h3>2.1 Dados fornecidos pelo visitante</h3>
+            <p>Ao preencher o formulário de contato ou diagnóstico disponível no site, coletamos os dados que você nos fornece voluntariamente, que podem incluir:</p>
+            <ul>
+              <li>Nome completo;</li>
+              <li>Endereço de e-mail;</li>
+              <li>Número de telefone;</li>
+              <li>Nome da empresa (quando solicitado);</li>
+              <li>Assunto e conteúdo da mensagem;</li>
+              <li>Outras informações inseridas voluntariamente no campo de mensagem.</li>
+            </ul>
+            <h3>2.2 Dados coletados automaticamente</h3>
+            <p>Ao navegar pelo site, coletamos automaticamente alguns dados de acesso, incluindo:</p>
+            <ul>
+              <li>Endereço IP;</li>
+              <li>Tipo de dispositivo, navegador e sistema operacional;</li>
+              <li>Data e hora do acesso;</li>
+              <li>Páginas visitadas e tempo de permanência;</li>
+              <li>Origem do acesso (links de referência, buscadores);</li>
+              <li>Interações com elementos do site;</li>
+              <li>Identificadores de cookies.</li>
+            </ul>
+          </div>
+
+          <div class="pp-sec" id="s3">
+            <div class="pp-sec-num">03</div>
+            <h2>Utilização do Google Analytics</h2>
+            <p>Este site utiliza o <strong>Google Analytics</strong>, serviço de análise de tráfego disponibilizado pelo Google LLC. Através dele, coletamos e analisamos dados de navegação com as seguintes finalidades:</p>
+            <ul>
+              <li>Monitorar o desempenho e a performance do site;</li>
+              <li>Identificar oportunidades de melhoria na experiência de navegação;</li>
+              <li>Compreender o comportamento dos visitantes de forma agregada;</li>
+              <li>Aprimorar o conteúdo e a estrutura das páginas;</li>
+              <li>Gerar relatórios estatísticos de acesso.</li>
+            </ul>
+            <p>Os cookies analíticos do Google Analytics são não essenciais e, quando aplicável, dependem do seu consentimento para serem ativados. Para saber como o Google trata os dados coletados, consulte a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>.</p>
+          </div>
+
+          <div class="pp-sec" id="s4">
+            <div class="pp-sec-num">04</div>
+            <h2>Finalidades do tratamento de dados</h2>
+            <p>Utilizamos os dados pessoais coletados para as seguintes finalidades:</p>
+            <ol>
+              <li>Responder às mensagens enviadas pelo formulário de contato;</li>
+              <li>Enviar informações sobre serviços solicitados pelo visitante;</li>
+              <li>Elaborar propostas comerciais quando solicitado;</li>
+              <li>Aprimorar a navegação e a usabilidade do site;</li>
+              <li>Gerar estatísticas agregadas de acesso e uso;</li>
+              <li>Garantir a segurança e a integridade do site;</li>
+              <li>Prevenir fraudes e atividades maliciosas;</li>
+              <li>Cumprir obrigações legais e regulatórias;</li>
+              <li>Exercer direitos em processos judiciais, administrativos ou arbitrais;</li>
+              <li>Atender requisições de autoridades públicas competentes.</li>
+            </ol>
+            <p>Comprometemo-nos a tratar os dados pessoais para finalidades legítimas, específicas, explícitas e informadas ao titular, sem possibilidade de tratamento posterior de forma incompatível com essas finalidades.</p>
+          </div>
+
+          <div class="pp-sec" id="s5">
+            <div class="pp-sec-num">05</div>
+            <h2>Bases legais para o tratamento</h2>
+            <p>O tratamento de dados pessoais realizado pela Rumo Soluções fundamenta-se nas seguintes hipóteses legais previstas na LGPD:</p>
+            <h3>Consentimento</h3>
+            <p>Para o envio de cookies analíticos e comunicações de marketing, quando aplicável, o tratamento ocorre com base no seu consentimento livre, informado e inequívoco, que pode ser revogado a qualquer momento.</p>
+            <h3>Procedimentos Preliminares ao Contrato</h3>
+            <p>Quando você nos envia uma mensagem de contato ou solicita um diagnóstico, o tratamento dos dados fornecidos é necessário para atender à sua solicitação, em caráter pré-contratual.</p>
+            <h3>Legítimo Interesse</h3>
+            <p>Utilizamos dados de navegação para fins de segurança, prevenção de fraudes e melhoria contínua do site, com base no legítimo interesse da Rumo Soluções, sempre respeitando os direitos e as expectativas razoáveis dos titulares.</p>
+            <h3>Obrigação Legal ou Regulatória</h3>
+            <p>Podemos tratar dados pessoais para cumprimento de obrigações legais ou regulatórias a que a Rumo Soluções esteja sujeita.</p>
+            <h3>Exercício Regular de Direitos</h3>
+            <p>O tratamento pode ocorrer quando necessário para o exercício regular de direitos em processos judiciais, administrativos ou arbitrais.</p>
+            <p>O simples acesso ao site institucional não implica consentimento automático ao tratamento de todos os dados pessoais descritos nesta política.</p>
+          </div>
+
+          <div class="pp-sec" id="s6">
+            <div class="pp-sec-num">06</div>
+            <h2>Cookies e tecnologias semelhantes</h2>
+            <p>Utilizamos cookies e tecnologias semelhantes para o funcionamento e aprimoramento do site. Os cookies podem ser de dois tipos:</p>
+            <h3>Cookies necessários</h3>
+            <p>Essenciais para o funcionamento básico do site, como manutenção de preferências de sessão e registro do consentimento de cookies. Não podem ser desativados.</p>
+            <h3>Cookies analíticos</h3>
+            <p>Utilizados por ferramentas como o Google Analytics para análise de tráfego e comportamento de navegação. São ativados apenas após o registro do seu consentimento.</p>
+            <p>Você pode aceitar, rejeitar ou gerenciar suas preferências de cookies por meio do banner de consentimento exibido ao acessar o site, ou diretamente nas configurações do seu navegador. A recusa aos cookies analíticos não impedirá o acesso às informações institucionais do site.</p>
+          </div>
+
+          <div class="pp-sec" id="s7">
+            <div class="pp-sec-num">07</div>
+            <h2>Compartilhamento de dados pessoais</h2>
+            <p>A Rumo Soluções pode compartilhar dados pessoais com as seguintes categorias de destinatários, sempre que necessário e nos limites das finalidades descritas nesta política:</p>
+            <ul>
+              <li><strong>Fornecedores de hospedagem e infraestrutura de TI</strong>, responsáveis pela operação segura do site;</li>
+              <li><strong>Ferramentas de comunicação e e-mail</strong>, utilizadas para responder às solicitações dos visitantes;</li>
+              <li><strong>Ferramentas de análise</strong>, como o Google Analytics, para fins estatísticos;</li>
+              <li><strong>Fornecedores de manutenção e segurança</strong> do site;</li>
+              <li><strong>Autoridades públicas competentes</strong>, quando exigido por obrigação legal ou ordem judicial.</li>
+            </ul>
+            <p><strong>A Rumo Soluções não comercializa dados pessoais.</strong> Nenhum dado é vendido, alugado ou cedido a terceiros para fins comerciais.</p>
+          </div>
+
+          <div class="pp-sec" id="s8">
+            <div class="pp-sec-num">08</div>
+            <h2>Transferência internacional de dados</h2>
+            <p>Algumas ferramentas utilizadas no site, como o Google Analytics, podem envolver a transferência de dados pessoais para servidores localizados fora do Brasil. Essas transferências são realizadas em conformidade com os requisitos da LGPD e das normas da ANPD, incluindo a Resolução CD/ANPD nº 19/2024.</p>
+            <p>Para dúvidas sobre transferências internacionais de dados, entre em contato conosco pelo e-mail <a href="mailto:contato@rumosolucoes.com">contato@rumosolucoes.com</a>.</p>
+          </div>
+
+          <div class="pp-sec" id="s9">
+            <div class="pp-sec-num">09</div>
+            <h2>Armazenamento e retenção de dados</h2>
+            <p>Os dados pessoais são armazenados pelo tempo necessário para cumprir as finalidades para as quais foram coletados e para atender às obrigações legais aplicáveis:</p>
+            <ul>
+              <li><strong>Dados do formulário de contato:</strong> mantidos enquanto forem necessários para a gestão do relacionamento comercial e pelo prazo legal exigido;</li>
+              <li><strong>Dados de analytics:</strong> retidos conforme as configurações de retenção da ferramenta utilizada (Google Analytics);</li>
+              <li><strong>Dados de navegação:</strong> armazenados pelo período mínimo necessário para fins de segurança.</li>
+            </ul>
+            <p>Quando os dados deixarem de ser necessários para as finalidades que motivaram sua coleta, serão excluídos ou anonimizados, salvo obrigação legal de conservação.</p>
+          </div>
+
+          <div class="pp-sec" id="s10">
+            <div class="pp-sec-num">10</div>
+            <h2>Segurança das informações</h2>
+            <p>A Rumo Soluções adota medidas técnicas e organizacionais adequadas para proteger os dados pessoais contra acesso não autorizado, perda, alteração ou divulgação indevida, incluindo:</p>
+            <ul>
+              <li>Comunicação por HTTPS com certificado SSL/TLS;</li>
+              <li>Controle de acesso restrito a ambientes administrativos;</li>
+              <li>Autenticação para acesso a sistemas internos;</li>
+              <li>Atualizações de segurança aplicadas regularmente;</li>
+              <li>Monitoramento contínuo de segurança;</li>
+              <li>Proteção contra varreduras e acessos maliciosos.</li>
+            </ul>
+            <p>Embora adotemos as melhores práticas disponíveis, nenhum sistema de segurança é absolutamente invulnerável. Em caso de incidente, seguiremos os procedimentos descritos na seção 12 desta política.</p>
+          </div>
+
+          <div class="pp-sec" id="s11">
+            <div class="pp-sec-num">11</div>
+            <h2>Direitos dos titulares</h2>
+            <p>Nos termos da LGPD, você possui os seguintes direitos em relação aos seus dados pessoais:</p>
+            <ol>
+              <li><strong>Confirmação</strong> da existência de tratamento de dados pessoais;</li>
+              <li><strong>Acesso</strong> aos dados pessoais tratados;</li>
+              <li><strong>Correção</strong> de dados incompletos, inexatos ou desatualizados;</li>
+              <li><strong>Anonimização, bloqueio ou eliminação</strong> de dados desnecessários, excessivos ou tratados em desconformidade com a LGPD;</li>
+              <li><strong>Portabilidade</strong> dos dados a outro fornecedor de serviço ou produto, mediante requisição expressa;</li>
+              <li><strong>Eliminação</strong> dos dados pessoais tratados com base no seu consentimento;</li>
+              <li><strong>Informação</strong> sobre as entidades públicas e privadas com as quais a Rumo Soluções compartilhou os seus dados;</li>
+              <li><strong>Informação</strong> sobre a possibilidade de não fornecer consentimento e as consequências da negativa;</li>
+              <li><strong>Revogação do consentimento</strong> a qualquer momento;</li>
+              <li><strong>Oposição</strong> a tratamento realizado com fundamento em hipóteses diversas do consentimento que esteja em desconformidade com a LGPD;</li>
+              <li><strong>Revisão de decisões automatizadas</strong> que afetem os seus interesses.</li>
+            </ol>
+            <p>Para exercer qualquer um desses direitos, entre em contato pelo e-mail <a href="mailto:contato@rumosolucoes.com">contato@rumosolucoes.com</a>. Poderemos solicitar a verificação da sua identidade antes de atender à requisição.</p>
+          </div>
+
+          <div class="pp-sec" id="s12">
+            <div class="pp-sec-num">12</div>
+            <h2>Incidentes de segurança</h2>
+            <p>Em caso de incidente de segurança que possa acarretar risco ou dano relevante aos titulares de dados, a Rumo Soluções adotará os seguintes procedimentos:</p>
+            <ul>
+              <li>Avaliação imediata do incidente e das suas consequências;</li>
+              <li>Comunicação à Autoridade Nacional de Proteção de Dados (ANPD) e aos titulares afetados, quando exigido pela LGPD e pela Resolução CD/ANPD nº 15/2024;</li>
+              <li>Adoção de medidas corretivas para mitigar os efeitos do incidente e prevenir recorrências.</li>
+            </ul>
+          </div>
+
+          <div class="pp-sec" id="s13">
+            <div class="pp-sec-num">13</div>
+            <h2>Links externos</h2>
+            <p>Este site pode conter links para sites de terceiros e perfis em redes sociais. A Rumo Soluções não controla, não é responsável e não endossa as práticas de privacidade desses sites. Recomendamos que você leia as políticas de privacidade de cada site externo antes de fornecer qualquer dado pessoal.</p>
+          </div>
+
+          <div class="pp-sec" id="s14">
+            <div class="pp-sec-num">14</div>
+            <h2>Proteção de dados de crianças e adolescentes</h2>
+            <p>O site institucional da Rumo Soluções destina-se exclusivamente à divulgação de informações comerciais e institucionais, não sendo direcionado a crianças ou adolescentes. Não coletamos intencionalmente dados pessoais de menores de 18 anos por meio deste site. Caso, eventualmente, dados de menores sejam coletados, o tratamento observará rigorosamente as disposições da LGPD e do Estatuto da Criança e do Adolescente, sempre priorizando o melhor interesse do menor.</p>
+          </div>
+
+          <div class="pp-sec" id="s15">
+            <div class="pp-sec-num">15</div>
+            <h2>Canal de privacidade e proteção de dados</h2>
+            <p>Para exercer seus direitos como titular, esclarecer dúvidas, registrar solicitações ou relatar incidentes relacionados à privacidade e proteção de dados pessoais, entre em contato por meio do <strong>Canal Oficial de Privacidade</strong> da Rumo Soluções:</p>
+            <button class="pp-email-btn" id="copiarEmail" type="button" aria-label="Copiar endereço de e-mail">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span id="copiarEmailLabel">contato@rumosolucoes.com</span>
+            </button>
+            <p style="margin-top:16px">O encarregado pelo tratamento de dados pessoais (DPO) será identificado conforme exigência regulatória aplicável à Rumo Soluções.</p>
+          </div>
+
+          <div class="pp-sec" id="s16">
+            <div class="pp-sec-num">16</div>
+            <h2>Atualizações desta Política</h2>
+            <p>Esta Política de Privacidade pode ser atualizada periodicamente para refletir mudanças em nossas práticas, na legislação aplicável ou em razão de determinações da ANPD. As revisões serão identificadas pela data de "Última atualização" no topo desta página.</p>
+            <p>Alterações relevantes poderão ser comunicadas por outros meios, conforme a natureza da mudança e os dados envolvidos. Recomendamos a consulta periódica desta página.</p>
+          </div>
+
+          <div class="pp-sec" id="s17">
+            <div class="pp-sec-num">17</div>
+            <h2>Legislação aplicável</h2>
+            <p>Esta Política de Privacidade é regida e interpretada de acordo com a legislação brasileira, em especial:</p>
+            <ul>
+              <li>Lei nº 13.709/2018 – Lei Geral de Proteção de Dados Pessoais (LGPD);</li>
+              <li>Lei nº 12.965/2014 – Marco Civil da Internet;</li>
+              <li>Decreto nº 8.771/2016 – regulamentação do Marco Civil da Internet;</li>
+              <li>Resoluções e normas da Autoridade Nacional de Proteção de Dados (ANPD).</li>
+            </ul>
+          </div>
+
+          <div class="pp-sec" id="s18">
+            <div class="pp-sec-num">18</div>
+            <h2>Contato</h2>
+            <p>Para qualquer dúvida, solicitação ou comunicação relacionada a esta Política de Privacidade:</p>
+            <ul>
+              <li><strong>Empresa:</strong> Rumo Soluções (Rumo Informática Ltda.)</li>
+              <li><strong>Site:</strong> <a href="https://rumosolucoes.com">rumosolucoes.com</a></li>
+              <li><strong>E-mail:</strong> <a href="mailto:contato@rumosolucoes.com">contato@rumosolucoes.com</a></li>
+            </ul>
+            <p>Prezamos pela transparência, pela segurança da informação e pela proteção dos dados de todos que confiam na Rumo Soluções.</p>
+          </div>
+
+        </div><!-- /pp-content -->
+      </div><!-- /pp-layout -->
+    </div><!-- /wrap -->
+  </div><!-- /sec -->
+</main>
+
+<!-- Rodapé -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="brand">
+        <a href="../../" class="logo" aria-label="Rumo Soluções – página inicial">
+          <svg viewBox="0 0 148 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M0 0h8.4v10.08h5.88L19.88 0H28.7l-7.14 12.04 7.84 15.96H20L14.56 16.1H8.4V28H0V0Z" fill="white"/>
+            <path d="M31.64 0h13.44c3.08 0 5.46.84 7.14 2.52 1.4 1.4 2.1 3.22 2.1 5.46v.14c0 3.78-2.03 6.16-5.04 7.42L55.3 28h-9.38l-5.32-11.2H40.04V28h-8.4V0Zm13.02 10.64c2.38 0 3.78-1.12 3.78-2.94v-.14c0-1.96-1.47-2.94-3.85-2.94h-4.55v6.02h4.62ZM58.1 17.08V0h8.4v17.22c0 3.08 1.54 4.62 4.06 4.62s4.06-1.47 4.06-4.48V0h8.4v16.94C83.02 24.78 78.82 28.7 70.49 28.7c-8.26 0-12.39-3.99-12.39-11.62ZM86.52 0h8.19l7.42 12.11L109.55 0h8.19v28h-8.33V12.74l-7.28 11.9h-.21l-7.21-11.76V28h-8.19V0ZM148 14v.14c0 7.84-6.09 14.56-14.63 14.56-8.54 0-14.56-6.65-14.56-14.42V14C118.81 6.16 124.9-.56 133.44-.56 141.98-.56 148 6.09 148 14Zm-8.61.14c0-3.71-2.59-6.93-6.09-6.93-3.5 0-6.02 3.15-6.02 6.79v.14c0 3.71 2.59 6.93 6.09 6.93 3.5 0 6.02-3.15 6.02-6.79v-.14Z" fill="white"/>
+          </svg>
+        </a>
+        <p>Desenvolvemos pessoas para <span>transformar negócios.</span></p>
+        <div class="seals">
+          <img src="../../assets/selos/iso-9001.svg" alt="ISO 9001" width="48" height="56" loading="lazy">
+          <img src="../../assets/selos/gptw.svg" alt="Great Place to Work" width="40" height="56" loading="lazy">
+        </div>
+      </div>
+      <div><h4>Serviços</h4><ul><li><a href="../../servicos/terceirizacao/">Outsourcing de TI</a></li><li><a href="../../servicos/infraestrutura/">Infraestrutura e Cibersegurança</a></li><li><a href="../../servicos/softwares-e-aplicativos/">Softwares e Aplicativos</a></li><li><a href="https://rumoai.io" target="_blank" rel="noopener">Rumo AI</a></li><li><a href="../../contato/">Diagnóstico gratuito</a></li></ul></div>
+      <div><h4>Produtos</h4><ul><li><a href="../../produtos/pricefleet/">PriceFleet</a></li><li><a href="../../">Sófi</a></li><li><a href="../../">Genial</a></li><li><a href="../../produtos/sgae/">SGAE</a></li><li><a href="../../">Startvet</a></li></ul></div>
+      <div><h4>Empresa</h4><ul><li><a href="../../#sobre">Sobre</a></li><li><a href="./" aria-current="page">Política de Privacidade</a></li><li><a href="../../#conteudo">Cases</a></li><li><a href="../../">Carreiras</a></li><li><a href="../../#conteudo">Blog</a></li></ul></div>
+      <div><h4>Contato</h4><address>Av. Prefeito João Daher, 1045<br>Lundcéia, Lagoa Santa, MG</address></div>
+    </div>
+    <div class="legal"><span>© 2026 Rumo Soluções · Rumo Informática Ltda. · CNPJ 06.198.864/0001-46</span><a href="./" aria-current="page" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Política de Privacidade</a><span class="mono" style="font-size:11px;letter-spacing:.06em">// DESDE 1997 · LAGOA SANTA, MG</span></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+'use strict';
+const $=s=>document.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+document.documentElement.classList.add('js');
+
+/* revelação ao rolar */
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');obs.unobserve(e.target)}}),{threshold:.12});
+$$('.rv').forEach(el=>obs.observe(el));
+
+/* nav scroll */
+const nav=$('.nav');
+let last=0;
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('scrolled',y>20);last=y};
+window.addEventListener('scroll',onScroll,{passive:true});
+onScroll();
+
+/* dropdowns */
+$$('.nav-dd').forEach(caixa=>{
+  const btn=caixa.querySelector('.nav-dd-btn'),lista=caixa.querySelector('.nav-dd-list');
+  let t=0;
+  const fechar=()=>{clearTimeout(t);lista.hidden=true;btn.setAttribute('aria-expanded','false')};
+  const abrir=()=>{
+    clearTimeout(t);
+    $$('.nav-dd').forEach(o=>{if(o!==caixa){o.querySelector('.nav-dd-list').hidden=true;o.querySelector('.nav-dd-btn').setAttribute('aria-expanded','false')}});
+    lista.hidden=false;btn.setAttribute('aria-expanded','true');
+  };
+  btn.addEventListener('click',e=>{if(lista.hidden)abrir();else fechar()});
+  btn.addEventListener('keydown',e=>{if(e.key==='Escape')fechar()});
+  caixa.addEventListener('mouseleave',()=>{t=setTimeout(fechar,180)});
+  caixa.addEventListener('mouseenter',()=>{clearTimeout(t)});
+});
+document.addEventListener('click',e=>{if(!e.target.closest('.nav-dd'))$$('.nav-dd').forEach(c=>{c.querySelector('.nav-dd-list').hidden=true;c.querySelector('.nav-dd-btn').setAttribute('aria-expanded','false')})});
+
+/* menu mobile */
+const menu=$('#mobileMenu'),btnOpen=$('#menuBtn'),btnClose=$('#menuClose');
+const openMenu=()=>{menu.hidden=false;btnOpen.setAttribute('aria-expanded','true');document.body.style.overflow='hidden'};
+const closeMenu=()=>{menu.hidden=true;btnOpen.setAttribute('aria-expanded','false');document.body.style.overflow=''};
+btnOpen.addEventListener('click',openMenu);
+btnClose.addEventListener('click',closeMenu);
+$$('a',menu).forEach(a=>a.addEventListener('click',closeMenu));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden)closeMenu()});
+
+/* copiar e-mail */
+const copiarBtn=$('#copiarEmail');
+if(copiarBtn){
+  copiarBtn.addEventListener('click',()=>{
+    navigator.clipboard.writeText('contato@rumosolucoes.com').then(()=>{
+      copiarBtn.classList.add('copiado');
+      $('#copiarEmailLabel').textContent='E-mail copiado!';
+      setTimeout(()=>{copiarBtn.classList.remove('copiado');$('#copiarEmailLabel').textContent='contato@rumosolucoes.com'},2500);
+    });
+  });
+}
+
+/* sumário: destaque da seção ativa */
+const sections=$$('.pp-content section[id]');
+const tocLinks=$$('.pp-toc a');
+if(sections.length&&tocLinks.length){
+  const tocObs=new IntersectionObserver(es=>{
+    es.forEach(e=>{
+      const link=$('.pp-toc a[href="#'+e.target.id+'"]');
+      if(link)link.classList.toggle('ativo',e.isIntersecting);
+    });
+  },{rootMargin:'-72px 0px -60% 0px',threshold:0});
+  sections.forEach(s=>tocObs.observe(s));
+}
+})();
+</script>
+</body>
+</html>
