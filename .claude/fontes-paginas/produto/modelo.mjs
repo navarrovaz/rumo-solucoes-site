@@ -132,7 +132,7 @@ ${P.solucao.itens.map((s, i) => `${i ? `<!-- S06 · A solução, tela ${i + 1} (
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="../../design-system/tokens.css">
 <style>
-/* ${P.nome}: modelo das páginas de produto (12.4, E73) sobre a base da página Softwares e Aplicativos. Valores em design-system/tokens.css · design system v0.8.40 */
+/* ${P.nome}: modelo das páginas de produto (12.4, E73) sobre a base da página Softwares e Aplicativos. Valores em design-system/tokens.css · design system v0.8.43 */
 `;
   const saida = head + cssComum + '\n' + cssFaq + cssRodape + cssSluice + CSS + '</style></head><body>' + corpo
     + menu + '\n\n' + main + '\n\n' + rodape + '\n\n' + jsComum + jsCores + jsFaq + JS + '\n})();\n</script>\n</body></html>\n';

@@ -54,6 +54,12 @@ const CTA = {
     texto: 'Agende uma demonstração e veja como o DataCar Navigator mostra o preço anunciado, o giro e a depreciação do modelo que você quer comprar ou vender.',
     primario: ['Solicitar demonstração', MAIL + 'Demonstra%C3%A7%C3%A3o%20do%20DataCar%20Navigator'], secundario: ['Conhecer o site do DataCar', 'https://www.datacarnavigator.com.br'],
   },
+  genial: {
+    id: 'contato', hid: 'ctT', olho: 'Vamos conversar',
+    titulo: 'Leve o controle de jornada <span class="ac">para o digital.</span>',
+    texto: 'Conte como funciona o ponto na sua empresa e veja, com um especialista da Rumo, como seria um sistema sob medida para a sua jornada.',
+    primario: ['Quero um sistema assim', MAIL + 'Sistema%20de%20controle%20de%20ponto%20como%20o%20Genial'], secundario: ['Conheça Softwares e Aplicativos', '../../servicos/softwares-e-aplicativos/'],
+  },
 };
 const alvo = u => /^https?:/.test(u) ? ' target="_blank" rel="noopener"' : '';
 
@@ -181,7 +187,7 @@ function noMain(h, fn) {
 }
 
 export function aplicarPadrao(h, pagina) {
-  if (!['home', 'infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae', 'datacar'].includes(pagina)) throw new Error('página desconhecida: ' + pagina);
+  if (!['home', 'infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae', 'datacar', 'genial'].includes(pagina)) throw new Error('página desconhecida: ' + pagina);
   h = h.replace(/<style data-padrao>[\s\S]*?<\/style>\n?/, '').replace(/<script data-padrao>[\s\S]*?<\/script>\n?/, '');
   // fundo no preto da Home
   h = h.replace(/<html lang="pt-BR"(?![^>]*data-fundo)/, '<html lang="pt-BR" data-fundo="preto-puro"')
@@ -206,15 +212,18 @@ export function aplicarPadrao(h, pagina) {
   // links para a página do PriceFleet (2026-12-13): no menu e no rodapé apontavam para a Home; o card da Home levava direto ao site do produto
   if (pagina === 'home') h = h.replace(/href="(?:\/\.claude\/fontes-paginas\/home-v2\/)?#(?:servicos|top)">PriceFleet</g, 'href="produtos/pricefleet/">PriceFleet<')
     .replace('href="https://pricefleet.com.br" target="_blank" rel="noopener">Conhecer o PriceFleet', 'href="produtos/pricefleet/">Conhecer o PriceFleet');
-  if (['infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae', 'datacar'].includes(pagina)) h = h.replace(/href="\.\.\/\.\.\/(?:#servicos|#top)?">PriceFleet</g, 'href="../../produtos/pricefleet/">PriceFleet<');
+  if (['infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae', 'datacar', 'genial'].includes(pagina)) h = h.replace(/href="\.\.\/\.\.\/(?:#servicos|#top)?">PriceFleet</g, 'href="../../produtos/pricefleet/">PriceFleet<');
   // links para a página do SGAE (2026-12-13): menu, rodapé e o botão do card da Home
   if (pagina === 'home') h = h.replace(/href="(?:\/\.claude\/fontes-paginas\/home-v2\/)?#(?:servicos|top)">SGAE</g, 'href="produtos/sgae/">SGAE<')
     .replace(/href="contato\/">Falar sobre o SGAE/, 'href="produtos/sgae/">Conhecer o SGAE');
-  if (['infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae', 'datacar'].includes(pagina)) h = h.replace(/href="\.\.\/\.\.\/(?:#servicos|#top)?">SGAE</g, 'href="../../produtos/sgae/">SGAE<');
+  if (['infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae', 'datacar', 'genial'].includes(pagina)) h = h.replace(/href="\.\.\/\.\.\/(?:#servicos|#top)?">SGAE</g, 'href="../../produtos/sgae/">SGAE<');
   // links para a página do DataCar (2026-12-13): menu, rodapé e o card da Home, que levava direto ao site do produto
   if (pagina === 'home') h = h.replace(/href="(?:\/\.claude\/fontes-paginas\/home-v2\/)?#(?:servicos|top)">DataCar</g, 'href="produtos/datacar/">DataCar<')
     .replace('href="https://www.datacarnavigator.com.br" target="_blank" rel="noopener">Conhecer o DataCar', 'href="produtos/datacar/">Conhecer o DataCar');
-  if (['infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae', 'datacar'].includes(pagina)) h = h.replace(/href="\.\.\/\.\.\/(?:#servicos|#top)?">DataCar</g, 'href="../../produtos/datacar/">DataCar<');
+  if (['infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae', 'datacar', 'genial'].includes(pagina)) h = h.replace(/href="\.\.\/\.\.\/(?:#servicos|#top)?">DataCar</g, 'href="../../produtos/datacar/">DataCar<');
+  // links para a página do Genial (2026-12-14): menu e rodapé apontavam para a Home
+  if (pagina === 'home') h = h.replace(/href="(?:\/\.claude\/fontes-paginas\/home-v2\/)?#(?:servicos|top)">Genial</g, 'href="produtos/genial/">Genial<');
+  if (['infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae', 'datacar', 'genial'].includes(pagina)) h = h.replace(/href="\.\.\/\.\.\/(?:#servicos|#top)?">Genial</g, 'href="../../produtos/genial/">Genial<');
   if (pagina === 'home') h = h.replace("const cv = $('#dots'), c = cv.getContext('2d'), sec = $('#cta');", "const cv = $('#dots'); if (!cv) return; const c = cv.getContext('2d'), sec = $('#cta');");
   h = noMain(h, m => m
     // top headline no modelo da IA: bolinha azul + caixa alta (no lugar do ícone 3 × 3, do eyebrow, do olho em degradê e da pílula)
