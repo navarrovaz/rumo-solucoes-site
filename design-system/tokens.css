@@ -35,6 +35,11 @@
   --color-azul-700: #0066CC; /* faixa do tempo de mercado (S09) */
   /* Marinho da faixa da missão da Política de Qualidade [v0.8.42, E78] */
   --color-marinho-950: #0A1628;
+  /* Capa animada da página Sobre [v0.8.48, E86]: as quatro cores do degradê vivo da referência Sterling, lidas pelo shader. Só nessa capa */
+  --color-capa-950: #00001A;
+  --color-capa-700: #0043FA;
+  --color-capa-600: #005EFF;
+  --color-capa-300: #00DDFF;
 
   /* Neutros frios claros */
   --color-ice-0:   #FFFFFF;
@@ -131,6 +136,8 @@
   --radius-sm: 6px;
   --radius-md: 8px;
   --radius-lg: 12px;
+  --radius-xl: 16px;   /* [v0.8.48, E86] botões e fotos dos cards da página Sobre */
+  --radius-2xl: 20px;  /* [v0.8.48, E86] cards da página Sobre */
   --radius-panel: 24px;
   --radius-pill: 999px;
 

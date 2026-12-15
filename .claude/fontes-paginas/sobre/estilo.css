@@ -1,0 +1,238 @@
+/* ---------- Sobre a Rumo (oitava rodada, E89): conteúdo da E88 no visual claro da referência Codify; a capa em painel vem das rodadas anteriores (E84 a E88) ---------- */
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.ab-acts{display:flex;flex-wrap:wrap;gap:12px}
+
+/* painel arredondado da capa (E84) */
+.ab-pn{position:relative;margin-inline:10px;border-radius:var(--radius-panel);background:var(--color-azul-600);color:var(--color-ink-0);overflow:clip}
+.ab-pn :is(h1,h2,h3,.micro-l){color:var(--color-ink-0)}
+.ab-pn :is(h1,h2),.ab-pn :is(h1,h2) .ac{color:var(--color-ink-0);-webkit-text-fill-color:var(--color-ink-0);background:none}
+.ab-pn :is(p,.ab-p){color:color-mix(in srgb,var(--color-ink-0) 80%,transparent)}
+.ab-pn .micro-l::before{background:var(--color-ink-0)}
+.ab-pn .btn-secondary{color:var(--color-ink-0);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--color-ink-0) 55%,transparent)}
+.ab-pn .btn-secondary:hover{background:color-mix(in srgb,var(--color-ink-0) 10%,transparent);box-shadow:inset 0 0 0 1px var(--color-ink-0)}
+
+/* ---------- S02 · capa em painel: o degradê vivo da referência num canvas WebGL (E86) ---------- */
+.ab-h{padding-top:10px}
+.ab-h-pn{display:flex;align-items:center;min-height:min(770px,calc(100svh - 20px));background:var(--color-capa-950)}
+.ab-h-cv{position:absolute;inset:0;width:100%;height:100%;display:block}
+.ab-h-in{position:relative;z-index:1;width:100%;display:flex;justify-content:center;padding-top:180px;padding-bottom:120px}
+.ab-h-t{display:flex;flex-direction:column;align-items:center;text-align:center;max-width:960px}
+.ab-h-t .ab-acts{justify-content:center;margin-top:40px}
+.ab-h-t .micro-l{color:color-mix(in srgb,var(--color-ink-0) 80%,transparent)}
+.ab-h-h{margin:20px 0 0;font-size:var(--text-h2);line-height:var(--text-h2--line-height);letter-spacing:var(--text-h2--letter-spacing)}
+/* duas linhas, a primeira maior: cada metade do título numa linha própria */
+.ab-h-h span{display:block}
+.ab-h-p{margin:20px 0 0;max-width:28em;font-size:var(--text-lead);line-height:var(--text-lead--line-height);letter-spacing:var(--text-lead--letter-spacing);color:color-mix(in srgb,var(--color-ink-0) 75%,transparent)}
+.ab-chip{display:inline-flex;align-items:center;min-height:34px;padding:7px 12px;line-height:1.3;border-radius:var(--radius-lg);background:color-mix(in srgb,var(--color-ink-0) 8%,transparent);font-size:var(--text-small);font-weight:500;color:var(--color-ink-0)}
+
+/* comuns da página */
+.sb-p{margin:0;max-width:34em;font-size:var(--text-body);line-height:var(--text-body--line-height);color:var(--fg-muted)}
+.sb-cab-c{display:flex;flex-direction:column;align-items:center;text-align:center;gap:20px;max-width:780px;margin:0 auto 64px}
+.sb-cab-c .h2,.sb-cab-c .lead{margin:0}
+.sb-cab-c .lead{max-width:680px}
+.sb-cab{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gutter);align-items:end}
+.sb-cab > div{grid-column:1 / 7}
+.sb-cab .h2{margin:16px 0 0;max-width:12em}
+.sb-cab .sb-p{grid-column:8 / 13;max-width:30em;margin:0}
+/* espaço demarcado para foto real que ainda não chegou: listras no tom do texto, para valer no preto e nas faixas claras */
+.ab-ph{position:relative;margin:0;overflow:hidden;background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--fg) 4%,transparent) 0 14px,color-mix(in srgb,var(--fg) 8%,transparent) 14px 28px);box-shadow:inset 0 0 0 1px var(--border)}
+.sb-tag{display:inline-flex;align-items:center;padding:8px 14px;border-radius:var(--radius-pill);background:var(--bg);box-shadow:inset 0 0 0 1px var(--border);font-family:var(--font-mono);font-size:var(--text-mono-micro);letter-spacing:var(--text-mono-micro--letter-spacing);text-transform:uppercase;color:var(--fg)}
+/* ícones coloridos da Home: quadrado com a cor a 18% e o traço na cor cheia */
+.sb-c-azul svg{color:var(--dm-blue)}
+.sb-c-teal svg{color:var(--dm-teal)}
+.sb-c-ciano svg{color:var(--color-rumo-500)}
+.sb-c-indigo svg{color:var(--dm-indigo)}
+.sb-c-verde svg{color:var(--dm-green)}
+.sb-c-rosa svg{color:var(--dm-rose)}
+.sb-c-ambar svg{color:var(--dm-amber)}
+.sb-c-violeta svg{color:var(--color-neon-violet)}
+.sb-ic-f{fill:currentColor;fill-opacity:.18;stroke:none}
+.sb-seg svg g,.sb-ico svg g{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+
+/* ---------- página clara (referência Codify, E89): branco e cinza-gelo, cards pastel em 16 px de raio e uma só faixa escura ---------- */
+.sb-pg{background:var(--bg)}
+.sb-cinza{background:var(--bg-sunken)}
+.sb-pg .sec .sb-cab-c{margin-bottom:56px}
+.sb-pg .sb-cab-c .sb-p{max-width:36em}
+.sb-pg .sb-cab-c .btn{margin-top:8px}
+.sb-pg .sb-ui svg g,.sb-hc-i svg g{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+/* tons pastel: a cor da paleta misturada ao fundo, opaca, com contorno no mesmo tom */
+.sb-t-ambar{background:color-mix(in srgb,var(--dm-amber) 12%,var(--bg));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--dm-amber) 24%,var(--bg))}
+.sb-t-azul{background:color-mix(in srgb,var(--dm-blue) 10%,var(--bg));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--dm-blue) 22%,var(--bg))}
+.sb-t-verde{background:color-mix(in srgb,var(--dm-green) 11%,var(--bg));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--dm-green) 24%,var(--bg))}
+.sb-t-violeta{background:color-mix(in srgb,var(--color-neon-violet) 9%,var(--bg));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--color-neon-violet) 20%,var(--bg))}
+.sb-t-rosa{background:color-mix(in srgb,var(--dm-rose) 10%,var(--bg));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--dm-rose) 22%,var(--bg))}
+.sb-t-teal{background:color-mix(in srgb,var(--dm-teal) 11%,var(--bg));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--dm-teal) 24%,var(--bg))}
+.sb-t-ambar .sb-hc-i,.sb-t-ambar .sb-ui-gi{color:var(--dm-amber)}
+.sb-t-azul .sb-hc-i{color:var(--dm-blue)}
+.sb-t-verde .sb-hc-i{color:var(--dm-green)}
+.sb-t-violeta .sb-hc-i{color:var(--color-neon-violet)}
+.sb-t-rosa .sb-hc-i,.sb-t-rosa .sb-ui-h{color:var(--dm-rose)}
+.sb-t-teal .sb-hc-i{color:var(--dm-teal)}
+
+/* ---------- S02 · capa: o painel azul fica, agora sobre o branco ---------- */
+.sb-pg .ab-h{background:var(--bg)}
+
+/* ---------- S24 · segmentos: faixa cinza de largura total, como a faixa de logos da referência ---------- */
+.sb-seg-s{padding-block:40px;margin-top:10px}
+.sb-seg-cap{margin:0 0 24px;text-align:center;font-family:var(--font-mono);font-size:var(--text-label);letter-spacing:var(--text-label--letter-spacing);text-transform:uppercase;color:var(--fg-subtle)}
+.sb-seg-s .set{gap:64px;padding-right:64px}
+.sb-seg{display:inline-flex;align-items:center;gap:12px;font-size:var(--text-lead);font-weight:600;letter-spacing:-.01em;color:var(--fg);white-space:nowrap}
+.sb-seg svg{width:30px;height:30px;flex:none}
+
+/* ---------- S15 · nossa história: título preso à esquerda, marcos em cards neutros do mesmo tamanho que se empilham (E92) ---------- */
+.sb-hi-g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gutter);align-items:start}
+.sb-hi-l{grid-column:1 / 6;position:sticky;top:140px}
+.sb-hi-l .h2{margin:20px 0 0}
+.sb-hi-lst{grid-column:7 / 13;list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:20px}
+.sb-hc{position:sticky;top:120px;padding:24px;border-radius:var(--radius-xl);background:var(--bg-sunken);box-shadow:inset 0 0 0 1px var(--border)}
+.sb-hc:nth-child(2){top:132px}.sb-hc:nth-child(3){top:144px}.sb-hc:nth-child(4){top:156px}.sb-hc:nth-child(5){top:168px}.sb-hc:nth-child(6){top:180px}.sb-hc:nth-child(7){top:192px}.sb-hc:nth-child(8){top:204px}.sb-hc:nth-child(9){top:216px}
+.sb-hc-t{display:flex;align-items:center;gap:12px}
+.sb-hc-i{display:grid;place-items:center;width:20px;height:20px;flex:none;color:var(--color-azul-600)}
+.sb-hc-i svg{width:20px;height:20px}
+.sb-hc h3{margin:0;flex:1;font-size:var(--text-body);line-height:1.4;font-weight:600;letter-spacing:normal;color:var(--fg)}
+.sb-hc-a{font-family:var(--font-mono);font-size:var(--text-label);letter-spacing:var(--text-label--letter-spacing);color:var(--fg-subtle)}
+.sb-hc p{margin:12px 0 0 32px;min-height:calc(2em * 1.6);font-size:var(--text-small);line-height:1.6;color:var(--fg-muted);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+
+/* ---------- S10 · nossa cultura: cinco cards pastel com uma mini-interface de cada pilar ---------- */
+.sb-cu-g{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
+.sb-cc{grid-column:span 2;display:flex;flex-direction:column;border-radius:var(--radius-xl);overflow:hidden}
+.sb-cc--l{grid-column:span 3}
+.sb-cc-t{padding:0 28px 28px}
+.sb-cc h3{margin:0;font-size:var(--text-h4);line-height:var(--text-h4--line-height);letter-spacing:var(--text-h4--letter-spacing);font-weight:600;color:var(--fg)}
+.sb-cc p{margin:10px 0 0;font-size:var(--text-body);line-height:var(--text-body--line-height);color:var(--fg-muted)}
+.sb-ui{position:relative;height:236px;margin:12px 12px 24px;display:flex;align-items:center;justify-content:center;gap:12px}
+.sb-ui img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}
+.sb-ui-l{display:flex;flex-direction:column;gap:7px;flex:1}
+.sb-ui-l i{display:block;height:8px;border-radius:var(--radius-pill);background:color-mix(in srgb,var(--fg) 12%,transparent)}
+.sb-ui-l i+i{width:62%}
+/* plano de carreira: degraus com a pessoa no último */
+.sb-ui-deg{align-items:flex-end;padding-bottom:20px}
+.sb-ui-deg > span{position:relative;width:76px;border-radius:var(--radius-md) var(--radius-md) 0 0;background:var(--color-ink-0);box-shadow:var(--shadow-sm)}
+.sb-ui-deg > span:nth-child(1){height:56px}
+.sb-ui-deg > span:nth-child(2){height:104px}
+.sb-ui-deg > span:nth-child(3){height:152px;background:var(--dm-blue)}
+.sb-ui-av{position:absolute;left:50%;top:-30px;width:52px;height:52px;margin-left:-26px;border-radius:50%;box-shadow:0 0 0 3px var(--color-ink-0),var(--shadow-md)}
+/* feedback: dois balões de conversa */
+.sb-ui-msg{flex-direction:column;align-items:stretch;justify-content:center;padding-inline:20px}
+.sb-ui-b{display:flex;align-items:center;gap:12px;width:82%;padding:14px 16px;border-radius:var(--radius-lg);background:var(--color-ink-0);box-shadow:var(--shadow-sm)}
+.sb-ui-b--r{align-self:flex-end}
+.sb-ui-b img{width:36px;height:36px;flex:none}
+/* treinamentos: card da Rumo Academy com barra de progresso */
+.sb-ui-cd{width:86%;display:flex;flex-direction:column;gap:14px;padding:22px;border-radius:var(--radius-lg);background:var(--color-ink-0);box-shadow:var(--shadow-sm)}
+.sb-ui-k{font-family:var(--font-mono);font-size:var(--text-mono-micro);letter-spacing:var(--text-mono-micro--letter-spacing);text-transform:uppercase;color:var(--color-neon-violet)}
+.sb-ui-pg{height:8px;border-radius:var(--radius-pill);background:color-mix(in srgb,var(--color-neon-violet) 16%,transparent);overflow:hidden}
+.sb-ui-pg i{display:block;width:72%;height:100%;border-radius:inherit;background:var(--color-neon-violet)}
+/* benefícios: o número grande */
+.sb-ui-20{gap:24px}
+.sb-ui-n{font-size:var(--text-display);line-height:1;font-weight:600;letter-spacing:var(--text-display--letter-spacing);color:var(--fg)}
+.sb-ui-n span{color:var(--dm-amber)}
+.sb-ui-gi,.sb-ui-h{display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:var(--color-ink-0);box-shadow:var(--shadow-sm)}
+.sb-ui-gi svg,.sb-ui-h svg{width:34px;height:34px}
+/* RH presente: rostos do time e o coração */
+.sb-ui-g{display:flex}
+.sb-ui-g img{width:72px;height:72px;box-shadow:0 0 0 3px var(--color-ink-0)}
+.sb-ui-g img+img{margin-left:-18px}
+
+/* ---------- S09 · ações internas: no painel azul da capa (E90), com duas fileiras de fotos em sentidos opostos ---------- */
+.sb-ai{margin-block:10px}
+.sb-ai .sb-p{color:color-mix(in srgb,var(--color-ink-0) 80%,transparent)}
+/* título à esquerda e texto à direita, lado a lado, alinhados pela base (E93) */
+.sb-ai-t{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gutter);align-items:end;margin-bottom:56px}
+.sb-ai-t > div{grid-column:1 / 7}
+.sb-ai-t .h2{margin:20px 0 0;max-width:12em}
+.sb-ai-t .sb-p{grid-column:8 / 13;max-width:30em}
+.sb-ai .marquee{-webkit-mask-image:none;mask-image:none}
+.sb-ai .marquee+.marquee{margin-top:20px}
+.sb-ai-m .set{gap:20px;padding-right:20px}
+.sb-ai-m--inv .track{animation-direction:reverse}
+.sb-ai-f{position:relative;width:340px;height:260px;margin:0;overflow:hidden;border-radius:var(--radius-xl);background:color-mix(in srgb,var(--color-ink-0) 10%,transparent)}
+.sb-ai-f img,.sb-ai .set .sb-ai-f img{display:block;width:100%;height:100%;object-fit:cover;filter:none;opacity:1}
+.sb-ai-f--l{width:460px}
+
+/* ---------- S05 · Rumo em Movimento: foto em forma orgânica, aspas e números; passos em colunas; galeria horizontal ---------- */
+.sb-rm-ab{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gutter);align-items:center}
+.sb-rm-blob{grid-column:1 / 6;margin:0;overflow:hidden;aspect-ratio:1;border-radius:50% 50% var(--radius-xl) 50%;background:var(--bg-sunken)}
+.sb-rm-blob img,.sb-rm-f img{display:block;width:100%;height:100%;object-fit:cover}
+.sb-rm-tx{grid-column:7 / 13}
+.sb-rm-tx .h2{margin:16px 0 0;max-width:13em}
+/* assinatura do programa entre aspas, abaixo do título (E93) */
+.sb-rm-lema{margin:12px 0 24px;font-size:var(--text-h4);line-height:var(--text-h4--line-height);font-weight:500;color:var(--fg)}
+.sb-rm-aspas{display:block;width:28px;height:21px;margin-top:32px;fill:var(--color-azul-600)}
+.sb-rm-num{display:flex;flex-wrap:wrap;gap:12px 40px;margin:32px 0 0;padding:24px 0 0 20px;border-left:1px solid var(--border)}
+.sb-rm-num div{display:flex;flex-direction:column;gap:2px}
+.sb-rm-num dt{font-size:var(--text-h3);line-height:var(--text-h3--line-height);font-weight:600;color:var(--fg)}
+.sb-rm-num dd{margin:0;max-width:13em;font-size:var(--text-small);line-height:1.5;color:var(--fg-muted)}
+.sb-rm-cf{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gutter);margin-top:120px}
+.sb-rm-h{grid-column:1 / 4;margin:0;font-size:var(--text-h3);line-height:var(--text-h3--line-height);letter-spacing:var(--text-h3--letter-spacing);font-weight:600;color:var(--fg)}
+.sb-rm-ps{grid-column:4 / 13;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 32px}
+.sb-rm-ps .sb-ico svg{width:36px;height:36px}
+.sb-rm-ps .sb-ico svg g{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.sb-rm-ps h4{margin:14px 0 8px;font-size:var(--text-lead);line-height:1.3;font-weight:600;color:var(--fg)}
+.sb-rm-ps p{margin:0;font-size:var(--text-body);line-height:var(--text-body--line-height);color:var(--fg-muted)}
+.sb-rm-gal{position:relative;margin-top:120px}
+.sb-rm-st{position:sticky;top:0;height:100svh;display:flex;align-items:center;overflow:hidden}
+.sb-rm-tr{display:flex;gap:20px;padding-inline:max(clamp(16px,5.5vw,80px),calc((100vw - 1440px) / 2 + clamp(16px,5.5vw,80px)));will-change:transform}
+.sb-rm-f{position:relative;flex:none;width:380px;height:min(520px,70svh);margin:0;overflow:hidden;border-radius:var(--radius-xl);background:var(--bg-sunken)}
+.sb-rm-f--l{width:560px}
+
+/* ---------- S28 · GPTW: três cards lado a lado, o do meio escuro em destaque; foto larga embaixo ---------- */
+.sb-gp-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.sb-gp-c{display:flex;flex-direction:column;justify-content:space-between;gap:24px;min-height:240px;padding:28px;border-radius:var(--radius-xl);background:var(--bg);box-shadow:inset 0 0 0 1px var(--border)}
+.sb-gp-selo{display:block;width:auto;height:120px;margin-bottom:auto;border-radius:var(--radius-xs)}
+.sb-gp-r{font-family:var(--font-mono);font-size:var(--text-label);letter-spacing:var(--text-label--letter-spacing);text-transform:uppercase;color:var(--fg-subtle)}
+.sb-gp-c p{margin:0;font-size:var(--text-h4);line-height:var(--text-h4--line-height);font-weight:500;color:var(--fg)}
+.sb-gp-c--n{background:var(--color-azul-600);box-shadow:none;transform:translateY(-12px)}
+.sb-gp-n{font-size:var(--text-display);line-height:1;font-weight:600;color:var(--color-ink-0)}
+.sb-gp-c--n p{color:var(--color-ink-0)}
+.sb-gp-f{margin:40px 0 0;border-radius:var(--radius-2xl);overflow:hidden}
+.sb-gp-f img{display:block;width:100%;height:auto;aspect-ratio:16 / 9;object-fit:cover;object-position:50% 90%}
+
+/* ---------- S28 · ISO 9001: cabeçalho centrado e os quatro pontos em caixas que abrem (acordeão do site) ---------- */
+.sb-iso-selo{display:block;width:112px;height:112px}
+.sb-iso .sb-cab-c .h2{font-size:var(--text-h1);line-height:var(--text-h1--line-height);letter-spacing:var(--text-h1--letter-spacing)}
+.sb-iso-f.faq{max-width:780px;margin:0 auto;gap:12px;border:0}
+.sb-iso-f .qa,.sb-iso-f .qa.open{border:0;border-radius:var(--radius-xl);background:var(--bg);box-shadow:inset 0 0 0 1px var(--border)}
+.sb-iso-f .qa.open{background:var(--bg-sunken)}
+.sb-iso-f .qa-q{padding:20px 24px}
+.sb-iso-f .qa-a p{padding:0 24px 22px 70px;margin:0}
+.sb-iso-q{display:flex;align-items:center;gap:18px}
+.sb-iso-n{font-family:var(--font-mono);font-size:var(--text-label);letter-spacing:var(--text-label--letter-spacing);color:var(--color-rumo-700)}
+
+/* ---------- S30 · produtos: cards com foto arredondada, setor, nome e uma linha ---------- */
+.sb-pd-g{margin-top:72px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gutter)}
+.sb-pd-c{display:flex;flex-direction:column;gap:40px;padding:36px;border-radius:var(--radius-panel);background:var(--bg-sunken);color:var(--fg)}
+.sb-pd-f{height:320px;margin:0;border-radius:var(--radius-lg);overflow:hidden}
+.sb-pd-f img{display:block;width:100%;height:100%;object-fit:cover}
+.sb-pd-t{flex:1;display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.sb-pd-s{font-family:var(--font-mono);font-size:var(--text-mono-micro);letter-spacing:var(--text-mono-micro--letter-spacing);text-transform:uppercase;color:var(--fg-subtle)}
+.sb-pd-n{margin:0;max-width:520px;min-height:calc(2em * var(--text-h3--line-height));font-size:var(--text-h3);line-height:var(--text-h3--line-height);letter-spacing:var(--text-h3--letter-spacing);font-weight:var(--text-h3--font-weight);color:var(--fg)}
+.sb-pd-p{margin:0;max-width:520px;min-height:calc(2em * 1.6);font-size:15px;line-height:1.6;color:var(--fg-muted)}
+.sb-pd-t .btn{margin-top:auto}
+.sb-pd-p{margin-bottom:12px}
+.sb-pd .btn-secondary{box-shadow:inset 0 0 0 1px var(--border-strong)}
+.sb-pd .btn-secondary:hover{background:var(--bg);box-shadow:inset 0 0 0 1px var(--fg-subtle)}
+.sb-ct{position:relative;overflow:hidden;background:color-mix(in srgb,var(--color-rumo-500) 8%,var(--bg))}
+.sb-ct-in{position:relative;z-index:1;margin-bottom:0}
+.sb-ct-in .h2{max-width:12em}
+.sb-ct .ab-acts{justify-content:center;margin-top:8px}
+.sb-ct-fl{position:absolute;inset:0;pointer-events:none}
+.sb-fl{position:absolute;width:76px;height:76px;padding:5px;border-radius:50%;background:var(--color-ink-0);box-shadow:var(--shadow-md);animation:sb-flut calc(var(--dur-cinematic) * 5) var(--ease-in-out) infinite alternate}
+.sb-fl img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover}
+.sb-fl--a{left:12%;top:22%}
+.sb-fl--b{left:20%;bottom:18%;animation-delay:calc(var(--dur-cinematic) * -2)}
+.sb-fl--c{right:13%;top:46%;animation-delay:calc(var(--dur-cinematic) * -3)}
+.sb-fx{position:absolute;display:block;background:var(--color-rumo-500);animation:sb-flut calc(var(--dur-cinematic) * 4) var(--ease-in-out) infinite alternate}
+.sb-fx--1{left:8%;top:52%;width:22px;height:22px;border-radius:var(--radius-xs);transform:rotate(18deg);opacity:.5}
+.sb-fx--2{right:20%;top:20%;width:28px;height:28px;border-radius:var(--radius-sm);opacity:.8;animation-delay:calc(var(--dur-cinematic) * -1)}
+.sb-fx--3{right:24%;top:13%;width:14px;height:14px;border-radius:var(--radius-xs);background:none;box-shadow:inset 0 0 0 2px var(--color-rumo-500)}
+.sb-fx--4{left:27%;top:14%;width:16px;height:16px;border-radius:50%;opacity:.4;animation-delay:calc(var(--dur-cinematic) * -2)}
+@keyframes sb-flut{from{translate:0 -8px}to{translate:0 8px}}
+.sb-ct .btn-secondary{box-shadow:inset 0 0 0 1px var(--border-strong)}
+.sb-ct .btn-secondary:hover{background:var(--bg);box-shadow:inset 0 0 0 1px var(--fg-subtle)}
+.sb-pd-b{display:flex;justify-content:center;margin-top:56px}
+
+/* ---------- S14 · CTA final (exceção ao card E72, E89): faixa clara com rostos e formas em ciano flutuando ---------- */
+
