@@ -56,7 +56,7 @@ export function gerarProduto(raiz, P) {
   <div class="wrap pf-hg">
     <figure class="pf-hf rv">${img(P.hero, 'fetchpriority="high" decoding="async"')}</figure>
     <div class="pf-ht">
-      ${ml('Produto Rumo · ' + P.nome)}
+      ${ml(P.rotulo || 'Produto Rumo · ' + P.nome)}
       <h1 class="pf-t rv" id="hT">${P.titulo}</h1>
       <p class="pf-l rv">${P.lead}</p>
       <div class="pf-acts rv"><a class="btn btn-primary btn-luz lg" href="${P.primario[1]}"${alvo(P.primario[1])}>${P.primario[0]} ${SETA}</a><a class="btn btn-secondary lg" href="${P.secundario[1]}"${alvo(P.secundario[1])}>${P.secundario[0]}${alvo(P.secundario[1]) ? ' ' + FORA : ''}</a></div>
@@ -132,7 +132,7 @@ ${P.solucao.itens.map((s, i) => `${i ? `<!-- S06 · A solução, tela ${i + 1} (
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="../../design-system/tokens.css">
 <style>
-/* ${P.nome}: modelo das páginas de produto (12.4, E73) sobre a base da página Softwares e Aplicativos. Valores em design-system/tokens.css · design system v0.8.63 */
+/* ${P.nome}: modelo das páginas de produto (12.4, E73) sobre a base da página Softwares e Aplicativos. Valores em design-system/tokens.css · design system v0.8.66 */
 `;
   const saida = head + cssComum + '\n' + cssFaq + cssRodape + cssSluice + CSS + '</style></head><body>' + corpo
     + menu + '\n\n' + main + '\n\n' + rodape + '\n\n' + jsComum + jsCores + jsFaq + JS + '\n})();\n</script>\n</body></html>\n';

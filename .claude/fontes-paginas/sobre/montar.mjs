@@ -20,7 +20,7 @@ const iBase = acha('/* ---------- base: padrão do site');
 let head = troca(fatia(0, iBase), [
   ['<title>PriceFleet · Rumo Soluções</title>', '<title>Sobre a Rumo · Rumo Soluções</title>'],
   [pf[1], '<meta name="description" content="A Rumo Soluções desde 1997: nossa história, a cultura de RH e liderança presentes, o Rumo em Movimento, 4 anos seguidos no GPTW e qualidade certificada ISO 9001.">'],
-  [pf[7], '/* Sobre a Rumo: base, navegação e rodapé da página do PriceFleet; página clara na referência Codify com as ações internas no painel azul da capa, selos do GPTW e da ISO e CTA próprio, e capa centralizada com o degradê vivo em WebGL (E84 a E101). Valores em design-system/tokens.css · design system v0.8.63 */'],
+  [pf[7], '/* Sobre a Rumo: base, navegação e rodapé da página do PriceFleet; página clara na referência Codify com as ações internas no painel azul da capa, selos do GPTW e da ISO e CTA próprio, e capa centralizada com o degradê vivo em WebGL (E84 a E101). Valores em design-system/tokens.css · design system v0.8.66 */'],
 ]);
 const iBody = acha('body{margin:0}', iBase);
 const base = fatia(iBase + 1, iBody) + '\n' + fatia(iBody, acha('.pf-claro .link', iBody) + 1); // botão com a luz na borda (btn-luz) e as faixas claras neutras (.pf-claro, E73)
@@ -30,8 +30,8 @@ const padrao = fatia(iPad, acha('</style>', iPad));
 const iHead = acha('</head><body>');
 const iMain = acha('<main', iHead);
 const atual = [
-  ['<li><a href="./" aria-current="page">PriceFleet</a></li>', '<li><a href="../produtos/pricefleet/">PriceFleet</a></li>'],
-  ['<a class="sub" href="./" aria-current="page">PriceFleet</a>', '<a class="sub" href="../produtos/pricefleet/">PriceFleet</a>'],
+  ['<li><a href="./" aria-current="page">PriceFleet', '<li><a href="../produtos/pricefleet/">PriceFleet'],
+  ['<a class="sub" href="./" aria-current="page">PriceFleet', '<a class="sub" href="../produtos/pricefleet/">PriceFleet'],
 ];
 const topo = troca(nivel(fatia(iHead + 1, iMain)), [...atual,
   ['<li><a href="../sobre/">A empresa</a></li>', '<li><a href="./" aria-current="page">A empresa</a></li>'],

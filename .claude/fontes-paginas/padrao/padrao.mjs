@@ -60,6 +60,24 @@ const CTA = {
     texto: 'Conte como funciona o ponto na sua empresa e veja, com um especialista da Rumo, como seria um sistema sob medida para a sua jornada.',
     primario: ['Quero um sistema assim', MAIL + 'Sistema%20de%20controle%20de%20ponto%20como%20o%20Genial'], secundario: ['Conheça Softwares e Aplicativos', '../../servicos/softwares-e-aplicativos/'],
   },
+  'telemedicina-veterinaria': {
+    id: 'contato', hid: 'ctT', olho: 'Vamos conversar',
+    titulo: 'Leve o seu app <span class="ac">a um novo patamar.</span>',
+    texto: 'Conte o desafio do seu aplicativo e veja, com um especialista da Rumo, como modernizar a base e levar o produto a novos mercados.',
+    primario: ['Quero um app assim', MAIL + 'App%20de%20telemedicina%20veterin%C3%A1ria'], secundario: ['Conheça Softwares e Aplicativos', '../../servicos/softwares-e-aplicativos/'],
+  },
+  'agente-rh': {
+    id: 'contato', hid: 'ctT', olho: 'Vamos conversar',
+    titulo: 'Leve um agente de IA <span class="ac">para o seu RH.</span>',
+    texto: 'Conte como funciona o recrutamento na sua empresa e veja, com um especialista da Rumo, como seria um agente sob medida para o seu funil.',
+    primario: ['Quero um agente assim', MAIL + 'Agente%20de%20RH'], secundario: ['Conheça Inteligência Artificial', '../../servicos/inteligencia-artificial/'],
+  },
+  outsourcing: {
+    id: 'contato', hid: 'ctT', olho: 'Vamos conversar',
+    titulo: 'Reforce o seu time <span class="ac">sem parar a operação.</span>',
+    texto: 'Conte quais perfis você precisa e receba, com um especialista da Rumo, a proposta de alocação para a sua operação.',
+    primario: ['Montar meu time', MAIL + 'Outsourcing%20de%20TI'], secundario: ['Conheça a Terceirização', '../../servicos/terceirizacao/'],
+  },
 };
 const alvo = u => /^https?:/.test(u) ? ' target="_blank" rel="noopener"' : '';
 
@@ -187,7 +205,7 @@ function noMain(h, fn) {
 }
 
 export function aplicarPadrao(h, pagina) {
-  if (!['home', 'infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae', 'datacar', 'genial'].includes(pagina)) throw new Error('página desconhecida: ' + pagina);
+  if (!['home', 'infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae', 'datacar', 'genial', 'telemedicina-veterinaria', 'agente-rh', 'outsourcing'].includes(pagina)) throw new Error('página desconhecida: ' + pagina);
   h = h.replace(/<style data-padrao>[\s\S]*?<\/style>\n?/, '').replace(/<script data-padrao>[\s\S]*?<\/script>\n?/, '');
   // fundo no preto da Home
   h = h.replace(/<html lang="pt-BR"(?![^>]*data-fundo)/, '<html lang="pt-BR" data-fundo="preto-puro"')
@@ -212,18 +230,18 @@ export function aplicarPadrao(h, pagina) {
   // links para a página do PriceFleet (2026-12-13): no menu e no rodapé apontavam para a Home; o card da Home levava direto ao site do produto
   if (pagina === 'home') h = h.replace(/href="(?:\/\.claude\/fontes-paginas\/home-v2\/)?#(?:servicos|top)">PriceFleet</g, 'href="produtos/pricefleet/">PriceFleet<')
     .replace('href="https://pricefleet.com.br" target="_blank" rel="noopener">Conhecer o PriceFleet', 'href="produtos/pricefleet/">Conhecer o PriceFleet');
-  if (['infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae', 'datacar', 'genial'].includes(pagina)) h = h.replace(/href="\.\.\/\.\.\/(?:#servicos|#top)?">PriceFleet</g, 'href="../../produtos/pricefleet/">PriceFleet<');
+  if (['infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae', 'datacar', 'genial', 'telemedicina-veterinaria', 'agente-rh', 'outsourcing'].includes(pagina)) h = h.replace(/href="\.\.\/\.\.\/(?:#servicos|#top)?">PriceFleet</g, 'href="../../produtos/pricefleet/">PriceFleet<');
   // links para a página do SGAE (2026-12-13): menu, rodapé e o botão do card da Home
   if (pagina === 'home') h = h.replace(/href="(?:\/\.claude\/fontes-paginas\/home-v2\/)?#(?:servicos|top)">SGAE</g, 'href="produtos/sgae/">SGAE<')
     .replace(/href="contato\/">Falar sobre o SGAE/, 'href="produtos/sgae/">Conhecer o SGAE');
-  if (['infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae', 'datacar', 'genial'].includes(pagina)) h = h.replace(/href="\.\.\/\.\.\/(?:#servicos|#top)?">SGAE</g, 'href="../../produtos/sgae/">SGAE<');
+  if (['infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae', 'datacar', 'genial', 'telemedicina-veterinaria', 'agente-rh', 'outsourcing'].includes(pagina)) h = h.replace(/href="\.\.\/\.\.\/(?:#servicos|#top)?">SGAE</g, 'href="../../produtos/sgae/">SGAE<');
   // links para a página do DataCar (2026-12-13): menu, rodapé e o card da Home, que levava direto ao site do produto
   if (pagina === 'home') h = h.replace(/href="(?:\/\.claude\/fontes-paginas\/home-v2\/)?#(?:servicos|top)">DataCar</g, 'href="produtos/datacar/">DataCar<')
     .replace('href="https://www.datacarnavigator.com.br" target="_blank" rel="noopener">Conhecer o DataCar', 'href="produtos/datacar/">Conhecer o DataCar');
-  if (['infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae', 'datacar', 'genial'].includes(pagina)) h = h.replace(/href="\.\.\/\.\.\/(?:#servicos|#top)?">DataCar</g, 'href="../../produtos/datacar/">DataCar<');
+  if (['infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae', 'datacar', 'genial', 'telemedicina-veterinaria', 'agente-rh', 'outsourcing'].includes(pagina)) h = h.replace(/href="\.\.\/\.\.\/(?:#servicos|#top)?">DataCar</g, 'href="../../produtos/datacar/">DataCar<');
   // links para a página do Genial (2026-12-14): menu e rodapé apontavam para a Home
   if (pagina === 'home') h = h.replace(/href="(?:\/\.claude\/fontes-paginas\/home-v2\/)?#(?:servicos|top)">Genial</g, 'href="produtos/genial/">Genial<');
-  if (['infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae', 'datacar', 'genial'].includes(pagina)) h = h.replace(/href="\.\.\/\.\.\/(?:#servicos|#top)?">Genial</g, 'href="../../produtos/genial/">Genial<');
+  if (['infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae', 'datacar', 'genial', 'telemedicina-veterinaria', 'agente-rh', 'outsourcing'].includes(pagina)) h = h.replace(/href="\.\.\/\.\.\/(?:#servicos|#top)?">Genial</g, 'href="../../produtos/genial/">Genial<');
   if (pagina === 'home') h = h.replace("const cv = $('#dots'), c = cv.getContext('2d'), sec = $('#cta');", "const cv = $('#dots'); if (!cv) return; const c = cv.getContext('2d'), sec = $('#cta');");
   h = noMain(h, m => m
     // top headline no modelo da IA: bolinha azul + caixa alta (no lugar do ícone 3 × 3, do eyebrow, do olho em degradê e da pílula)
