@@ -12,7 +12,7 @@
 //   ![Descrição](foto-1.webp) e ![Descrição](foto-2.webp) em linhas seguidas, no mesmo bloco: galeria lado a lado
 //   ![Descrição do vídeo](video.mp4 "Legenda opcional")        vídeo em assets/blog/<slug>/ (mp4 ou webm), com controles
 //   https://www.youtube.com/watch?v=...  ou  ![Legenda](https://youtu.be/...)   vídeo do YouTube (sem cookies) ou do Vimeo
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 import { join, dirname, basename } from 'node:path';
 import { aplicarPadrao } from '../padrao/padrao.mjs';
 
@@ -273,102 +273,253 @@ ${rel.length ? `
 }
 
 // ---------------------------------------------------------------- página do blog (lista de artigos)
-// Cabeçalho → artigo mais recente em destaque → grade com os demais (filtro por tema a partir de 6 artigos) → card final.
-const CTA_BLOG = { id: 'contato', hid: 'ctT', olho: 'Vamos conversar',
-  titulo: 'Tem um desafio de tecnologia <span class="ac">na sua operação?</span>',
-  texto: 'Conte o que você precisa. Um especialista da Rumo indica o caminho mais seguro para a sua empresa, sem compromisso.',
-  primario: ['Falar com um especialista', MAIL + 'Contato%20pelo%20blog'], secundario: ['Conheça os serviços', '../#servicos'] };
+// Estrutura da referência do usuário (frameworkdigital.com.br/blog, 2026-12-16), com a identidade da Rumo:
+// capa em painel arredondado com o degradê vivo da página Sobre, título em caixa alta à esquerda e frase à direita →
+// lista de artigos em uma coluna (imagem grande + cartão branco com tema, data e título) com paginação de 5 em 5 →
+// barra lateral fixa: busca, artigos recentes e temas. Sem card final: a página termina na paginação, que aparece sempre,
+// mesmo com uma página só. Azul da marca (rumo-500) em tudo o que é azul, por pedido do usuário.
+// Páginas 2 em diante em /blog/pagina/N/. Busca e temas filtram no próprio navegador.
+const POR_PAGINA = 5;
 
-export function gerarHub(raiz, todos) {
-  const b = base(raiz), um = h => h.replaceAll('href="../">Blog', 'href="./">Blog').replaceAll('"../../', '"../');
-  const B = Object.fromEntries(Object.entries(b).map(([k, v]) => [k, um(v)]));
-  const [d, ...resto] = todos, url = BASE + 'blog/';
+const dataCurta = d => {
+  const [a, m, dd] = d.split('-');
+  return `${dd} ${['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'][+m - 1]} ${a}`;
+};
+const LUPA = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>';
+const SETA_P = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>';
+
+// R = caminho da página até /blog/ ('' na página 1, '../../' nas páginas /blog/pagina/N/)
+const postHub = (a, R, i) => `<article class="bh-post" data-t="${a.tema}">
+        <a class="bh-pi" href="${R}${a.slug}/" tabindex="-1" aria-hidden="true"><img src="${R}../assets/blog/${a.slug}/capa.webp" width="1600" height="900" alt=""${i ? ' loading="lazy"' : ''} decoding="async"></a>
+        <div class="bh-ph">
+          <div class="bh-pm"><span class="bh-pt">${TEMAS[a.tema].nome}</span><time datetime="${a.data}">${dataCurta(a.data)}</time></div>
+          <h2><a href="${R}${a.slug}/">${esc(a.titulo)}</a></h2>
+        </div>
+      </article>`;
+
+function paginacao(atual, total, R) {
+  const href = n => n === 1 ? R || './' : `${R}pagina/${n}/`;
+  const nums = [];
+  for (let n = 1; n <= total; n++) {
+    if (n === 1 || n === total || Math.abs(n - atual) <= 1) nums.push(n);
+    else if (nums[nums.length - 1] !== '…') nums.push('…');
+  }
+  const it = nums.map(n => n === '…' ? '<span class="bh-pg-r">…</span>'
+    : n === atual ? `<span class="on" aria-current="page">${n}</span>` : `<a href="${href(n)}">${n}</a>`).join('');
+  const VOLTA = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>';
+  const ant = atual > 1 ? `<a href="${href(atual - 1)}" aria-label="Página anterior">${VOLTA}</a>` : `<span class="off" aria-hidden="true">${VOLTA}</span>`;
+  const prox = atual < total ? `<a href="${href(atual + 1)}" aria-label="Próxima página">${SETA_P}</a>` : `<span class="off" aria-hidden="true">${SETA_P}</span>`;
+  return `<nav class="bh-pg" aria-label="Páginas do blog">${ant}${it}${prox}</nav>`;
+}
+
+function lateral(todos, R) {
   const temas = [...new Set(todos.map(a => a.tema))];
-  const filtro = todos.length >= 6 && temas.length > 1
-    ? `<div class="bh-f" role="group" aria-label="Filtrar por tema"><button type="button" class="on" data-t="">Todos</button>${temas.map(t => `<button type="button" data-t="${t}">${TEMAS[t].nome}</button>`).join('')}</div>` : '';
+  return `<aside class="bh-side" aria-label="Navegar pelo blog">
+      <div class="bh-w">
+        <h2 class="bh-wt">Pesquise aqui</h2>
+        <form class="bh-busca" role="search" id="bhBusca"><label class="sr" for="bhQ">Buscar no blog</label><input id="bhQ" type="search" placeholder="Palavra-chave" autocomplete="off"><button type="submit" aria-label="Buscar">${LUPA}</button></form>
+      </div>
+      <div class="bh-w">
+        <h2 class="bh-wt">Artigos recentes</h2>
+        <ul class="bh-rec">${todos.slice(0, 3).map(a => `<li><a href="${R}${a.slug}/"><img src="${R}../assets/blog/${a.slug}/capa.webp" width="80" height="80" alt="" loading="lazy" decoding="async"><span><time datetime="${a.data}">${dataCurta(a.data)}</time><b>${esc(a.titulo)}</b></span></a></li>`).join('')}</ul>
+      </div>
+      <div class="bh-w">
+        <h2 class="bh-wt">Temas</h2>
+        <ul class="bh-temas">${temas.map(t => `<li><button type="button" data-t="${t}">${TEMAS[t].nome}</button></li>`).join('')}</ul>
+      </div>
+    </aside>`;
+}
+
+// degradê vivo da capa da página Sobre (E86): o gerador copia o script de sobre/index.html, trocando só o seletor do canvas
+function capaSobre(raiz) {
+  const h = readFileSync(join(raiz, 'sobre', 'index.html'), 'utf8');
+  const a = h.indexOf('/* capa: degradê vivo'), b = h.indexOf('/* ISO 9001:', a);
+  if (a < 0 || b < 0) throw new Error('script da capa não achado em sobre/index.html');
+  const js = h.slice(a, b).trimEnd();
+  if (!js.includes("$('.ab-h-cv')")) throw new Error('seletor da capa mudou em sobre/index.html');
+  return '\n' + js.replace("$('.ab-h-cv')", "$('.bh-cv')") + '\n';
+}
+
+function paginaHub(raiz, todos, atual, total) {
+  const R = atual === 1 ? '' : '../../';
+  const b = base(raiz);
+  // a base vem das páginas de artigo (/blog/<slug>/, dois níveis): reescreve os caminhos para a profundidade desta página
+  const um = atual === 1
+    ? h => h.replaceAll('href="../">Blog', 'href="./">Blog').replaceAll('"../../', '"../')
+    : h => h.replaceAll('href="../">Blog', 'href="../../">Blog').replaceAll('"../../', '"../../../');
+  const B = Object.fromEntries(Object.entries(b).map(([k, v]) => [k, um(v)]));
+  const lista = todos.slice((atual - 1) * POR_PAGINA, atual * POR_PAGINA);
+  const url = BASE + 'blog/' + (atual === 1 ? '' : `pagina/${atual}/`);
+  const dados = todos.map(a => ({ s: a.slug, t: a.tema, n: TEMAS[a.tema].nome, ti: a.titulo, r: a.resumo, d: a.data, dc: dataCurta(a.data) }));
   const main = `<main id="top">
 
-<!-- S02 · Cabeçalho do blog -->
-<section class="bl-h bh-h" aria-labelledby="hT">
-  <div class="wrap">
-    <span class="micro-l rv">Blog da Rumo</span>
-    <h1 class="bl-t rv" id="hT">Tecnologia explicada <span class="ac">por quem está na operação.</span></h1>
-    <p class="bl-l rv">Artigos sobre outsourcing de TI, desenvolvimento de software, inteligência artificial e infraestrutura, para quem decide e para quem constrói.</p>
+<!-- S02 · Capa do blog: painel com o degradê vivo da capa da página Sobre (WebGL, E86), título à esquerda e frase à direita -->
+<section class="bh-capa" aria-labelledby="hT">
+  <div class="bh-cp">
+    <canvas class="bh-cv" aria-hidden="true"></canvas>
+    <div class="bh-ci">
+      <h1 class="bh-t" id="hT">Blog da Rumo</h1>
+      <p class="bh-s">Conteúdos educativos sobre <b>outsourcing, software, IA e infraestrutura</b>, e as novidades da Rumo e do mercado de tecnologia.</p>
+    </div>
   </div>
 </section>
 
-<!-- S12 · Artigo em destaque: o mais recente -->
-<section class="bh-d" aria-label="Artigo em destaque">
-  <div class="wrap">
-    <a class="bh-dc rv" href="${d.slug}/">
-      <figure><img src="../assets/blog/${d.slug}/capa.webp" width="1600" height="900" alt="${attr(d.capaAlt)}" fetchpriority="high" decoding="async"></figure>
-      <div class="bh-dt"><span class="bl-tema">${TEMAS[d.tema].nome}</span><h2>${esc(d.titulo)}</h2><p>${esc(d.resumo)}</p><span class="bl-meta">${meta(d)}</span><span class="link">Ler o artigo ${SETA}</span></div>
-    </a>
+<!-- S12 · Artigos: lista à esquerda e barra lateral fixa -->
+<section class="bh-l" data-surface="light" aria-label="Artigos">
+  <div class="bh-g">
+    <div class="bh-col">
+      <p class="bh-aviso" id="bhAviso" hidden></p>
+      <div class="bh-lista" id="bhLista">
+      ${lista.map((a, i) => postHub(a, R, i)).join('\n      ')}
+      </div>
+      ${paginacao(atual, total, R)}
+    </div>
+    ${lateral(todos, R)}
   </div>
 </section>
-${resto.length ? `
-<!-- S12 · Todos os artigos (cards de artigo, 10.6) -->
-<section class="sec bh-l" aria-labelledby="alT">
-  <div class="wrap">
-    <div class="bl-rel-c"><h2 class="h2" id="alT">Mais <span class="ac">artigos</span></h2>${filtro}</div>
-    <div class="bl-grade" id="bhGrade">${resto.map(a => cartao(a, '').replace('<a class="bl-card"', `<a class="bl-card" data-t="${a.tema}"`)).join('')}</div>
-  </div>
-</section>
-` : ''}
-<!-- S14 · CTA final: trocado pelo card do padrão do site (padrao.mjs) -->
-<section class="cs" id="contato"></section>
 
-</main>`;
+</main>
+<script type="application/json" id="bhDados">${JSON.stringify(dados).replaceAll('<', '\\u003c')}</script>`;
   const ld = { '@context': 'https://schema.org', '@type': 'Blog', name: 'Blog da Rumo Soluções', url, inLanguage: 'pt-BR',
-    blogPost: todos.map(a => ({ '@type': 'BlogPosting', headline: a.titulo, url: url + a.slug + '/', datePublished: a.data })) };
-  const desc = 'Artigos da Rumo Soluções sobre outsourcing de TI, desenvolvimento de software, inteligência artificial e infraestrutura.';
-  const head = `<!doctype html><html lang="pt-BR" data-tom="neutro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Blog · Rumo Soluções</title>
+    blogPost: lista.map(a => ({ '@type': 'BlogPosting', headline: a.titulo, url: BASE + 'blog/' + a.slug + '/', datePublished: a.data })) };
+  const desc = 'Conteúdos educativos sobre outsourcing de TI, software, inteligência artificial e infraestrutura, e as novidades da Rumo e do mercado de tecnologia.';
+  const titulo = atual === 1 ? 'Blog · Rumo Soluções' : `Blog · Página ${atual} · Rumo Soluções`;
+  const head = `<!doctype html><html lang="pt-BR" data-tom="neutro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>${titulo}</title>
 <meta name="description" content="${desc}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Rumo Soluções">
 <meta property="og:title" content="Blog da Rumo Soluções"><meta property="og:description" content="${desc}"><meta property="og:url" content="${url}">
-<meta property="og:image" content="${BASE}assets/blog/${d.slug}/capa-og.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="${BASE}assets/blog/${todos[0].slug}/capa-og.jpg"><meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="../design-system/tokens.css">
+<link rel="stylesheet" href="${R}../design-system/tokens.css">
 <style>
 /* Blog: página com a lista de artigos, sobre a base da página Softwares e Aplicativos. Valores em design-system/tokens.css */
 `;
-  const saida = head + B.css + CSS + CSS_HUB + '</style></head><body>' + B.corpo + B.menu + '\n\n' + main + '\n\n' + B.rodape + '\n\n' + B.js + JS_HUB + '\n})();\n</script>\n</body></html>\n';
-  writeFileSync(join(raiz, 'blog', 'index.html'), aplicarPadrao(saida, 'blog', CTA_BLOG));
-  console.log('ok', join(raiz, 'blog', 'index.html'));
+  const saida = head + B.css + CSS + CSS_HUB + '</style></head><body>' + B.corpo + B.menu + '\n\n' + main + '\n\n' + B.rodape + '\n\n' + B.js + JS_HUB + capaSobre(raiz) + '\n})();\n</script>\n</body></html>\n';
+  const pasta = atual === 1 ? join(raiz, 'blog') : join(raiz, 'blog', 'pagina', String(atual));
+  mkdirSync(pasta, { recursive: true });
+  // sem card final (pedido do usuário, 2026-12-16): a página termina na paginação
+  writeFileSync(join(pasta, 'index.html'), aplicarPadrao(saida, 'blog'));
+  console.log('ok', join(pasta, 'index.html'));
+}
+
+export function gerarHub(raiz, todos) {
+  const total = Math.max(1, Math.ceil(todos.length / POR_PAGINA));
+  rmSync(join(raiz, 'blog', 'pagina'), { recursive: true, force: true });
+  for (let n = 1; n <= total; n++) paginaHub(raiz, todos, n, total);
 }
 
 const CSS_HUB = `
-/* ---------- página do blog: tudo no preto do site ---------- */
-.bh-h{padding-bottom:56px}
-.bh-dc{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gutter);align-items:center;color:var(--fg);text-decoration:none}
-.bh-dc figure{grid-column:1 / 8;margin:0;aspect-ratio:16 / 9;border-radius:var(--radius-panel);overflow:hidden;background:var(--color-ink-900);box-shadow:0 0 0 1px var(--border-strong)}
-.bh-dc img{display:block;width:100%;height:100%;object-fit:cover;transition:transform var(--dur-slow) var(--ease-out)}
-.bh-dc:hover img{transform:scale(1.03)}
-.bh-dt{grid-column:8 / 13;display:flex;flex-direction:column;align-items:flex-start;gap:16px}
-.bh-dt h2{margin:0;font-size:var(--text-h3);line-height:var(--text-h3--line-height);letter-spacing:var(--text-h3--letter-spacing);text-wrap:balance}
-.bh-dt p{margin:0;color:var(--fg-muted)}
-.bh-dt .link{margin-top:8px}
-.bh-l .bl-card h3{transition:color var(--dur-fast) var(--ease-out)}
-.bh-l .bl-card:hover h3{color:var(--color-light-near)}
-.bh-f{display:flex;flex-wrap:wrap;gap:8px}
-.bh-f button{padding:8px 16px;border:1px solid var(--border);border-radius:var(--radius-pill);background:transparent;font:inherit;font-size:var(--text-small);color:var(--fg-muted);cursor:pointer;transition:color var(--dur-fast) var(--ease-out),border-color var(--dur-fast) var(--ease-out)}
-.bh-f button:hover,.bh-f button.on{color:var(--fg);border-color:var(--fg)}
-@media (max-width:960px){
-  .bh-dc figure,.bh-dt{grid-column:1 / -1}
-  .bh-dc figure{margin-bottom:28px}
+/* ---------- página do blog (estrutura da referência do usuário) ---------- */
+.nav:not(.scrolled){background:var(--color-ink-1000)}
+body ::selection{background:var(--color-rumo-500);color:var(--color-ink-0)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* capa: painel arredondado com foto, a 16 px das bordas; título na margem do grid do site (a mesma do logo e do rodapé: .wrap, 1440 px com 16 a 80 px de margem),
+   frase encostada na margem direita do mesmo grid (pedido do usuário), com as bases na mesma linha. o cálculo do padding desconta os 16 px do painel */
+.bh-capa{padding:calc(72px + 16px) 16px 0;background:var(--color-ink-50)}
+.bh-cp{position:relative;overflow:hidden;min-height:500px;display:flex;align-items:flex-end;border-radius:var(--radius-2xl);background:var(--color-capa-950);color:var(--color-ink-0)}
+.bh-cv{position:absolute;inset:0;width:100%;height:100%;display:block}
+.bh-ci{position:relative;z-index:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:end;gap:48px;width:100%;padding:0 calc(max((100% + 32px - 1440px) / 2, 0px) + clamp(16px, 5.5vw, 80px) - 16px) 80px}
+.bh-t{margin:0;font-size:var(--text-h1);line-height:1;letter-spacing:-0.03em;font-weight:500;text-transform:uppercase;color:var(--color-ink-0)}
+.bh-s{justify-self:end;margin:0;max-width:445px;font-size:var(--text-lead);line-height:var(--text-lead--line-height);color:rgba(255,255,255,.78)}
+.bh-s b{font-weight:600;color:var(--color-ink-0)}
+/* lista + barra lateral */
+.bh-l{background:var(--color-ink-50);color:var(--fg);padding:96px 16px 120px}
+.bh-g{display:grid;grid-template-columns:minmax(0,1fr) 362px;gap:48px;max-width:1240px;margin:0 auto;align-items:start}
+.bh-lista{display:flex;flex-direction:column;gap:60px}
+.bh-post{display:flex;flex-direction:column;gap:10px}
+.bh-pi{display:block;overflow:hidden;aspect-ratio:14 / 9;border-radius:var(--radius-2xl);background:var(--color-ink-900)}
+.bh-pi img{display:block;width:100%;height:100%;object-fit:cover;transition:transform var(--dur-slow) var(--ease-out)}
+.bh-post:hover .bh-pi img{transform:scale(1.03)}
+.bh-ph{padding:30px;border-radius:var(--radius-2xl);background:var(--color-ink-0)}
+.bh-pm{display:flex;align-items:center;gap:16px;margin-bottom:16px;font-size:var(--text-small);line-height:1;text-transform:uppercase}
+.bh-pt{font-weight:500;color:var(--color-rumo-500)}
+.bh-pm time{color:var(--fg-subtle)}
+.bh-ph h2{margin:0;font-size:var(--text-h3);line-height:1.2;letter-spacing:-0.04em;font-weight:400}
+.bh-ph h2 a{color:var(--fg);text-decoration:none;transition:color var(--dur-fast) var(--ease-out)}
+.bh-post:hover h2 a,.bh-ph h2 a:hover{color:var(--color-rumo-500)}
+.bh-aviso{margin:0 0 32px;font-size:var(--text-body);color:var(--fg-muted)}
+.bh-aviso button{margin-left:8px;padding:0;border:0;background:none;font:inherit;color:var(--color-rumo-500);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+/* paginação */
+.bh-pg{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:64px}
+.bh-pg a,.bh-pg span{display:grid;place-items:center;width:50px;height:50px;border-radius:var(--radius-lg);background:var(--color-ink-0);font-size:var(--text-small);font-weight:500;color:var(--fg);text-decoration:none;transition:background-color var(--dur-fast) var(--ease-out),color var(--dur-fast) var(--ease-out)}
+.bh-pg a:hover{color:var(--color-rumo-500)}
+.bh-pg .on{background:var(--color-rumo-500);color:var(--color-ink-0)}
+.bh-pg .bh-pg-r{background:transparent}
+.bh-pg .off{color:var(--fg-subtle);opacity:.5}
+.bh-pg .ico{width:18px;height:18px}
+/* barra lateral */
+.bh-side{position:sticky;top:96px;display:flex;flex-direction:column;gap:30px}
+.bh-w{padding:30px 30px 34px;border-radius:var(--radius-2xl);background:var(--color-ink-0)}
+.bh-wt{margin:0 0 24px;padding-bottom:18px;border-bottom:1px solid var(--border);font-size:1.25rem;line-height:1.2;font-weight:400;letter-spacing:-0.02em;color:var(--color-rumo-500)}
+.bh-busca{display:flex;height:50px}
+.bh-busca input{flex:1;min-width:0;padding:0 16px;border:0;border-radius:var(--radius-lg) 0 0 var(--radius-lg);background:var(--color-ink-50);font:inherit;font-size:var(--text-small);color:var(--fg)}
+.bh-busca input::placeholder{color:var(--fg-subtle)}
+.bh-busca input:focus-visible{outline:2px solid var(--color-rumo-500);outline-offset:-2px}
+.bh-busca button{display:grid;place-items:center;width:50px;border:0;border-radius:0 var(--radius-lg) var(--radius-lg) 0;background:var(--color-rumo-500);color:var(--color-ink-0);cursor:pointer;transition:background-color var(--dur-fast) var(--ease-out)}
+.bh-busca button:hover{background:var(--color-rumo-600)}
+.bh-busca .ico{width:18px;height:18px}
+.bh-rec{display:flex;flex-direction:column;gap:24px;margin:0;padding:0;list-style:none}
+.bh-rec a{display:flex;align-items:center;gap:16px;color:var(--fg);text-decoration:none}
+.bh-rec img{flex:none;width:80px;height:80px;object-fit:cover;border-radius:var(--radius-md)}
+.bh-rec span{display:flex;flex-direction:column;gap:6px}
+.bh-rec time{font-size:var(--text-caption);text-transform:uppercase;color:var(--fg-subtle)}
+.bh-rec b{font-size:var(--text-small);line-height:1.4;font-weight:400;transition:color var(--dur-fast) var(--ease-out)}
+.bh-rec a:hover b{color:var(--color-rumo-500)}
+.bh-temas{display:flex;flex-direction:column;gap:14px;margin:0;padding:0;list-style:none}
+.bh-temas button{position:relative;padding:0 0 0 32px;border:0;background:none;font:inherit;font-size:var(--text-small);color:var(--color-rumo-500);cursor:pointer;text-align:left}
+.bh-temas button::before{content:"";position:absolute;left:0;top:50%;width:16px;height:16px;margin-top:-8px;border:1px solid var(--border-strong);border-radius:50%;transition:background-color var(--dur-fast) var(--ease-out),border-color var(--dur-fast) var(--ease-out)}
+.bh-temas button:hover::before,.bh-temas button.on::before{border-color:var(--color-rumo-500);background:var(--color-rumo-500);box-shadow:inset 0 0 0 3px var(--color-ink-0)}
+@media (max-width:1024px){
+  .bh-g{grid-template-columns:1fr}
+  .bh-side{position:static}
+}
+@media (max-width:640px){
+  .bh-capa{padding:calc(64px + 12px) 12px 0}
+  .bh-cp{min-height:420px}
+  .bh-ci{grid-template-columns:1fr;gap:16px;padding:0 24px 32px}
+  .bh-l{padding:56px 12px var(--section-y)}
+  .bh-lista{gap:40px}
+  .bh-ph,.bh-w{padding:24px}
 }
 `;
 const JS_HUB = `
-/* ---------- página do blog: filtro por tema ---------- */
+/* ---------- página do blog: busca e temas filtram todos os artigos ---------- */
 (function(){
-  const bts = $$('.bh-f button'); if (!bts.length) return;
-  bts.forEach(b => b.addEventListener('click', () => {
-    bts.forEach(x => x.classList.toggle('on', x === b));
-    $$('#bhGrade .bl-card').forEach(c => { c.hidden = !!b.dataset.t && c.dataset.t !== b.dataset.t; });
+  const lista = document.getElementById('bhLista'); if (!lista) return;
+  const dados = JSON.parse(document.getElementById('bhDados').textContent);
+  const aviso = document.getElementById('bhAviso'), pg = document.querySelector('.bh-pg');
+  const original = lista.innerHTML;
+  const R = location.pathname.includes('/pagina/') ? '../../' : '';
+  const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const norm = s => s.normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase();
+  const card = a => '<article class="bh-post" data-t="' + a.t + '"><a class="bh-pi" href="' + R + a.s + '/" tabindex="-1" aria-hidden="true"><img src="' + R + '../assets/blog/' + a.s + '/capa.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"></a><div class="bh-ph"><div class="bh-pm"><span class="bh-pt">' + esc(a.n) + '</span><time datetime="' + a.d + '">' + a.dc + '</time></div><h2><a href="' + R + a.s + '/">' + esc(a.ti) + '</a></h2></div></article>';
+  const temas = $$('.bh-temas button');
+  function mostrar(itens, texto) {
+    lista.innerHTML = itens.length ? itens.map(card).join('') : '';
+    aviso.innerHTML = esc(texto) + ' <button type="button">Ver todos os artigos</button>';
+    aviso.hidden = false; if (pg) pg.hidden = true;
+    aviso.querySelector('button').addEventListener('click', limpar);
+    lista.closest('.bh-col').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  function limpar() {
+    lista.innerHTML = original; aviso.hidden = true; if (pg) pg.hidden = false;
+    temas.forEach(t => t.classList.remove('on')); document.getElementById('bhQ').value = '';
+  }
+  document.getElementById('bhBusca').addEventListener('submit', e => {
+    e.preventDefault();
+    const q = norm(document.getElementById('bhQ').value.trim()); if (!q) return limpar();
+    const r = dados.filter(a => norm(a.ti + ' ' + a.r + ' ' + a.n).includes(q));
+    temas.forEach(t => t.classList.remove('on'));
+    mostrar(r, r.length ? r.length + (r.length > 1 ? ' artigos encontrados.' : ' artigo encontrado.') : 'Nenhum artigo encontrado.');
+  });
+  temas.forEach(b => b.addEventListener('click', () => {
+    temas.forEach(t => t.classList.toggle('on', t === b));
+    const r = dados.filter(a => a.t === b.dataset.t);
+    mostrar(r, 'Artigos sobre ' + b.textContent + ':');
   }));
 })();
 `;
