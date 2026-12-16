@@ -623,7 +623,7 @@ body{margin:0}
 .hp{position:relative;height:100vh;height:100svh;min-height:760px;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:48px;overflow:hidden;isolation:isolate;background:var(--bg)}
 /* foto (hero-dev.webp, 1920 × 1008): começa colada na base do menu, presa no topo; o que sobra embaixo já é a área escura da própria foto */
 .hp-foto{position:absolute;inset:72px 0 0;z-index:-3}
-.hp-foto img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.hp-foto img,.hp-foto video{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0}
 .hp-veil{position:absolute;inset:72px 0 0;z-index:-2;pointer-events:none;background:linear-gradient(180deg,rgb(0 0 0 / 0) 0,rgb(0 0 0 / 0) 52%,rgb(0 0 0 / .7) 70%,var(--bg) 90%)}
 /* marcas de canto, como no hero da página de IA */
 .hp-cantos{position:absolute;inset:96px 0 24px;z-index:-1;pointer-events:none}
@@ -657,6 +657,10 @@ body{margin:0}
 .hp-stack .tech{font-size:var(--text-h4);white-space:nowrap}
 /* subtítulo com a mesma fonte, tamanho e entrelinha do .hx-p de Softwares (17 px, entrelinha 27,2 px); botões alinhados à base dele */
 .hp-p{grid-column:8 / 13;margin:0;text-wrap:pretty;font-size:var(--text-body);line-height:var(--text-body--line-height);color:var(--fg-muted)}
+/* vídeo da hero (teste 2026-12-16): no desktop, sobe 132 px; foto e véu andam juntos, e a faixa que sobra embaixo é o preto do fundo */
+@media (min-width:1101px){.hp-foto,.hp-veil{inset:-60px 0 132px}}
+/* o parallax desce o vídeo ao rolar; a caixa corta o que passaria do véu, para a borda de baixo do vídeo não aparecer como faixa clara */
+.hp-foto{overflow:hidden}
 /* tablet e celular: foto em cima (versão sem extensão), texto embaixo sobre o preto */
 @media (max-width:1100px){
   .hp{height:auto;min-height:0;display:block;padding:calc(min(54svh,460px) - 40px) 0 56px}
@@ -963,7 +967,7 @@ body{margin:0}
      à esquerda e subtítulo à direita, no grid de 12 colunas; marcas de canto da página de IA
      nas laterais do rosto. O hero tem a altura da área visível, e tudo aparece ao abrir. -->
 <section class="hp" id="hero" aria-labelledby="hpT">
-  <div class="hp-foto" aria-hidden="true"><img src="assets/home/hero-dev.webp" alt="" width="1920" height="1008" fetchpriority="high"></div>
+  <div class="hp-foto" aria-hidden="true"><video id="hpVideo" src="assets/home/hero-video.mp4?v=2" poster="assets/home/hero-video-poster.webp?v=2" width="1920" height="1080" autoplay muted loop playsinline preload="auto"></video></div>
   <div class="hp-veil" aria-hidden="true"></div>
   <div class="hp-cantos" aria-hidden="true"><div class="wrap"><i></i><i></i><i></i><i></i></div></div>
   <div class="wrap hp-in">
@@ -1786,7 +1790,7 @@ if (hasGsap && !reduce){
   const tl = gsap.timeline({ defaults: { ease: E } });
   tl.from('.hp-ml, .hp-h, .hp-pe', { y: 24, opacity: 0, duration: .8, stagger: .09 });
   // parallax de profundidade do mapa
-  gsap.to('.hp-foto img', { yPercent: 10, ease: 'none', scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true } });
+  gsap.to('.hp-foto > *', { yPercent: 10, ease: 'none', scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true } });
   // revelação ao rolar
   ScrollTrigger.batch('.rv', { start: 'top 85%', once: true, onEnter: b => gsap.to(b, { opacity: 1, y: 0, duration: .75, ease: E, stagger: .06, overwrite: true }) });
   // serviços em sequência: rotas do outsourcing, depois a fila da infraestrutura
@@ -1971,4 +1975,5 @@ const prod = document.querySelector('main[data-produto]'), ACC = prod ? rgb('--a
 })();
 })();
 </script>
+<script>/* hero em vídeo (teste 2026-12-16): com movimento reduzido, fica só o quadro parado */ if (matchMedia("(prefers-reduced-motion: reduce)").matches) { const v = document.getElementById("hpVideo"); if (v) { v.removeAttribute("autoplay"); v.pause(); } }</script>
 </body></html>
