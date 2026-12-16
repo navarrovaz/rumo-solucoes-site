@@ -204,17 +204,18 @@ function noMain(h, fn) {
   return h.slice(0, a) + m.map((x, i) => i % 2 ? x : fn(x)).join('') + h.slice(b);
 }
 
-export function aplicarPadrao(h, pagina) {
-  if (!['home', 'infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae', 'datacar', 'genial', 'telemedicina-veterinaria', 'agente-rh', 'outsourcing'].includes(pagina)) throw new Error('página desconhecida: ' + pagina);
+// cta: card final próprio (o blog passa um por artigo, conforme o tema, 2026-12-16)
+export function aplicarPadrao(h, pagina, cta) {
+  if (!['home', 'infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae', 'datacar', 'genial', 'telemedicina-veterinaria', 'agente-rh', 'outsourcing', 'blog'].includes(pagina)) throw new Error('página desconhecida: ' + pagina);
   h = h.replace(/<style data-padrao>[\s\S]*?<\/style>\n?/, '').replace(/<script data-padrao>[\s\S]*?<\/script>\n?/, '');
   // fundo no preto da Home
   h = h.replace(/<html lang="pt-BR"(?![^>]*data-fundo)/, '<html lang="pt-BR" data-fundo="preto-puro"')
     .replace(/rgba\(5,5,5,/g, 'rgba(0,0,0,').replace(/rgb\(5 5 5 \//g, 'rgb(0 0 0 /');
   // última seção
-  if (CTA[pagina]) {
+  if (cta || CTA[pagina]) {
     const a = h.indexOf('<!-- S14'); if (a < 0) throw new Error('sem S14 em ' + pagina);
     const b = h.indexOf('</section>', a) + '</section>'.length;
-    h = h.slice(0, a) + card(CTA[pagina]) + h.slice(b);
+    h = h.slice(0, a) + card(cta || CTA[pagina]) + h.slice(b);
   }
   if (pagina === 'ia') {
     const a = h.indexOf('<!-- S14'), b = h.indexOf('</section>', a) + '</section>'.length, f = h.indexOf('<!-- S13');
