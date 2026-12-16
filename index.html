@@ -661,6 +661,10 @@ body{margin:0}
 @media (min-width:1101px){.hp-foto,.hp-veil{inset:-60px 0 132px}}
 /* o parallax desce o vídeo ao rolar; a caixa corta o que passaria do véu, para a borda de baixo do vídeo não aparecer como faixa clara */
 .hp-foto{overflow:hidden}
+/* capa: a imagem fica sempre embaixo; o vídeo só aparece quando de fato está tocando (economia de bateria, economia de dados,
+   movimento reduzido ou navegador que bloqueia vídeo ficam com a imagem, sem botão de play por cima) */
+.hp-foto video{position:absolute;inset:0;opacity:0;transition:opacity var(--dur-slow) var(--ease-out)}
+.hp-foto video.tocando{opacity:1}
 /* tablet e celular: foto em cima (versão sem extensão), texto embaixo sobre o preto */
 @media (max-width:1100px){
   .hp{height:auto;min-height:0;display:block;padding:calc(min(54svh,460px) - 40px) 0 56px}
@@ -967,7 +971,7 @@ body{margin:0}
      à esquerda e subtítulo à direita, no grid de 12 colunas; marcas de canto da página de IA
      nas laterais do rosto. O hero tem a altura da área visível, e tudo aparece ao abrir. -->
 <section class="hp" id="hero" aria-labelledby="hpT">
-  <div class="hp-foto" aria-hidden="true"><video id="hpVideo" src="assets/home/hero-video.mp4?v=2" poster="assets/home/hero-video-poster.webp?v=2" width="1920" height="1080" autoplay muted loop playsinline preload="auto"></video></div>
+  <div class="hp-foto" aria-hidden="true"><img src="assets/home/hero-imagem.webp" alt="" width="1376" height="768" fetchpriority="high"><video id="hpVideo" src="assets/home/hero-video.mp4?v=2" width="1920" height="1080" autoplay muted loop playsinline preload="auto"></video></div>
   <div class="hp-veil" aria-hidden="true"></div>
   <div class="hp-cantos" aria-hidden="true"><div class="wrap"><i></i><i></i><i></i><i></i></div></div>
   <div class="wrap hp-in">
@@ -1975,5 +1979,14 @@ const prod = document.querySelector('main[data-produto]'), ACC = prod ? rgb('--a
 })();
 })();
 </script>
-<script>/* hero em vídeo (teste 2026-12-16): com movimento reduzido, fica só o quadro parado */ if (matchMedia("(prefers-reduced-motion: reduce)").matches) { const v = document.getElementById("hpVideo"); if (v) { v.removeAttribute("autoplay"); v.pause(); } }</script>
+<script>/* hero: o vídeo entra por cima da imagem só depois de passar o escurecimento inicial (0,5 s); se não tocar, fica a imagem.
+   Com movimento reduzido, o vídeo nem toca. */
+(() => {
+  const v = document.getElementById("hpVideo"); if (!v) return;
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { v.removeAttribute("autoplay"); v.pause(); v.preload = "none"; return; }
+  const mostra = () => { if (!v.paused && v.currentTime >= .5) { v.classList.add("tocando"); v.removeEventListener("timeupdate", mostra); } };
+  v.addEventListener("timeupdate", mostra); mostra();
+  const p = v.play(); if (p && p.catch) p.catch(() => {});
+})();
+</script>
 </body></html>
