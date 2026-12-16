@@ -34,6 +34,7 @@ jobs:
           [ -d servicos ] && cp -r servicos _site/ || true
           [ -d produtos ] && cp -r produtos _site/ || true
           [ -d sobre ] && cp -r sobre _site/ || true
+          [ -d blog ] && cp -r blog _site/ || true
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
