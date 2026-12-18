@@ -201,7 +201,8 @@ function paginas(dir = '') {
   const saida = [];
   for (const e of readdirSync(join(RAIZ, dir), { withFileTypes: true })) {
     if (e.isDirectory()) {
-      if (!FORA_DA_VARREDURA.has(e.name)) saida.push(...paginas(join(dir, e.name)));
+      // pasta com .git própria é outro clone (ex.: cópia do repositório dentro desta pasta), não é página deste site
+      if (!FORA_DA_VARREDURA.has(e.name) && !existsSync(join(RAIZ, dir, e.name, '.git'))) saida.push(...paginas(join(dir, e.name)));
     } else if (['.html', '.css'].includes(extname(e.name))) {
       saida.push(join(dir, e.name).replace(/\\/g, '/'));
     }
@@ -353,7 +354,7 @@ function verificarHtml(html, arquivo, tokens, guia, add) {
   // exceção [v0.8.37, E73]: nas páginas de produto (produtos/), faixas claras alternadas com o preto, como no portfólio de cases
   // e [v0.8.41, E77]: na Política de Qualidade (sobre/politica-de-qualidade/), na composição da página do site antigo
   // e [v0.8.45, E83; v0.8.46, E84; v0.8.47, E85; v0.8.48, E86; v0.8.49, E87; v0.8.50, E88; v0.8.51, E89; v0.8.52, E90; v0.8.53, E91; v0.8.54, E92; v0.8.55, E93; v0.8.56, E94; v0.8.57, E95; v0.8.58, E96; v0.8.59, E97; v0.8.60, E98; v0.8.61, E99; v0.8.62, E100; v0.8.63, E101]: na página Sobre a Rumo (sobre/index.html), página branca com painéis azuis na composição da referência Sterling
-  const produto = /(^|[\\/])produtos[\\/]|(^|[\\/])sobre[\\/]politica-de-qualidade[\\/]|(^|[\\/])sobre[\\/]index\.html$|(^|[\\/])blog[\\/]/.test(arquivo); // blog: corpo claro de leitura (2026-12-16, E07 e 12.6)
+  const produto = /(^|[\\/])produtos[\\/]|(^|[\\/])sobre[\\/]politica-de-qualidade[\\/]|(^|[\\/])sobre[\\/]index\.html$|(^|[\\/])blog[\\/]|(^|[\\/])contato[\\/]/.test(arquivo); // blog: corpo claro de leitura (2026-12-16, E07 e 12.6); contato: página clara (2026-12-18, E109)
   for (const m of produto ? [] : marcacao.matchAll(/data-surface="light"|class="[^"]*\blight\b[^"]*"/g)) {
     add({ arquivo, linha: linhaDe(html, m.index), regra: 'secao-clara-proibida', valor: m[0], contexto: 'marcação', msg: 'o site não usa superfícies claras desde a v0.5' });
   }
