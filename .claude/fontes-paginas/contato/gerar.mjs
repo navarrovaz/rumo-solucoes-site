@@ -350,7 +350,7 @@ const JS = `
       f.reset();
       status('ok', 'Mensagem enviada. Um especialista da Rumo vai falar com você em breve.');
     } catch (e) {
-      status('erro', 'Não foi possível enviar agora. Tente de novo em instantes ou fale com a gente pelo <a href="${WA}" target="_blank" rel="noopener">WhatsApp</a> ou pelo e-mail <a href="mailto:${EMAIL}">${EMAIL}</a>.');
+      status('erro', (e.message === 'HTTP 429' ? 'Você já enviou algumas mensagens agora há pouco. Tente de novo em alguns minutos' : 'Não foi possível enviar agora. Tente de novo em instantes') + ' ou fale com a gente pelo <a href="${WA}" target="_blank" rel="noopener">WhatsApp</a> ou pelo e-mail <a href="mailto:${EMAIL}">${EMAIL}</a>.');
     } finally { bt.disabled = false; }
   });
 })();

@@ -773,7 +773,7 @@ footer{border-top:1px solid rgba(255,255,255,.06);padding-block:96px 40px}
   <script>(()=>{const c=document.querySelector('.wpp-c');if(!c)return;let f=null;try{f=sessionStorage.getItem('wpp-aviso')}catch(e){}if(f)return;c.hidden=false;setTimeout(()=>c.classList.add('on'),2500);c.querySelector('.wpp-x').addEventListener('click',()=>{c.classList.remove('on');try{sessionStorage.setItem('wpp-aviso','fechado')}catch(e){}setTimeout(()=>{c.hidden=true},400)})})();</script>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" integrity="sha384-B2WBjDzEjJpYvhmi2UyEn7rektqkf5suS6sNoyyrf0EBAwBHdkiXxIlU0V5Ru2ed" crossorigin="anonymous"></script>
 <script>
 (function(){
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -926,7 +926,7 @@ form.addEventListener('submit', async e => {
     [...form.children].forEach(c => { if (c.id !== 'ok') c.hidden = true; });
     $('#ok').hidden = false;
   } catch (erro) {
-    falha.innerHTML = ICO + '<span>Não foi possível enviar agora. Tente de novo em instantes ou fale com a gente pelo <a href="https://wa.me/5531983256299?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Rumo%20e%20quero%20falar%20com%20o%20time%20comercial" target="_blank" rel="noopener">WhatsApp</a> ou em <a href="mailto:comercial@rumosolucoes.com">comercial@rumosolucoes.com</a>.</span>';
+    falha.innerHTML = ICO + '<span>' + (erro.message === 'HTTP 429' ? 'Você já enviou alguns pedidos agora há pouco. Tente de novo em alguns minutos' : 'Não foi possível enviar agora. Tente de novo em instantes') + ' ou fale com a gente pelo <a href="https://wa.me/5531983256299?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Rumo%20e%20quero%20falar%20com%20o%20time%20comercial" target="_blank" rel="noopener">WhatsApp</a> ou em <a href="mailto:comercial@rumosolucoes.com">comercial@rumosolucoes.com</a>.</span>';
     falha.hidden = false;
   } finally { bt.disabled = false; }
 });
