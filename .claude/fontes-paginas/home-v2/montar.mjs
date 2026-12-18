@@ -512,7 +512,7 @@ body{margin:0}
 .pd-bar i{width:44px;height:8px;border-radius:var(--radius-pill);background:var(--color-ink-750)}
 .pd-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 .pd-kpis span{display:flex;flex-direction:column;gap:8px;padding:10px;border-radius:var(--radius-md);background:var(--color-ink-850)}
-.pd-kpis em,.pd-lista em,.pd-banco em{font-style:normal;font-size:11px;color:var(--fg-muted)}
+.pd-kpis em,.pd-lista em,.pd-banco em{font-style:normal;font-size:var(--text-label);color:var(--fg-muted)}
 .pd-kpis i{display:block;height:6px;border-radius:var(--radius-pill);background:var(--brand)}
 .pd-graf{flex:1;display:flex;align-items:flex-end;gap:10px;padding:10px;border-radius:var(--radius-md);background:var(--color-ink-850)}
 .pd-graf i{flex:1;border-radius:var(--radius-xs) var(--radius-xs) 0 0;background:linear-gradient(180deg,var(--color-light-near),var(--color-rumo-700))}

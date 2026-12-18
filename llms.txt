@@ -1,0 +1,44 @@
+# Rumo Soluções
+
+> A Rumo Soluções (Rumo Informática Ltda.) é uma empresa de tecnologia de Lagoa Santa (MG), desde 1997. Oferece terceirização de profissionais de TI, desenvolvimento de softwares e aplicativos, agentes de inteligência artificial (Rumo AI) e infraestrutura e cibersegurança, além de produtos próprios como PriceFleet, DataCar Navigator, SGAE, Genial e Agente de RH.
+
+Este arquivo resume o site para assistentes de IA. O conteúdo completo das páginas está em https://rumosolucoes.com/llms-full.txt.
+
+## Serviços
+
+- [Terceirização de Profissionais de TI | Rumo Soluções](https://rumosolucoes.com/servicos/terceirizacao/): Aloque desenvolvedores, analistas, gestores e especialistas de infraestrutura no seu projeto. A Rumo faz o hunting, capacita e acompanha cada profissional.
+- [Softwares e Aplicativos sob Medida | Rumo Soluções](https://rumosolucoes.com/servicos/softwares-e-aplicativos/): Sistemas sob medida, aplicativos iOS e Android, remodelagem de sistemas legados e integrações entre sistemas, do diagnóstico à sustentação.
+- [Agentes de IA sob Medida para Empresas | Rumo Soluções](https://rumosolucoes.com/servicos/inteligencia-artificial/): Agentes de IA construídos sob medida e integrados ao ERP, ao CRM e aos sistemas que a sua empresa já usa. Rumo AI, o braço de inteligência artificial da Rumo.
+- [Infraestrutura e Cibersegurança com NOC 24/7 | Rumo Soluções](https://rumosolucoes.com/servicos/infraestrutura/): Suporte técnico, nuvem, servidores, redes, bancos de dados e cibersegurança num só time, com monitoramento 24/7/365 pelo NOC da Rumo.
+
+## Produtos e cases
+
+- [Outsourcing de TI para Bancos e Indústrias | Rumo Soluções](https://rumosolucoes.com/produtos/outsourcing/): Outsourcing de TI da Rumo: especialistas seniores e squads ágeis alocados com corresponsabilidade pela operação, para bancos, seguradoras e indústrias.
+- [PriceFleet: Precificação de Locação de Frota | Rumo Soluções](https://rumosolucoes.com/produtos/pricefleet/): PriceFleet, a plataforma SaaS da Rumo que precifica a locação de frotas com valor residual projetado, simulação de ROI, margem e EBITDA e alçadas de aprovação.
+- [DataCar: Inteligência de Preço de Veículos | Rumo Soluções](https://rumosolucoes.com/produtos/datacar/): DataCar Navigator, a plataforma da Rumo que transforma anúncios de veículos em inteligência de preço: média por região, comparativo FIPE, giro e depreciação.
+- [SGAE: Sistema para Saneamento Básico | Rumo Soluções](https://rumosolucoes.com/produtos/sgae/): SGAE, o sistema da Rumo para autarquias e concessionárias de saneamento: leitura offline com foto e GPS, faturamento no mesmo dia e agência virtual no WhatsApp.
+- [Genial: Sistema de Controle de Ponto por App | Rumo Soluções](https://rumosolucoes.com/produtos/genial/): Genial, o sistema de controle de ponto da Rumo: marcação por app com GPS, QR Code e lista coletiva, banco de horas calculado e fechamento do mês em minutos.
+- [Agente de RH: Triagem de Currículos com IA | Rumo Soluções](https://rumosolucoes.com/produtos/agente-rh/): Agente de RH da Rumo AI: triagem de currículos, qualificação de candidatos pelo WhatsApp e agendamento de entrevistas, com o RH no controle das decisões.
+- [Case: App de Telemedicina Veterinária | Rumo Soluções](https://rumosolucoes.com/produtos/telemedicina-veterinaria/): Case de telemedicina veterinária: a Rumo redesenhou um app legado e o levou ao Brasil e aos EUA, com consulta por vídeo 24h e receita com assinatura digital.
+
+## Empresa
+
+- [Sobre a Rumo: História, Cultura e ISO 9001 | Rumo Soluções](https://rumosolucoes.com/sobre/): A Rumo Soluções desde 1997: nossa história, a cultura de RH e liderança presentes, o Rumo em Movimento, 4 anos seguidos no GPTW e certificação ISO 9001.
+- [Política de Qualidade: Certificação ISO 9001 | Rumo Soluções](https://rumosolucoes.com/sobre/politica-de-qualidade/): Política de Qualidade da Rumo Soluções: foco no cliente, melhoria contínua, valorização humana e proteção de dados, com certificação ISO 9001.
+- [Política de Privacidade e Proteção de Dados | Rumo Soluções](https://rumosolucoes.com/sobre/politica-de-privacidade/): Política de Privacidade da Rumo Soluções: como coletamos, usamos, armazenamos, compartilhamos e protegemos dados pessoais no site, conforme a LGPD.
+- [Contato: fale com um especialista em TI | Rumo Soluções](https://rumosolucoes.com/contato/): Fale com a Rumo Soluções por formulário, e-mail ou WhatsApp: terceirização de profissionais de TI, softwares, aplicativos, agentes de IA e infraestrutura.
+
+## Blog
+
+- [Blog: outsourcing de TI, software e IA | Rumo Soluções](https://rumosolucoes.com/blog/): Conteúdos educativos sobre outsourcing de TI, software, inteligência artificial e infraestrutura, e as novidades da Rumo e do mercado de tecnologia.
+- [Outsourcing de TI: o que é e quando usar | Rumo Soluções](https://rumosolucoes.com/blog/outsourcing-de-ti-o-que-e/): Outsourcing de TI sem tecniquês: o que é, os cinco problemas que ele resolve, quando não é para você e o que perguntar antes de contratar.
+- [RAG, Fine-Tuning, MCP e Vibe Coding | Rumo Soluções](https://rumosolucoes.com/blog/rag-fine-tuning-mcp-vibe-coding/): Por que a IA gera código "quase certo" e como RAG, fine-tuning e MCP entregam ao modelo o contexto do seu projeto, com custos e riscos diferentes.
+
+## Contato
+
+- Site: https://rumosolucoes.com/
+- Formulário: https://rumosolucoes.com/contato/
+- E-mail: comercial@rumosolucoes.com
+- WhatsApp comercial: +55 31 98325-6299
+- Endereço: Av. Prefeito João Daher, 1045, Lundcéia, Lagoa Santa, MG, Brasil
+- Vagas: https://jobs.compleo.app/rumosolucoes/joblist

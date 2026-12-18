@@ -1,0 +1,1547 @@
+# Rumo Soluções: conteúdo completo do site
+
+> A Rumo Soluções (Rumo Informática Ltda.) é uma empresa de tecnologia de Lagoa Santa (MG), desde 1997. Oferece terceirização de profissionais de TI, desenvolvimento de softwares e aplicativos, agentes de inteligência artificial (Rumo AI) e infraestrutura e cibersegurança, além de produtos próprios como PriceFleet, DataCar Navigator, SGAE, Genial e Agente de RH.
+
+## Contato
+
+- Site: https://rumosolucoes.com/
+- Formulário: https://rumosolucoes.com/contato/
+- E-mail: comercial@rumosolucoes.com
+- WhatsApp comercial: +55 31 98325-6299
+- Endereço: Av. Prefeito João Daher, 1045, Lundcéia, Lagoa Santa, MG, Brasil
+- Vagas: https://jobs.compleo.app/rumosolucoes/joblist
+
+---
+
+# Outsourcing de TI e Software sob Medida | Rumo Soluções
+
+Endereço: https://rumosolucoes.com/
+
+Desde 1997, a Rumo oferece terceirização de profissionais de TI, infraestrutura, cibersegurança, software, aplicativos e inteligência artificial.
+
+Desde 1997, terceirização de profissionais de TI
+# Profissionais de tecnologia para a sua operação não parar nunca mais!
+Solicitar proposta Fale com um especialista
+Atendemos empresas de todos os segmentos, do projeto mais simples ao mais complexo, com profissionais de TI do júnior ao sênior, alocados por período ou por projeto.
+Engenheiro de Software Arquiteto de Software Desenvolvedor Mobile Desenvolvedor Front-end Desenvolvedor Back-end Desenvolvedor de RPA Analista de Sistemas Analista de Testes (QA) Analista de BI Gerente de Projetos Scrum Master Agile Coach Administrador de Redes Especialista em Cloud Suporte Técnico DBA
+Quem somos
+## Sobre a
+Rumo
+Somos uma empresa brasileira de tecnologia, com sede em Lagoa Santa, Minas Gerais, e quase três décadas de trajetória. Começamos com serviços de mainframe e hoje operamos sistemas de missão crítica nos bastidores de grandes empresas.
+Fomos fábrica de software de seguradora e de banco, criamos produtos próprios e, em 2025, lançamos a Rumo AI. A missão segue a mesma: melhorar negócios através das pessoas com tecnologia.
+Conheça nossos serviços
+## Seja qual for o desafio,
+a Rumo resolve.
+Cada operação tem um gargalo diferente. Encontre o seu na lista e veja qual frente da Rumo atua, do profissional alocado ao diagnóstico gratuito.
+- 01 Projetos atrasados porque o time interno não dá conta Profissionais e squads de TI alocados do júnior ao sênior, com a Rumo acompanhando a entrega no dia a dia. Outsourcing de TI
+- 02 Nenhum sistema pronto atende ao seu processo, ou o legado trava a evolução Sistemas web e portais desenvolvidos sob medida, modernização de legados e integração com ERPs, CRMs e APIs. Software sob medida
+- 03 Clientes e equipes de campo sem um aplicativo que resolva o dia a dia Aplicativos iOS e Android sob medida, ou a remodelagem do app que você já tem, integrados aos sistemas da empresa. Aplicativos sob medida
+- 04 Ambiente instável, incidentes frequentes e brechas de segurança Suporte 24/7 com monitoramento preventivo, correção de vulnerabilidades e conformidade com a LGPD. Infraestrutura e Cibersegurança
+- 05 Inteligência artificial que não sai do piloto nem conversa com seus sistemas Agentes de IA integrados a ERPs e CRMs, sem reestruturar a infraestrutura nem parar a operação. Rumo AI
+- 06 Problema definido, mas o caminho ainda está em aberto Diagnóstico técnico gratuito para mapear gargalos, riscos e o tamanho ideal de equipe antes de contratar. Diagnóstico gratuito
+## Nossos serviços
+Do profissional alocado ao agente de inteligência artificial, com a mesma Rumo do primeiro contato à sustentação.
+### Outsourcing de TI
+Profissionais e squads de tecnologia alocados com corresponsabilidade operacional, sem vínculo trabalhista com a sua empresa.
+Saber mais
+### Infraestrutura
+Suporte técnico, nuvem, redes e servidores com uma equipe especializada, por hora ou por projeto.
+Saber mais
+### Cibersegurança
+Auditorias, testes de invasão e correção de vulnerabilidades, com processos em conformidade com a LGPD.
+Saber mais
+### Desenvolvimento de software
+Sistemas web, portais corporativos, modernização de sistemas legados e integrações entre sistemas.
+Saber mais
+### Aplicativos
+Aplicativos Android e iOS, nativos ou híbridos, integrados aos sistemas da sua empresa.
+Saber mais
+### Inteligência artificial
+A Rumo AI implementa e gerencia agentes de IA integrados a ERPs e CRMs, sem parar a operação.
+Saber mais
+## Certificações e parcerias que sustentam o mesmo padrão de qualidade em cada projeto que entregamos.
+Certificação Certificação Parceria
+### ISO 9001:2015
+Certificação internacional de gestão da qualidade em projetos de TI, sustentação de sistemas e alocação de profissionais, com melhoria contínua pelo ciclo PDCA.
+### Great Place to Work
+Há 4 anos consecutivos entre as melhores empresas para trabalhar, com presença nos rankings do GPTW em Minas Gerais e no Brasil.
+### Microsoft Partner
+Somos parceiros da Microsoft, com equipe técnica certificada em arquitetura, desenvolvimento e cloud.
+## Tradição no setor
+financeiro privado.
+Bancos, fintechs e seguradoras confiam à Rumo a sustentação de sistemas que não podem parar.
+### Empresas que confiam na Rumo
++ 70.000 demandas técnicas entregues com SLA de missão crítica
+< 2% de taxa de erro em toda a operação
+Sou muito bem atendida em todas as minhas demandas, possuem profissionais atenciosos e muito bem qualificados, recomendo.
+Maria Eduarda Q. Avaliação no Google ★★★★★
+## Nossos produtos
+Produtos que a Rumo concebe, desenvolve e sustenta, com clientes ativos em diferentes setores.
+PriceFleet · Locadoras de veículos
+### Preço de locação calculado com dados financeiros reais
+Precificação baseada no valor residual projetado do veículo, com simulação de ROI, margem, fluxo de caixa e EBITDA.
+Conhecer o PriceFleet
+SGAE · Saneamento básico
+### Faturamento de água e esgoto no mesmo dia da leitura
+Plataforma web e mobile para autarquias e concessionárias, com app offline que comprova a leitura do hidrômetro por foto e GPS, agência virtual no WhatsApp e almoxarifado inteligente.
+Conhecer o SGAE
+DataCar · Inteligência de mercado automotivo
+### O mercado de veículos lido anúncio por anúncio, região por região
+Monitora anúncios e analisa preços por marca, modelo, versão, ano, quilometragem e região, com projeção de revenda, giro de estoque e indicadores de oferta e demanda. Para locadoras, concessionárias, revendas e gestores de frota, e integrado ao PriceFleet.
+Conhecer o DataCar
+## Perguntas frequentes
+Não encontrou a sua pergunta? Fale direto com um especialista.
+Falar com um especialista
+Antes de qualquer contratação, arquitetos seniores avaliam o seu ambiente para mapear gargalos de arquitetura, riscos operacionais e o dimensionamento ideal de equipe. Você recebe um relatório com riscos e prioridades, sem custo e sem compromisso.
+Time & Materials ou escopo fechado. A alocação pode ser individual ou de squads completos (SM, PO, devs, QA e DevOps), em modelo 100% remoto, híbrido ou presencial. A equipe pode crescer ou diminuir quando você quiser, e os profissionais não têm vínculo trabalhista com a sua empresa.
+Sim. A sede fica em Lagoa Santa (MG) e o atendimento é nacional e internacional pelo modelo remoto, com alocação presencial em Belo Horizonte e região.
+Sim. Começamos em 1997 com mainframe e arquiteturas corporativas. Hoje atuamos de COBOL e DB2 à nuvem, microsserviços e IA generativa, sem parar a operação.
+Cada profissional passa por um processo seletivo com validação técnica. Depois, recebe onboarding assistido para se adaptar ao seu ambiente, e acompanhamos a performance com feedbacks estruturados. Quando é preciso, fazemos a substituição com agilidade.
+Sim. Suporte, redes, nuvem, servidores e segurança podem ser contratados por hora ou por projeto, sob demanda e sem vínculo recorrente, com atendimento remoto ou presencial.
+Seguimos a LGPD e aplicamos padrões da ISO 27001 em projetos e operações, com pentests, hardening e correção de vulnerabilidades. O nosso sistema de gestão da qualidade é certificado na NBR ISO 9001:2015.
+Notícias
+## Rumo News.
+Do blog da Rumo.
+Ver todas as notícias
+Outsourcing de TI
+### A vaga que não fecha, o sistema que cai de madrugada e o nome que você nunca pesquisou
+28 set 2026
+Inteligência Artificial
+### O modelo não conhece o seu projeto: RAG, fine-tuning e MCP no vibe coding
+25 set 2026
+Vamos conversar
+## Não estamos presentes
+apenas na entrega.
+Estamos presentes na continuidade.
+Conversamos com você, mapeamos prioridades e mostramos o caminho mais seguro para estruturar ou escalar a sua operação.
+Agendar diagnóstico gratuito Falar com um especialista
+
+---
+
+# Terceirização de Profissionais de TI | Rumo Soluções
+
+Endereço: https://rumosolucoes.com/servicos/terceirizacao/
+
+Aloque desenvolvedores, analistas, gestores e especialistas de infraestrutura no seu projeto. A Rumo faz o hunting, capacita e acompanha cada profissional.
+
+Terceirização de TI
+# Você escolhe o profissional. A Rumo cuida do resto.
+Aloque desenvolvedores, analistas, gestores e especialistas de infraestrutura no seu projeto. A Rumo faz o hunting, capacita e acompanha cada profissional.
+Solicitar proposta Ver profissionais
+### 16 perfis em 4 áreas
+Desenvolvimento, infraestrutura, análise e gestão.
++70 mil Demandas técnicas entregues
+Profissional alocado
+Dev Back-end Remoto
+Sênior
+3 a 10 dias Para alocar depois da definição do perfil
+< 2% Taxa de erro na operação
+### De um talento a uma squad completa
+Equipe que cresce ou diminui junto com o projeto, sem vínculo trabalhista com a sua empresa.
+Scrum Master · Product Owner · devs · QA · DevOps
+Empresas que confiam na Rumo
+Modelos de contratação
+## Do jeito que a sua operação precisa.
+Toda contratação começa com uma conversa sobre o perfil e o momento do seu projeto.
+Alocação individual Time & Materials Solicitar proposta
+01 · Um profissional
+### Um profissional
+no seu time.
+Desenvolvedores, DBAs, arquitetos, analistas de QA e tech leads inseridos na sua equipe.
+- Remoto, presencial ou híbrido
+- Curto ou longo prazo
+// alocação · exemplo em andamento
+Perfil Dev Back-end
+Senioridade Sênior
+Formato Remoto
+Squad dedicada Ponta a ponta Montar minha squad
+02 · Um time completo
+### Um time completo
+para o seu projeto.
+Uma equipe completa e dedicada, para tocar o seu projeto do início ao fim.
+- Equipe multidisciplinar
+- Ampliada ou reduzida quando você quiser
+// squad · exemplo 7 pessoas
+Scrum Master 1
+Product Owner 1
+Devs front-end e back-end 3
+QA 1
+DevOps 1
+Escopo fechado Entregáveis definidos Solicitar proposta
+03 · Entregáveis definidos
+### Escopo e prazo
+definidos no contrato.
+Para quem prefere tudo combinado desde o início.
+- Entregáveis combinados no contrato
+- Por período ou por projeto
+// entregáveis · exemplo 2 de 4
+Levantamento concluído
+Desenvolvimento concluído
+Homologação em andamento
+Entrega a seguir
+Profissionais disponíveis
+## Do júnior ao especialista, pronto para o seu time.
+Escolha o perfil e a senioridade. A busca pela pessoa certa fica com a Rumo.
+### Desenvolvimento 06
+- Engenheiro de Software
+- Arquiteto de Sistemas e Software
+- Desenvolvedor Back-end
+- Desenvolvedor Front-end
+- Desenvolvedor Mobile (iOS e Android)
+- Desenvolvedor de RPA
+### Infraestrutura 04
+- Administrador de Redes
+- Especialista em Cloud (AWS, Azure, GCP)
+- Suporte Técnico Especializado
+- Administrador de Banco de Dados (DBA)
+### Análise 03
+- Analista de Sistemas
+- Analista de Testes (QA)
+- Analista de BI
+### Gestão 03
+- Gerente de Projetos
+- Scrum Master
+- Agile Coach
+Por que a Rumo
+## Por que escolher a Rumo.
+01
+### Processo de hunting ágil e criterioso
+Processo seletivo com validação técnica, para encontrar quem tem as competências e o perfil que o seu time pede.
+02
+### Onboarding e capacitação incluídos
+Integração e preparação no seu ambiente, para o profissional se adaptar mais rápido.
+03
+### Equipes remotas ou alocadas, conforme sua realidade
+Trabalho 100% remoto, presencial ou híbrido, no modelo que a sua operação pede.
+04
+### Acompanhamento de performance e feedbacks estruturados
+Acompanhamos a performance e apoiamos a evolução de cada profissional. Se alguém não performar, a substituição é rápida e sem burocracia.
+05
+### Contratos flexíveis e escaláveis
+Time & Materials ou escopo fechado, por período ou por projeto.
+06
+### De um talento a uma squad completa
+Um especialista para reforçar o seu time ou uma squad com Scrum Master, Product Owner, devs, QA e DevOps.
+Como funciona
+## Do perfil ao profissional no seu time.
+Quatro etapas, com a Rumo ao seu lado em cada uma. Clique para ver o que acontece.
+01 / 04
+### Você define o perfil
+Você conta qual profissional o seu time precisa e em qual senioridade. É o ponto de partida de toda a busca.
+// pedido · exemplo Você
+Perfil Dev Back-end
+Senioridade Júnior Pleno Sênior Especialista
+## Perguntas frequentes
+Não achou a sua? Escreva para o time e um especialista responde.
+comercial@rumosolucoes.com
+De 3 a 10 dias depois da definição do perfil.
+Sim. A Rumo faz o onboarding, a capacitação no seu ambiente e o acompanhamento contínuo de cada profissional.
+Parceria flexível, de curto ou longo prazo: Time & Materials (sob demanda) ou escopo fechado, com entregáveis predefinidos.
+A performance é acompanhada de forma contínua. Quando é preciso, a substituição é rápida e sem burocracia.
+Não. Os profissionais não têm vínculo trabalhista com a sua empresa, e a equipe pode ser ampliada ou reduzida quando você quiser.
+Proposta de terceirização
+## Vamos montar o seu time.
+Conte o perfil que você precisa. A Rumo retorna com uma proposta para o seu cenário.
+
+---
+
+# Softwares e Aplicativos sob Medida | Rumo Soluções
+
+Endereço: https://rumosolucoes.com/servicos/softwares-e-aplicativos/
+
+Sistemas sob medida, aplicativos iOS e Android, remodelagem de sistemas legados e integrações entre sistemas, do diagnóstico à sustentação.
+
+Desde 1997, do mainframe à nuvem
+# Projetos sob medida, remodelagem de legados e integração de serviços.
+Solicitar proposta Fale com um especialista
+Desenvolvemos sistemas e aplicativos totalmente sob medida, modernizamos tecnologias legadas e integramos plataformas para impulsionar a eficiência e a evolução do seu negócio.
+Advocacia Saúde Educação Financeiro Varejo Logística Indústria Seguros Imobiliário Automotivo Agronegócio Saneamento
+Aplicativos
+## Da ideia à loja, sem atalhos.
+Criamos aplicativos iOS e Android sob medida, do protótipo à publicação nas lojas, e remodelamos o app que você já tem, com interface nova, código atualizado e integração aos sistemas da empresa.
+- iOS
+- Android
+- Flutter
+- React Native
+- Swift
+- Kotlin
+Solicitar proposta Fale com um especialista
+- Sob medida nativo ou híbrido, até as lojas
+- Remodelagem interface e código novos
+- Integrado ao negócio APIs, ERP e CRM
+Sistemas
+## Sistemas sob medida, conectados ao que já existe.
+Desenvolvemos sistemas web e portais corporativos sob medida para o seu processo, remodelamos legados que travam a evolução e integramos ERPs, CRMs, bancos e APIs num fluxo único, sem retrabalho manual.
+- Java
+-.NET
+- APIs REST
+- Microsserviços
+- ERP
+- CRM
+Solicitar proposta Fale com um especialista
+- Sob medida sistemas web e portais
+- Remodelagem do COBOL e DB2 à nuvem
+- Integração dados sincronizados
+Sustentação
+## Operação estável, evolução contínua.
+Corrigimos gargalos críticos, eliminamos falhas recorrentes e sustentamos seus sistemas 24/7 com SLA rígido.
+- SLA 24/7
+- Observabilidade
+- Refatoração
+- Cloud
+- DevOps
+- QA
+Solicitar proposta Fale com um especialista
+- Monitoramento 24/7 ação preventiva
+- Código saudável fim de lentidão e bugs
+- Evolução constante entregas sem parar
+## Nossos produtos
+Produtos que a Rumo concebe, desenvolve e sustenta, com clientes ativos em diferentes setores.
+PriceFleet · Locadoras de veículos
+### Preço de locação calculado com dados financeiros reais
+Precificação baseada no valor residual projetado do veículo, com simulação de ROI, margem, fluxo de caixa e EBITDA.
+Conhecer o PriceFleet
+SGAE · Saneamento básico
+### Faturamento de água e esgoto no mesmo dia da leitura
+Plataforma web e mobile para autarquias e concessionárias, com app offline que comprova a leitura do hidrômetro por foto e GPS, agência virtual no WhatsApp e almoxarifado inteligente.
+Conhecer o SGAE
+DataCar · Inteligência de mercado automotivo
+### O mercado de veículos lido anúncio por anúncio, região por região
+Monitora anúncios e analisa preços por marca, modelo, versão, ano, quilometragem e região, com projeção de revenda, giro de estoque e indicadores de oferta e demanda. Para locadoras, concessionárias, revendas e gestores de frota, e integrado ao PriceFleet.
+Conhecer o DataCar
+demandas técnicas entregues com SLA de missão crítica
+Mais de 70.000
+- taxa de erro < 2%
+- especialistas seniores 70+
+- nota no Google 5.0
+Tecnologias
+## Stacks que sustentamos de ponta a ponta.
+De sistemas legados em mainframe a aplicações modernas em nuvem, tudo sustentado por uma equipe só.
+- Back-end Java sistemas corporativos
+- Back-end.NET Core APIs e serviços
+- Back-end Python APIs, dados e automação
+- Back-end PHP portais e sistemas web
+- Front-end JavaScript aplicações web
+- Front-end Angular sistemas web
+- Front-end React interfaces web e mobile
+- Legado COBOL mainframe
+- Legado IBM DB2 dados do mainframe
+- Bancos de dados SQL Server relacional
+- Bancos de dados Oracle relacional
+- Bancos de dados MySQL relacional
+- Bancos de dados PostgreSQL relacional
+- Bancos de dados MongoDB documentos
+- Nuvem e DevOps AWS nuvem pública
+- Nuvem e DevOps Google Cloud nuvem pública
+- Nuvem e DevOps Azure nuvem pública
+- Nuvem e DevOps Docker contêineres
+- Nuvem e DevOps Kubernetes orquestração
+- + Sua stack Não achou a sua? Fale com um especialista
+Desenvolvimento
+## Squads completos, do código ao deploy.
+Equipes multidisciplinares, com SM, PO, devs front e back, QA e DevOps, integração e entrega contínuas e desenvolvimento iterativo.
+PedidoController.java
+@RestController @RequestMapping ( "/pedidos") public class PedidoController { @GetMapping ( "/{id}") public Pedido buscar( @PathVariable Long id) { return servico.buscar(id); } }
+Contratação
+## Três formas de contratar. Um padrão de entrega.
+Escolha o modelo que combina com o seu projeto. Em todos, o time trabalha remoto, híbrido ou presencial.
+### Escopo fechado
+Para projetos com entregáveis definidos.
+Solicitar proposta
+- Entregáveis predefinidos
+- Diagnóstico gratuito antes da proposta
+- Escopo acertado no início
+### Time & Materials
+Para projetos que evoluem durante o caminho.
+Solicitar proposta
+- Contratação sob demanda
+- Esforço ajustado à necessidade
+- Prioridades revistas a cada ciclo
+### Squad dedicada
+Para projetos de ponta a ponta.
+Solicitar proposta
+- Equipe multidisciplinar completa
+- SM, PO, devs, QA e DevOps
+- Integração e entrega contínuas
+## Perguntas frequentes
+Não achou a sua? Escreva para o time e um especialista responde.
+comercial@rumosolucoes.com
+A Rumo opera sistemas de missão crítica nos setores financeiro, segurador, industrial e de saúde digital.
+Sim. Desde 2002, a Rumo atua em sistemas de missão crítica para bancos, fintechs e seguradoras.
+Sim. Entre eles, o PriceFleet, de precificação para locadoras de veículos, o SGAE, de gestão de água e esgoto, e o Genial, de controle de ponto digital.
+Vamos conversar
+## Pronto para tirar o seu projeto do papel?
+Conte o que você precisa. Antes da proposta, um especialista da Rumo faz um diagnóstico gratuito do seu projeto.
+Solicitar proposta Fale com um especialista
+
+---
+
+# Agentes de IA sob Medida para Empresas | Rumo Soluções
+
+Endereço: https://rumosolucoes.com/servicos/inteligencia-artificial/
+
+Agentes de IA construídos sob medida e integrados ao ERP, ao CRM e aos sistemas que a sua empresa já usa. Rumo AI, o braço de inteligência artificial da Rumo.
+
+Inteligência artificial · Rumo AI
+# Não usamos IA. Nós construímos com ela.
+Ecossistemas de agentes inteligentes construídos sob medida, que aprendem com os seus dados e seguem o seu processo.
+Quero meu diagnóstico
+n8n Google Drive JSON Gemini ChatGPT Outlook DeepSeek GitHub AWS Claude Code GitHub Copilot Cursor
+Enquanto muitos só usam ferramentas prontas, a Rumo constrói agentes de IA sob medida para a sua operação.
+88 % das empresas já usam IA em pelo menos uma área do negócio Fonte: McKinsey, The State of AI 2025
+17 % das empresas brasileiras usam aplicações de IA Fonte: Cetic.br, TIC Empresas 2025
+80 % dos atendimentos de rotina devem ser resolvidos por agentes de IA até 2029 Fonte: Gartner, 2025
+Na prática
+Um agente de IA atende o cliente no WhatsApp e registra a venda no CRM, sem ninguém da equipe tocar no teclado.
+Conversas e dados ilustrativos.
+Áreas de atuação
+Construímos agentes de IA para três áreas da operação. Escolha uma para ver os agentes.
+Converte leads via WhatsApp e Voz, entregando clientes prontos para o time comercial.
+Quero este agente
+Prospecção e engajamento automático no Instagram de forma humanizada e contínua.
+Quero este agente
+Otimiza o valor de produtos e serviços em tempo real com base em dados e comportamento de mercado.
+Quero este agente
+Cria e testa centenas de anúncios com foco em máxima conversão.
+Quero este agente
+## Como trabalhamos
+Do diagnóstico à evolução contínua, com a Rumo ao lado em cada etapa.
+## Perguntas frequentes
+Não achou a sua? Escreva para o time e um especialista responde.
+comercial@rumosolucoes.com
+Não. A Rumo conecta a IA a ERPs, CRMs e sistemas legados com uma integração não invasiva, sem reestruturar a infraestrutura e sem parar a operação.
+São pontos de partida. Cada agente é construído e treinado sob medida para o processo, os dados e os sistemas da sua empresa.
+Com a sua empresa. O ecossistema é seu, sem depender de plataformas de terceiros.
+WhatsApp, voz, e-mail e redes sociais, conforme o processo. Um mesmo agente pode atender em mais de um canal.
+Consultoria
+## Ainda não sabe o que automatizar?
+Agende uma reunião. Um especialista da Rumo mapeia com você o que dá para automatizar na sua empresa, sem custo.
+Agendar uma reunião Falar com um especialista
+
+---
+
+# Infraestrutura e Cibersegurança com NOC 24/7 | Rumo Soluções
+
+Endereço: https://rumosolucoes.com/servicos/infraestrutura/
+
+Suporte técnico, nuvem, servidores, redes, bancos de dados e cibersegurança num só time, com monitoramento 24/7/365 pelo NOC da Rumo.
+
+Infraestrutura e cibersegurança
+# Sua operação no ar, segura e monitorada 24 horas por dia.
+Suporte, nuvem, servidores, redes, bancos de dados e cibersegurança num só time, com monitoramento em tempo real pelo nosso NOC.
+Fale com um especialista Ver serviços
+Diagnóstico gratuito da sua infraestrutura. Uma avaliação prévia, sem custo, para entender o seu ambiente e indicar os próximos passos.
+Help desk Controle de acesso Nuvem Servidores Redes Bancos de dados Monitoramento 24/7 Pentest Hardening Firewall
+Por que cuidar da base
+## Criar um sistema é diferente de garantir que ele funcione com segurança, estabilidade e continuidade. A Rumo cuida do ambiente que mantém o seu negócio no ar.
+Infraestrutura
+## Tudo o que sustenta a sua operação, num só time.
+Do suporte do dia a dia à administração de nuvem, servidores, redes e bancos de dados.
+Nuvem ou on-premise O mesmo cuidado em qualquer ambiente.
+### Suporte técnico
+Resolução de incidentes e apoio técnico especializado, remoto ou presencial, para a operação não parar.
+### Nuvem
+Migração, configuração e administração de ambientes em AWS, Microsoft Azure e Google Cloud.
+### Servidores
+Atualização, manutenção e administração dos servidores que sustentam os seus sistemas.
+### Redes e conectividade
+Gerenciamento de redes para uma conexão rápida, estável e segura entre pessoas, sistemas e unidades.
+### Bancos de dados
+Sustentação de bancos como SQL Server, Oracle, PostgreSQL e MySQL, com administradores dedicados.
+### Acessos e segurança da informação
+Permissões definidas para cada pessoa e gestão da segurança da informação em todo o ambiente.
+Precisa de um profissional de infraestrutura dentro do seu time? Conheça a Terceirização
+Monitoramento em tempo real
+## O problema é tratado antes de virar crise.
+Seu ambiente fica sob o olhar do nosso NOC, com alertas e especialistas prontos para agir.
+### Monitoramento preventivo 24/7/365
+O NOC acompanha o ambiente o tempo todo, com ferramentas de observabilidade.
+### Resposta a incidentes
+Quando algo sai do normal, um especialista que conhece o seu ambiente entra em ação.
+### Disponibilidade como meta
+SLAs rígidos, com foco em disponibilidade ininterrupta dos seus sistemas.
+Cibersegurança
+## Seu ambiente protegido antes do ataque.
+Testamos, corrigimos e reforçamos a infraestrutura para que um ataque encontre a porta fechada.
+### Auditorias e pentests
+Testes de invasão e auditorias de segurança mostram onde o ambiente está exposto.
+### Hardening
+Configurações reforçadas em servidores, redes e sistemas para fechar brechas.
+### Vulnerabilidades e firewalls
+Correção de vulnerabilidades (CVEs) e implementação de WAFs e firewalls FortiGate.
+### Conformidade
+Processos em conformidade com a LGPD e com as práticas da ISO 27001.
+Como funciona
+## Do diagnóstico ao ambiente monitorado.
+Quatro passos, sem burocracia, do primeiro contato ao acompanhamento.
+- 01
+### Diagnóstico gratuito
+Um especialista avalia a sua estrutura e mapeia riscos e gargalos, sem custo.
+- 02
+### Plano sob medida
+Você recebe o que precisa ser feito, em que ordem, e escolhe como contratar.
+- 03
+### Implantação
+O time executa as correções, migrações e configurações combinadas.
+- 04
+### Monitoramento contínuo
+Com o ambiente em dia, o NOC passa a acompanhar tudo em tempo real.
+Quem cuida do seu ambiente
+## Gente que entende do seu ambiente, em cada frente.
+Cada parte da sua infraestrutura fica com o profissional certo, no nível de senioridade que ela pede.
+### Administrador de redes
+Cuida da rede e da conectividade entre pessoas, sistemas e unidades.
+### Especialista em cloud
+Migra, configura e administra ambientes em AWS, Azure e Google Cloud.
+### Suporte técnico especializado
+Resolve incidentes e dá o apoio técnico do dia a dia.
+### Administrador de banco de dados
+Sustenta os bancos de dados que guardam a sua operação.
+- Por hora ou por projeto
+- Sem vínculo recorrente
+- Remoto ou presencial
+- Direto com quem resolve
+## Perguntas frequentes
+Não achou a sua? Escreva para o time e um especialista responde.
+comercial@rumosolucoes.com
+Não. É uma avaliação prévia, sem custo, feita antes de qualquer contratação formal.
+Júnior, pleno, sênior e especialista ou líder, conforme a complexidade do seu ambiente.
+Não. A Rumo aplica as práticas e os padrões da ISO 27001 nos projetos e nas operações, sem a certificação da norma.
+Vamos conversar
+## Comece por um diagnóstico gratuito.
+Um especialista avalia a sua infraestrutura e indica o que precisa de atenção, sem custo e sem compromisso.
+Solicitar diagnóstico gratuito Falar com um especialista
+
+---
+
+# Outsourcing de TI para Bancos e Indústrias | Rumo Soluções
+
+Endereço: https://rumosolucoes.com/produtos/outsourcing/
+
+Outsourcing de TI da Rumo: especialistas seniores e squads ágeis alocados com corresponsabilidade pela operação, para bancos, seguradoras e indústrias.
+
+Serviço Rumo · Outsourcing de TI
+# Operações de missão crítica sustentadas por squads e especialistas.
+Especialistas seniores e squads ágeis alocados com corresponsabilidade pela operação, substituição rápida e o conhecimento do negócio preservado.
+Montar meu time Fale com um especialista
+Sobre o projeto
+## Uma parceira de continuidade tecnológica nos bastidores de grandes empresas.
+O Outsourcing de TI da Rumo aloca profissionais e squads de tecnologia sob o pilar da corresponsabilidade operacional. Em vez de só preencher vagas pontuais, a Rumo divide com o cliente a responsabilidade por sistemas complexos de missão crítica.
+Desde 2002, quando fechou o primeiro grande contrato bancário, a Rumo atua nos bastidores de bancos, fintechs, seguradoras e indústrias, com especialistas e squads multidisciplinares e substituição ágil de profissionais para evitar paradas.
+Serviços prestados
+## As frentes de uma alocação que não para.
+Composição do time, gestão da continuidade e preparo para a IA.
+### Composição e alocação
+Alocação individual de especialistas, como desenvolvedores, DBAs e arquitetos, ou squads multidisciplinares completos, com SM, PO, devs, QA e DevOps.
+### Gestão e continuidade
+Acompanhamento de performance, feedbacks estruturados e substituição rápida de profissionais, sem burocracia, para a operação não parar.
+### Inovação com IA
+Preparamos os profissionais alocados para construir, integrar e operar agentes de inteligência artificial dentro da operação do cliente.
+O desafio
+## Contratar, reter e repor sem parar a operação.
+Os gargalos de atração e de retenção de conhecimento no mercado de tecnologia.
+01
+### Contratação lenta
+Recrutar e validar especialistas seniores no mercado tradicional leva tempo, atrasa projetos e derruba a produtividade das equipes.
+02
+### Alto turnover e perda de conhecimento
+A rotatividade das equipes técnicas leva embora o conhecimento do negócio, obriga a treinar gente nova o tempo todo e estoura orçamentos.
+03
+### Cadeiras vazias
+A ausência de um profissional-chave sem backup técnico paralisa entregas e deixa sistemas de missão crítica expostos a falhas.
+A solução
+## Do processo seletivo ao time integrado.
+Como a Rumo sustenta a qualidade de cada alocação.
+01
+### Validação técnica
+O processo seletivo tem testes práticos e crivos técnicos conduzidos por arquitetos e tech leads experientes. O especialista chega à operação dominando a stack e pronto para atuar.
+02
+### Corresponsabilidade
+A Rumo acompanha a performance de perto e substitui o profissional rapidamente quando necessário. O sucesso da operação e a produtividade do time são responsabilidade dividida.
+03
+### Transição natural
+Onboarding ágil e integração em qualquer região do país, com trabalho remoto, híbrido ou presencial, conforme o modelo da operação.
+Os resultados
+## Times que entregam com segurança e ritmo.
+O impacto da alocação de squads e especialistas da Rumo na segurança e no ritmo das operações dos clientes.
+- 70k+ Demandas técnicas entregues
+- 2% De taxa de erro máxima nas entregas
+- 40+ Profissionais alocados ao mesmo tempo no maior cliente
+## Perguntas frequentes
+Não achou a sua? Escreva para o time e um especialista responde.
+comercial@rumosolucoes.com
+De 3 a 10 dias depois da definição do perfil.
+A Rumo faz a substituição sem burocracia e acompanha a performance de perto para a operação não parar.
+Não. Os profissionais não têm vínculo trabalhista com o cliente, e o time pode crescer ou diminuir quando a empresa quiser.
+Profissionais de análise, gestão, desenvolvimento e infraestrutura, do júnior ao especialista. Conheça a Terceirização
+Vamos conversar
+## Reforce o seu time sem parar a operação.
+Conte quais perfis você precisa e receba, com um especialista da Rumo, a proposta de alocação para a sua operação.
+Montar meu time Conheça a Terceirização
+
+---
+
+# PriceFleet: Precificação de Locação de Frota | Rumo Soluções
+
+Endereço: https://rumosolucoes.com/produtos/pricefleet/
+
+PriceFleet, a plataforma SaaS da Rumo que precifica a locação de frotas com valor residual projetado, simulação de ROI, margem e EBITDA e alçadas de aprovação.
+
+Produto Rumo · PriceFleet
+# Precificação inteligente que maximiza a rentabilidade de frotas.
+De planilhas e achismos para simulações financeiras em tempo real, com garantia de margem e segurança nos contratos de locação.
+Solicitar demonstração Conhecer o PriceFleet
+Sobre o projeto
+## Desenvolvemos a plataforma do zero para preencher uma lacuna do mercado de locação.
+Precificar uma frota sempre foi complexo. Com bases do mercado automotivo e as variáveis de manutenção, o sistema precisa dar segurança à negociação de cada veículo, de forma rápida e automatizada.
+Criamos uma solução SaaS escalável, com uma jornada fluida num wizard passo a passo, que integra de ponta a ponta o comercial, o financeiro e as operações do ciclo do ativo.
+Serviços prestados
+## As frentes que estruturaram a plataforma.
+Engenharia e produto, da concepção às integrações.
+### Análise e concepção
+Mapeamos o mercado de locação de frotas e as principais dores operacionais. A partir da modelagem do problema, estruturamos os requisitos de negócio e projetamos uma solução focada em governança de dados e controle de margens.
+### Arquitetura e desenvolvimento
+Construímos o sistema do zero, com arquitetura escalável em React, Node.js e AWS, e um wizard que simplifica cálculos complexos, a integração de seguros e as projeções de depreciação.
+### Automação e integrações
+Eliminamos tarefas manuais com integrações nativas às bases de mercado (FIPE e DataCar) e aos sistemas de gestão de frotas (Locavia e BlueFleet), para decidir em tempo real.
+O desafio
+## O gargalo das locadoras estava na precificação.
+Faltava uma plataforma central e inteligente para gerenciar o ciclo dos ativos da frota.
+01
+### Dependência de planilhas e processos manuais
+A precificação era feita em planilhas dispersas e sujeitas a erros graves, o que dificultava a rastreabilidade e a consistência das propostas comerciais.
+02
+### Decisões baseadas em achismo
+Os preços saíam de tabelas engessadas ou da intuição, sem considerar a depreciação real, o valor residual futuro e os deflatores de desgaste.
+03
+### Áreas da empresa desconectadas
+Sem integração entre comercial, financeiro e operações (compra, manutenção e venda do veículo), as propostas demoravam e os prejuízos passavam despercebidos.
+A solução
+## Da cotação à aprovação, tudo num fluxo só.
+Telas reais do PriceFleet em operação.
+01
+### Wizard de precificação
+Um fluxo linear em seis etapas guia o usuário: Dados Gerais, Condições do Contrato, Dados do Veículo, Projeção Residual, Precificação e Revisão. Assim, nenhum dado fica de fora e nenhum custo operacional é esquecido.
+02
+### Projeção de valor residual
+Um motor de cálculo estima a depreciação real do ativo com dados de mercado e deflatores dinâmicos, como a quilometragem contratada, o tipo de utilização e o risco de facelift do modelo.
+03
+### Simulação e alçadas
+ROI, margem de contribuição, EBITDA e fluxo de caixa projetado entram no fechamento da proposta. Se a margem fica abaixo do limite da empresa, o sistema dispara alertas e o fluxo de aprovação dos diretores.
+Os resultados
+## Mais velocidade, controle e contratos fechados.
+O impacto de centralizar a inteligência de precificação e automatizar os cálculos, no desempenho comercial e financeiro das locadoras.
+- 90% Redução no tempo de elaboração de propostas
+- 100% De rastreabilidade e governança das margens
+- 23% Aumento na taxa de conversão de contratos
+## Perguntas frequentes
+Não achou a sua? Escreva para o time e um especialista responde.
+comercial@rumosolucoes.com
+Para locadoras de veículos de médio e grande porte, com frotas acima de 200 veículos.
+Da tabela FIPE e do DataCar Navigator, a plataforma de inteligência de mercado automotivo da Rumo, que analisa os anúncios de veículos por modelo, versão, ano, quilometragem e região.
+Sim. O PriceFleet nasceu na fábrica de software da Rumo, que cria plataformas sob medida do zero. Conheça Softwares e Aplicativos
+Vamos conversar
+## Precifique cada contrato com margem garantida.
+Agende uma demonstração e veja como o PriceFleet calcula uma proposta, do valor residual do veículo à aprovação da margem.
+Solicitar demonstração Conhecer o site do PriceFleet
+
+---
+
+# DataCar: Inteligência de Preço de Veículos | Rumo Soluções
+
+Endereço: https://rumosolucoes.com/produtos/datacar/
+
+DataCar Navigator, a plataforma da Rumo que transforma anúncios de veículos em inteligência de preço: média por região, comparativo FIPE, giro e depreciação.
+
+Produto Rumo · DataCar Navigator
+# Inteligência de mercado que transforma anúncios em preço.
+De pesquisas manuais e planilhas dispersas para dashboards em tempo real, com preço médio, depreciação, giro e comparativo FIPE por modelo, versão e região.
+Solicitar demonstração Conhecer o DataCar
+Sobre o projeto
+## Desenvolvemos o DataCar do zero para transformar anúncios em precificação regionalizada.
+Locadoras, frotistas, concessionárias e revendas tinham o mesmo problema: definir o preço certo de um veículo exigia horas de pesquisa em portais, consulta manual de tabelas e decisões por percepção, sem dados estruturados.
+Criamos uma plataforma web que coleta anúncios de veículos em larga escala, valida os dados por regras de negócio e entrega dashboards com sugestão de preço, tempo de giro, matriz de depreciação e integração via API.
+Serviços prestados
+## As frentes que entregaram o DataCar.
+Engenharia de dados e produto, da coleta à API.
+### Análise e concepção
+Mapeamos como as empresas precificam veículos e encontramos os gargalos: pesquisas repetitivas, dados fragmentados e nenhuma visão regional. Com esse diagnóstico, estruturamos a arquitetura de dados e os requisitos do sistema.
+### Motor de coleta e validação
+Construímos do zero a coleta de anúncios em larga escala, com uma validação que descarta dados incoerentes, preços fora da realidade e informações inconsistentes. É o que garante a confiança nos indicadores.
+### Dashboards e API
+Criamos dashboards com preço médio, comparativo FIPE, tempo de giro, termômetro de liquidez e matriz de depreciação, e levamos os dados por API aos ERPs, às plataformas de frota e às ferramentas analíticas dos clientes.
+O desafio
+## O preço dos veículos era decidido no escuro.
+Sem dados estruturados, sem visão regional e com alto custo de pesquisa manual.
+01
+### Pesquisa de mercado lenta e repetitiva
+As equipes consultavam portais, tabelas e referências avulsas, um veículo por vez. Um processo demorado, sujeito a erros e impossível de escalar para grandes frotas.
+02
+### Precificação sem visão regional
+O valor de um mesmo veículo varia por estado, quilometragem e versão. Sem dados regionais, as decisões saíam de médias nacionais pouco representativas da realidade de cada empresa.
+03
+### Desvalorização sem previsibilidade
+Frotistas e locadoras precisam projetar o valor residual para planejar a renovação da frota e a margem de venda. Sem uma matriz de depreciação confiável, as projeções ficavam expostas a erros graves.
+A solução
+## Do anúncio ao preço sugerido, tudo num painel só.
+Telas reais do DataCar Navigator em operação.
+01
+### Inteligência de preço em tempo real
+O DataCar valida milhares de anúncios por semana e mostra o preço médio anunciado, o comparativo com a Tabela FIPE e o preço público do 0 km, por modelo, versão, ano, quilometragem e estado. Preço anunciado não é preço negociado: é a referência do mercado para a negociação.
+02
+### Giro e liquidez do veículo
+O termômetro de giro classifica a liquidez do modelo em tempo real. A dispersão cruza preço e quilometragem para mostrar se o veículo está bem posicionado, e o tempo médio de venda indica quando ajustar o preço antes que o ativo perca mais valor.
+03
+### Matriz de depreciação
+A matriz simula a desvalorização por marca, modelo, versão e categoria ao longo do tempo e dá base de mercado à projeção do valor residual. Frotistas e locadoras planejam a renovação da frota e a margem de venda com mais precisão.
+Os resultados
+## Preço decidido com dados reais do mercado.
+O impacto de automatizar a inteligência de preço no comercial e no financeiro de locadoras, frotistas e concessionárias.
+- 1M+ Anúncios analisados por ciclo de mineração
+- 100% Das decisões de preço baseadas em dados reais
+- 0 Horas de pesquisa manual para precificar
+## Perguntas frequentes
+Não achou a sua? Escreva para o time e um especialista responde.
+comercial@rumosolucoes.com
+Para locadoras, concessionárias, revendas e gestores de frotas, nas decisões de compra e venda de veículos.
+A FIPE é uma referência média nacional. O DataCar analisa o comportamento do mercado pelos anúncios, com as características de cada veículo e as particularidades de cada região.
+Sim. O DataCar é a fonte de inteligência de mercado do PriceFleet, a plataforma da Rumo que precifica a locação de frotas. Conheça o PriceFleet
+Sim. O DataCar nasceu na fábrica de software da Rumo, que cria plataformas sob medida do zero. Conheça Softwares e Aplicativos
+Vamos conversar
+## Defina o preço de cada veículo com dados do mercado.
+Agende uma demonstração e veja como o DataCar Navigator mostra o preço anunciado, o giro e a depreciação do modelo que você quer comprar ou vender.
+Solicitar demonstração Conhecer o site do DataCar
+
+---
+
+# SGAE: Sistema para Saneamento Básico | Rumo Soluções
+
+Endereço: https://rumosolucoes.com/produtos/sgae/
+
+SGAE, o sistema da Rumo para autarquias e concessionárias de saneamento: leitura offline com foto e GPS, faturamento no mesmo dia e agência virtual no WhatsApp.
+
+Produto Rumo · SGAE
+# Gestão de água e esgoto digital, do campo ao boleto.
+De anotações em papel e leituras estimadas para um sistema 100% digital, com registro fotográfico, emissão automática de boletos e integração bancária em tempo real.
+Solicitar demonstração Fale com um especialista
+Sobre o projeto
+## Desenvolvemos o SGAE do zero para conectar campo, cobrança e cidadão.
+A gestão de água e esgoto sempre dependeu de processos manuais: leituras estimadas, anotações em papel, digitação no escritório e filas de atendimento. O resultado era arrecadação comprometida, inadimplência alta e desconfiança do cidadão.
+Criamos uma solução SaaS de ponta a ponta, que liga o app dos leituristas ao painel administrativo web e à infraestrutura bancária, da coleta da leitura à baixa do pagamento.
+Serviços prestados
+## As frentes que entregaram o SGAE.
+Engenharia e produto, do diagnóstico às integrações.
+### Análise e concepção
+Mapeamos as dores operacionais de concessionárias e autarquias de saneamento. A partir do diagnóstico, estruturamos os requisitos e projetamos uma arquitetura que liga campo, gestão e cidadão num único fluxo digital.
+### Arquitetura e desenvolvimento
+Construímos o sistema do zero: app mobile para os leituristas que funciona sem internet, painel web administrativo e APIs de integração bancária.
+### Automação e integrações
+Ligamos o faturamento direto ao banco, com boletos registrados automaticamente, e levamos o autoatendimento do cidadão para o WhatsApp.
+O desafio
+## O saneamento dependia de papel e estimativa.
+Um mercado inteiro preso a processos desconectados, com impacto direto na arrecadação e na confiança do cidadão.
+01
+### Leituras imprecisas e sem comprovação
+Medições puladas por portão fechado ou estimadas de forma incorreta geravam subcobrança, reduziam a arrecadação e criavam conflitos com moradores que não reconheciam as contas.
+02
+### Processos manuais e desconectados
+Anotação em papel no campo, digitação no escritório e boletos gerados dias depois da leitura: um ciclo lento, sujeito a erros e incapaz de acompanhar o volume de uma autarquia municipal.
+03
+### Cidadão sem acesso e sem transparência
+Sem canais digitais, o morador enfrentava filas presenciais ou centrais telefônicas congestionadas para pedir segunda via, consultar débitos ou abrir ordens de serviço.
+A solução
+## Do hidrômetro ao WhatsApp, tudo num sistema só.
+Telas reais do SGAE em operação.
+01
+### App de leitura offline
+O leiturista registra a leitura com foto obrigatória do hidrômetro e geolocalização automática, mesmo sem internet. Os dados sincronizam com a nuvem assim que a conexão volta, e cada medição fica rastreável.
+02
+### Faturamento no mesmo dia
+Depois da validação do gestor no painel web, o sistema calcula o consumo, aplica as tarifas parametrizadas da concessionária e emite os boletos com registro bancário no mesmo dia da leitura.
+03
+### Agência virtual no WhatsApp
+O cidadão pede segunda via, consulta débitos e recebe avisos de falta de água ou vazamento pelo WhatsApp. As ordens de serviço vão para o celular dos técnicos, e o morador acompanha o status sem fila nem ligação.
+Os resultados
+## Leitura comprovada e cobrança no mesmo dia.
+O impacto da digitalização de ponta a ponta na operação de saneamento de autarquias como a AMSJA, de São José de Almeida, e a VESAN, de Sete Lagoas.
+- 100% Das leituras com foto e GPS comprovados
+- 1 Dia para emitir o boleto após a leitura
+- 10+ Anos atendendo autarquias municipais
+## Perguntas frequentes
+Não achou a sua? Escreva para o time e um especialista responde.
+comercial@rumosolucoes.com
+Para autarquias municipais e concessionárias de saneamento básico.
+Sim. O sistema tem um módulo de almoxarifado inteligente, com o estoque e a movimentação de materiais.
+Sim. O SGAE nasceu na fábrica de software da Rumo, que cria plataformas sob medida do zero. Conheça Softwares e Aplicativos
+Vamos conversar
+## Leve o SGAE para a sua autarquia.
+Agende uma demonstração e veja, com um especialista da Rumo, como o sistema funciona na rotina de uma autarquia ou concessionária de saneamento.
+Solicitar demonstração Conheça Softwares e Aplicativos
+
+---
+
+# Genial: Sistema de Controle de Ponto por App | Rumo Soluções
+
+Endereço: https://rumosolucoes.com/produtos/genial/
+
+Genial, o sistema de controle de ponto da Rumo: marcação por app com GPS, QR Code e lista coletiva, banco de horas calculado e fechamento do mês em minutos.
+
+Produto Rumo · Genial
+# Controle de ponto digital que fecha o mês em minutos.
+De planilhas Excel e furos de ponto para uma plataforma web e mobile, com marcação geolocalizada, banco de horas calculado e ajustes pelo WhatsApp.
+Quero um sistema assim Fale com um especialista
+Sobre o projeto
+## Criamos o Genial em 2017 para acabar com o fechamento manual da folha.
+Antes do Genial, fechar o mês na Rumo custava dias de trabalho da gestão de RH: lançamentos digitados em planilhas Excel lentas, fórmulas frágeis e correções sem fim antes de a folha seguir para a contabilidade.
+Levamos toda essa lógica para um sistema web e mobile. Desde então, o Genial controla a jornada, o banco de horas e a frequência de todo o time da Rumo, no uso de todos os dias.
+Serviços prestados
+## As frentes que entregaram o Genial.
+Engenharia de regras, produto multiplataforma e IA.
+### Mapeamento das regras
+Mapeamos as regras de escala, horas extras e banco de horas que viviam nas planilhas e as transformamos num motor de cálculo confiável, na nuvem.
+### Web, Android e iOS
+Criamos o sistema web para gestores e colaboradores e os apps nativos para Android e iOS, com coleta de GPS para quem marca o ponto fora do escritório.
+### Integração com a Sófi
+Ligamos o Genial à Sófi, a assistente virtual da Rumo, para que pendências e justificativas de ponto também cheguem pelo WhatsApp.
+O desafio
+## O fechamento do mês dependia de planilhas.
+Dias de digitação, fórmulas que erravam e nenhum controle de quem trabalhava fora do escritório.
+01
+### Dias de trabalho no fechamento
+A gestão de RH passava vários dias digitando e corrigindo lançamentos, e a folha chegava atrasada à contabilidade.
+02
+### Erros de fórmula e furos de ponto
+Fórmulas manuais erravam o cálculo das horas extras, e cada marcação esquecida virava retrabalho de correção.
+03
+### Sem rastro de quem trabalha fora
+Com parte do time em campo ou em home office, o ponto era registrado sem geolocalização e sem trilha de auditoria.
+A solução
+## Do registro do ponto ao mês aprovado.
+Telas reais do Genial em operação.
+01
+### Marcação em segundos, de onde o time estiver
+O colaborador marca o ponto pelo app com geolocalização, por QR Code no escritório ou na lista coletiva das equipes de campo. Tudo sincroniza na nuvem em tempo real, e o app mostra o saldo do dia e o banco de horas.
+02
+### Fechamento calculado pelo sistema
+O painel do RH apura saldos, horas extras e banco de horas na hora, com a aprovação de atestados e correções no mesmo lugar. O fechamento que levava dias passou a sair em minutos.
+03
+### Cada ajuste com data, hora e autor
+Inclusões, exclusões e aprovações ficam registradas do lançamento ao envio para o RH. Quando falta uma marcação, o colaborador recebe o alerta e pede o ajuste pela Sófi, no WhatsApp, e o pedido entra no mesmo fluxo.
+Os resultados
+## O fechamento do mês de dias para minutos.
+Com a jornada toda digital, o RH deixou a digitação de lado e passou a cuidar do que é estratégico, com mobilidade e transparência para o time.
+- 100% Do time da Rumo com a jornada controlada pelo Genial
+- 0 Erros de fórmula no cálculo de horas extras e banco de horas
+- 24/7 De disponibilidade na nuvem para marcar e consultar o ponto
+## Perguntas frequentes
+Não achou a sua? Escreva para o time e um especialista responde.
+comercial@rumosolucoes.com
+Não. O Genial é uma ferramenta interna da Rumo, em uso diário desde 2017 por todo o time.
+Sim. A Rumo trabalha em modelo 100% remoto, e o Genial controla a jornada de cada pessoa de onde ela estiver.
+É a assistente virtual da Rumo, com foco no WhatsApp. Além do Genial, ela atende outros sistemas da Rumo e de clientes e entende áudios, prints e PDFs antes de passar a conversa para um especialista.
+Sim. O Genial nasceu na fábrica de software da Rumo, que cria sistemas sob medida do zero, das regras de cálculo aos apps. Conheça Softwares e Aplicativos
+Vamos conversar
+## Leve o controle de jornada para o digital.
+Conte como funciona o ponto na sua empresa e veja, com um especialista da Rumo, como seria um sistema sob medida para a sua jornada.
+Quero um sistema assim Conheça Softwares e Aplicativos
+
+---
+
+# Agente de RH: Triagem de Currículos com IA | Rumo Soluções
+
+Endereço: https://rumosolucoes.com/produtos/agente-rh/
+
+Agente de RH da Rumo AI: triagem de currículos, qualificação de candidatos pelo WhatsApp e agendamento de entrevistas, com o RH no controle das decisões.
+
+Rumo AI · Agente de RH
+# Do recrutamento manual a um agente de IA que tria e agenda.
+Triagem de currículos, qualificação pelo WhatsApp e agendamento de entrevistas automáticos, com o RH no controle de cada decisão.
+Quero um agente assim Fale com um especialista
+Sobre o projeto
+## Criamos o Agente de RH do zero para automatizar o funil de seleção.
+Vagas de alto volume, como as operacionais e administrativas, recebem centenas de currículos. A triagem manual e a demora no primeiro contato tomam o tempo do RH e fazem a empresa perder bons candidatos.
+A Rumo desenhou uma solução sob medida em que a IA trabalha como copiloto: lê os currículos, qualifica os finalistas pelo WhatsApp e propõe os horários de entrevista, enquanto as decisões ficam com o time de RH. O ecossistema é do cliente, sem depender de plataformas de terceiros.
+Serviços prestados
+## As frentes que estruturaram o agente.
+Processo, inteligência artificial e automação da comunicação.
+### Análise do funil
+Mapeamos cada fase do recrutamento e os gargalos da operação, e reunimos as candidaturas de todos os canais numa base única.
+### Desenvolvimento da IA
+Criamos o orquestrador dos agentes, com respostas em formato estruturado e regras de proteção nos prompts, para manter a operação segura e evitar respostas inventadas.
+### Automação da comunicação
+Automatizamos a conversa com os candidatos pelo WhatsApp e a consulta à agenda do recrutador, para não marcar entrevistas em horários ocupados.
+O desafio
+## O RH soterrado por currículos.
+Triagem manual, contato lento e agenda desorganizada nas contratações de alto volume.
+01
+### Sobrecarga de triagem manual
+Vagas operacionais e administrativas recebem mais de 500 currículos num único dia. Ler perfil por perfil consumia o tempo que o RH deveria dedicar ao que é estratégico.
+02
+### Lentidão no primeiro contato
+Levava dias para começar a qualificar os candidatos pré-aprovados. Nesse intervalo, o interesse caía e a vaga demorava mais a fechar.
+03
+### Desorganização e furos de agenda
+Candidaturas duplicadas em canais diferentes e erros ao propor horários geravam conflitos constantes na agenda do recrutador.
+A solução
+## Do currículo recebido à entrevista marcada.
+Telas ilustrativas das três etapas do agente.
+01
+### Triagem e ingestão
+Cada candidatura chega, o currículo é guardado e a IA faz a triagem. Os perfis aderentes ganham um card no pipeline do RH, com um resumo escrito pela IA.
+02
+### Qualificação pelo WhatsApp
+Quando o RH move o card, o agente começa a conversa no WhatsApp com as perguntas essenciais, como pretensão salarial, experiência e disponibilidade, e entrega um relatório estruturado.
+03
+### Agendamento inteligente
+Para os aprovados, o agente consulta a agenda do recrutador em tempo real e só propõe horários livres, dentro do horário comercial e fora dos fins de semana.
+Os resultados
+## Centenas de currículos triados no mesmo dia.
+O RH deixa a triagem manual de lado e passa a decidir com os candidatos já qualificados e as entrevistas marcadas.
+- 500+ Currículos triados e organizados por dia
+- 3 Etapas automatizadas: triagem, qualificação e agendamento
+## Perguntas frequentes
+Não achou a sua? Escreva para o time e um especialista responde.
+comercial@rumosolucoes.com
+Não. A IA trabalha como copiloto: faz a triagem, a primeira conversa e a proposta de horário, e as decisões continuam com o time de RH.
+Sim. O ecossistema é do cliente, sem depender de plataformas de recrutamento de terceiros.
+Pelo WhatsApp. O agente faz as perguntas da qualificação e devolve ao RH um relatório estruturado de cada candidato.
+Sim. A Rumo AI cria agentes sob medida para atendimento, vendas e operações. Conheça Inteligência Artificial
+Vamos conversar
+## Leve um agente de IA para o seu RH.
+Conte como funciona o recrutamento na sua empresa e veja, com um especialista da Rumo, como seria um agente sob medida para o seu funil.
+Quero um agente assim Conheça Inteligência Artificial
+
+---
+
+# Case: App de Telemedicina Veterinária | Rumo Soluções
+
+Endereço: https://rumosolucoes.com/produtos/telemedicina-veterinaria/
+
+Case de telemedicina veterinária: a Rumo redesenhou um app legado e o levou ao Brasil e aos EUA, com consulta por vídeo 24h e receita com assinatura digital.
+
+Case Rumo · Telemedicina Veterinária
+# Do app legado à telemedicina veterinária 24h.
+Reconstruímos a base do app, levamos a consulta por vídeo a dois países e criamos receitas com assinatura digital, sem parar o atendimento.
+Quero um app assim Fale com um especialista
+Sobre o projeto
+## Redesenhamos um app legado e criamos uma telemedicina veterinária bilíngue.
+O cliente chegou à Rumo com um app de telemedicina veterinária que funcionava, mas era instável: travava nos picos de acesso, tinha a interface desatualizada e não estava pronto para outros mercados. A missão era refazer o sistema sem interromper os clientes ativos e sem perder o histórico de tutores e pets.
+Refizemos a base técnica, levamos o app aos Estados Unidos com atendimento em português e inglês e criamos recursos clínicos como a receita com assinatura digital certificada ICP-Brasil e os documentos de viagem para pets, com suporte técnico contínuo.
+Serviços prestados
+## As frentes que levaram o app a dois países.
+Engenharia do app, expansão internacional e recursos clínicos.
+### Redesenho do app legado
+Diagnóstico da arquitetura e reengenharia do sistema: nova interface para Android, iOS e web, banco de dados estável e monitoramento da nuvem para manter as videochamadas no ar 24 horas.
+### Expansão internacional
+App em português e inglês, com o tutor atendido por um veterinário no idioma que escolheu, e publicação nas lojas do Brasil e dos Estados Unidos.
+### Recursos clínicos digitais
+Receitas com assinatura digital certificada ICP-Brasil, aceitas em farmácias, e documentos de viagem para pets, com suporte técnico contínuo.
+O desafio
+## Um app frágil para um mercado maior.
+Base instável, nenhuma presença fora do Brasil e nenhum jeito de emitir documentos clínicos com validade legal.
+01
+### Base legada instável e sem escala
+O app travava nos picos de conexões simultâneas, o banco de dados falhava e a interface estava ultrapassada. Era preciso reconstruir tudo sem parar o atendimento e sem perder os dados.
+02
+### Barreiras de idioma e de mercado
+Para chegar aos Estados Unidos, o app precisava atender em inglês, deixar o tutor escolher o idioma antes da consulta e cumprir as regras das lojas dos dois países.
+03
+### Receitas sem validade jurídica
+Sem assinatura digital certificada, a receita emitida na consulta por vídeo não valia na farmácia, e o veterinário não podia prescrever medicamentos.
+A solução
+## Da videochamada à receita na farmácia.
+Telas do app que a Rumo redesenhou.
+01
+### Videochamada 24h sem agendamento
+O motor de vídeo foi refeito para muitas conexões ao mesmo tempo, com baixa latência mesmo em redes móveis. O tutor tocava em iniciar atendimento, escolhia o idioma e falava na hora com um veterinário de plantão, de dia ou de noite.
+02
+### Expansão internacional
+O app foi publicado nas lojas do Brasil e dos Estados Unidos, em português e inglês, e ligava cada tutor a um veterinário que falava o idioma escolhido antes da chamada.
+03
+### Receitas com validade jurídica
+O módulo de assinatura digital certificada ICP-Brasil deu validade às receitas emitidas na consulta por vídeo, aceitas em farmácias físicas e online. O mesmo app emitia os documentos de viagem para pets.
+Os resultados
+## Um app estável, em dois países.
+Do app legado ao lançamento homologado no Brasil e nos Estados Unidos, com atendimento a qualquer hora do dia.
+- 2 Países com lançamento homologado: Brasil e Estados Unidos
+- 24h De consulta por vídeo, sem agendamento
+- 2 Idiomas de atendimento: português e inglês
+## Perguntas frequentes
+Não achou a sua? Escreva para o time e um especialista responde.
+comercial@rumosolucoes.com
+Não. É a plataforma de telemedicina veterinária de um cliente. A Rumo redesenhou o app legado e cuidou da evolução e do suporte técnico.
+Por vídeo, 24 horas e sem agendamento: o tutor escolhia o idioma e era atendido na hora por um veterinário de plantão.
+Valia nas farmácias físicas e online que aceitam receita digital, porque levava a assinatura certificada ICP-Brasil do veterinário.
+Sim. A fábrica de software da Rumo redesenha apps legados e cria aplicativos do zero, da arquitetura à publicação nas lojas. Conheça Softwares e Aplicativos
+Vamos conversar
+## Leve o seu app a um novo patamar.
+Conte o desafio do seu aplicativo e veja, com um especialista da Rumo, como modernizar a base e levar o produto a novos mercados.
+Quero um app assim Conheça Softwares e Aplicativos
+
+---
+
+# Sobre a Rumo: História, Cultura e ISO 9001 | Rumo Soluções
+
+Endereço: https://rumosolucoes.com/sobre/
+
+A Rumo Soluções desde 1997: nossa história, a cultura de RH e liderança presentes, o Rumo em Movimento, 4 anos seguidos no GPTW e certificação ISO 9001.
+
+Sobre a Rumo · desde 1997
+# Desde 1997, formando as pessoas que movem a tecnologia.
+Quase três décadas em sistemas que não podem parar, com o mesmo foco: quem faz a entrega.
+Conheça nossa história Ver nossa cultura
+Segmentos em que já atuamos
+Telemedicina Telemedicina veterinária Saneamento básico Bancos e Seguradoras Financeiro Recursos Humanos Automobilístico Administrativo
+Nossa história
+## Quase três décadas no centro da operação.
+### Começo no mainframe
+1997
+A Rumo nasce atendendo a demanda de serviços de mainframe oferecidos pela IBM, em arquiteturas corporativas pesadas.
+### O primeiro grande banco
+2002
+Primeiro grande contrato bancário e a consolidação em sistemas de missão crítica para bancos e seguradoras.
+### Fábricas de software
+2004
+Fábrica de Software da Seguradora Minas Brasil e do Banco Mercantil do Brasil, junto com a formalização da empresa.
+### Parcerias globais
+2009
+Início das parcerias estratégicas com a IBM e a Avnet Technologies, nomes de peso na tecnologia corporativa.
+### Reconhecimento lá fora
+2011
+A Rumo conquista o reconhecimento de 4ª melhor solução de sistemas no maior evento de software do mundo.
+### O primeiro produto
+2017
+Nasce o nosso primeiro produto próprio, um controle de ponto criado para resolver um gargalo do nosso próprio RH.
+### Remoto antes da pressa
+2020
+O modelo 100% remoto ganha escala com uma gestão distribuída que já estava consolidada antes da pandemia.
+### Telemedicina no mundo
+2024
+Lançamos um aplicativo de telemedicina veterinária 24 horas, homologado no Brasil e nos Estados Unidos.
+### Nasce a Rumo AI
+2025
+A vertical de inteligência artificial coloca agentes em produção e lança um novo produto SaaS da Rumo.
+Nossa cultura
+## Aqui, o RH e a liderança estão por perto.
+Ninguém cresce sozinho na Rumo. O RH acompanha cada pessoa no dia a dia, a liderança dá retorno o tempo todo e as ações acontecem ao longo do ano inteiro.
+### Plano de carreira
+Um caminho claro para crescer, construído junto com cada pessoa.
+### Feedback constante
+Retorno da liderança no dia a dia, e não só na avaliação do fim do ano.
+### Treinamentos internos
+A Rumo Academy forma quem chega, nivela o time e atualiza analistas e líderes.
+### Benefícios
+Mais de 20 benefícios pensados para a vida dentro e fora do trabalho.
+### RH sempre presente
+Um RH acessível, que acompanha cada pessoa de perto e responde rápido.
+Ações internas
+## Cuidar da vida o ano inteiro.
+Datas que viram encontro, conversas sobre saúde mental e surpresas que chegam no meio do expediente.
+Saúde e bem-estar · desde 2023
+## Rumo em Movimento, o nosso maior case interno.
+Programando um novo estilo de vida.
+O programa nasceu em 2023, depois da pandemia, para aproximar o time e cuidar da saúde mental e física. Uma vez por ano, quem se inscreve, de forma voluntária, entra numa equipe e encara três meses de desafios físicos e nutricionais. Cada participante recebe um kit com uniforme, garrafinha e outros itens.
+4
+edições, uma por ano
++100 kg
+de gordura corporal eliminados na 2ª edição
++70%
+do custo pago pela Rumo, sem fins lucrativos
+### Como funciona
+#### Equipes
+Os participantes formam times equilibrados, que se apoiam do começo ao fim.
+#### Metas com nutricionista
+Avaliação física, dieta personalizada e reavaliação no fim da jornada.
+#### Registros
+Cada treino é registrado e validado no grupo do time, semana a semana.
+#### Desafios
+Desafios semanais e relâmpago mantêm todo mundo em movimento.
+#### Encontros
+Experiências imersivas na natureza, no esporte e em treinos funcionais, com o time reunido.
+#### Premiação
+Cada meta vale pontos. O 1º colocado ganha R$ 1.500, o 2º, R$ 500, e o 3º, R$ 250.
+Great Place to Work
+## Entre as melhores para trabalhar do Brasil e de Minas.
+Quatro anos seguidos de certificação, medida pela pesquisa que o próprio time responde.
+Brasil
+Uma das melhores empresas para trabalhar do país.
+4
+anos seguidos certificada pelo GPTW.
+Minas Gerais
+Uma das melhores empresas para trabalhar do estado.
+Qualidade certificada
+## ISO 9001:2015
+É a norma internacional de gestão da qualidade. Na prática, garante que cada projeto siga processos definidos, medidos e revisados, para que a entrega não dependa da sorte nem de uma pessoa só.
+Conheça a Política de Qualidade
+Cada projeto segue um caminho documentado, do planejamento à entrega e à sustentação.
+O ciclo PDCA (planejar, fazer, checar e agir) revisa o que funciona e corrige o que não funciona.
+Auditoria interna estruturada e avaliação externa da certificadora, que renova o certificado.
+Projeto e desenvolvimento de serviços de TI e automação, sustentação de sistemas e fornecimento de mão de obra especializada.
+Produtos próprios
+## Produtos que nasceram de problemas reais.
+Criamos, desenvolvemos e sustentamos nossos próprios sistemas, usados todos os dias por empresas de vários setores.
+PriceFleet · Locação de veículos
+### Preço de locação calculado com dados financeiros reais
+Precificação pelo valor residual projetado do veículo, com simulação de ROI, margem, fluxo de caixa e EBITDA.
+Conhecer o PriceFleet
+SGAE · Saneamento básico
+### Faturamento de água e esgoto no mesmo dia da leitura
+App offline que comprova a leitura do hidrômetro por foto e GPS, com agência virtual no WhatsApp.
+Conhecer o SGAE
+DataCar · Mercado automotivo
+### O mercado de veículos lido anúncio por anúncio
+Preço por marca, modelo, versão, ano, quilometragem e região, com projeção de revenda e giro de estoque.
+Conhecer o DataCar
+Genial · Recursos Humanos
+### Controle de ponto que fecha o mês em minutos
+Marcação por app com GPS, QR Code e lista coletiva, com banco de horas e horas extras calculados na hora.
+Conhecer o Genial
+#TimeRumo
+## Quer fazer parte dessa história?
+Mande seu currículo para o time. Quando surgir uma vaga com o seu perfil, a gente conversa.
+Trabalhe conosco Fale com o comercial
+
+---
+
+# Política de Qualidade: Certificação ISO 9001 | Rumo Soluções
+
+Endereço: https://rumosolucoes.com/sobre/politica-de-qualidade/
+
+Política de Qualidade da Rumo Soluções: foco no cliente, melhoria contínua, valorização humana e proteção de dados, com certificação ISO 9001.
+
+Política de Qualidade
+# Qualidade que constrói confiança
+Nossa política reflete o compromisso com a excelência em cada processo, entrega e relacionamento que construímos.
+Conheça nossos pilares
+Com a Rumo
+## Processos garantem excelência em cada entrega.
+Nossa gestão da qualidade combina processos padronizados, monitoramento contínuo e análise de riscos, garantindo conformidade e resultados em cada projeto.
+Veja na prática
+## Política da Qualidade
+### Qualidade e Foco no Cliente
+Atender plenamente aos requisitos dos clientes e requisitos aplicáveis, entregando soluções tecnológicas confiáveis e eficientes, promovendo a satisfação e a geração de valor aos negócios.
+### Gestão por Processos e Melhoria Contínua
+Adotar a gestão por processos como base do Sistema de Gestão da Qualidade, promovendo o planejamento, a padronização, o monitoramento por indicadores de desempenho, a análise de riscos e oportunidades e a melhoria contínua dos processos, produtos e serviços.
+### Valorização das Pessoas
+Valorizar, conscientizar e desenvolver nossos colaboradores com condições adequadas de trabalho.
+### Segurança da Informação e Proteção de Dados
+Adotar boas práticas de segurança da informação incluindo proteção de dados pessoais.
+### Sócios
+Buscar a sustentabilidade e lucratividade dos negócios promovendo o crescimento contínuo da organização.
+Nossa missão
+## Desenvolvemos pessoas para transformar negócios.
+Nossa missão é transformar negócios por meio de pessoas qualificadas, tecnologia aplicada e soluções que geram valor real aos nossos clientes.
+Evolua conosco
+Nossa trajetória
+## São mais de 28 anos de mercado.
+Somos a companhia tecnológica preferida das grandes empresas do mercado.
+Conheça a Rumo
+Clientes
+## Nossos especialistas podem ser a extensão do seu time tech!
+Experiência comprovada com grandes do mercado.
+Conheça a Rumo
+
+---
+
+# Política de Privacidade e Proteção de Dados | Rumo Soluções
+
+Endereço: https://rumosolucoes.com/sobre/politica-de-privacidade/
+
+Política de Privacidade da Rumo Soluções: como coletamos, usamos, armazenamos, compartilhamos e protegemos dados pessoais no site, conforme a LGPD.
+
+Conformidade e Transparência
+# Política de Privacidade
+Instituição: Rumo Soluções Última atualização: 15 de outubro de 2026
+Navegação rápida
+## 1. Introdução
+A Rumo Soluções respeita a privacidade e está comprometida com a proteção dos dados pessoais de todos os usuários que acessam seu site institucional.
+Esta Política de Privacidade apresenta, de forma clara e transparente, como os dados pessoais são coletados, utilizados, armazenados, compartilhados e protegidos durante a navegação e a utilização dos recursos disponibilizados em nosso site.
+O tratamento de dados pessoais observa a Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais: LGPD), a Lei nº 12.965/2014 (Marco Civil da Internet) e as regulamentações aplicáveis da Autoridade Nacional de Proteção de Dados (ANPD).
+Esta Política aplica-se exclusivamente ao site institucional da Rumo Soluções, disponível em https://rumosolucoes.com, e não substitui as políticas de privacidade de sistemas, plataformas ou serviços de terceiros.
+## 2. Coleta de dados pessoais
+A Rumo Soluções poderá coletar dados pessoais fornecidos diretamente pelos usuários ou gerados durante a navegação no site.
+### 2.1. Informações fornecidas pelo usuário
+Por meio do formulário de contato, poderão ser coletadas as seguintes informações:
+- Nome;
+- Endereço de e-mail;
+- Número de telefone;
+- Nome da empresa, quando solicitado;
+- Assunto e conteúdo da mensagem;
+- Outras informações fornecidas voluntariamente pelo usuário.
+Esses dados são utilizados para responder solicitações, esclarecer dúvidas, fornecer informações comerciais e estabelecer contato com pessoas interessadas nos serviços da Rumo Soluções.
+### 2.2. Informações coletadas automaticamente
+Durante a navegação, poderão ser coletadas informações técnicas, incluindo:
+- Endereço IP;
+- Tipo de dispositivo, navegador e sistema operacional;
+- Data e horário de acesso;
+- Páginas visitadas e tempo de navegação;
+- Origem do acesso;
+- Interações realizadas no site;
+- Identificadores de cookies e tecnologias semelhantes.
+Essas informações poderão ser utilizadas para o funcionamento, a segurança, a análise de desempenho e a melhoria contínua do site.
+## 3. Utilização do Google Analytics
+O site da Rumo Soluções utiliza o Google Analytics, serviço de análise de tráfego disponibilizado pelo Google.
+Essa ferramenta permite compreender como os visitantes interagem com o site, incluindo informações sobre páginas acessadas, sessões, origem do tráfego e eventos de navegação.
+Os dados obtidos são utilizados para:
+- Avaliar o desempenho do site;
+- Identificar oportunidades de melhoria;
+- Compreender o comportamento geral de navegação;
+- Aprimorar conteúdos e funcionalidades;
+- Produzir relatórios estatísticos.
+A utilização de cookies analíticos não essenciais dependerá do consentimento do usuário, quando aplicável.
+Mais informações sobre o tratamento de dados realizado pelo Google podem ser consultadas em sua Política de Privacidade, disponível em https://policies.google.com/privacy.
+## 4. Finalidades do tratamento de dados
+Os dados pessoais coletados por meio do site poderão ser utilizados para:
+- Responder mensagens e solicitações encaminhadas pelo formulário de contato;
+- Fornecer informações sobre os serviços oferecidos pela Rumo Soluções;
+- Elaborar propostas comerciais solicitadas pelos interessados;
+- Manter comunicações relacionadas às solicitações recebidas;
+- Melhorar a experiência de navegação;
+- Analisar estatísticas de acesso e utilização do site;
+- Garantir a disponibilidade, integridade e segurança do ambiente;
+- Prevenir fraudes e acessos não autorizados;
+- Cumprir obrigações legais e regulatórias;
+- Exercer direitos legalmente assegurados.
+A Rumo Soluções compromete-se a tratar os dados pessoais para finalidades legítimas, específicas, explícitas e informadas aos titulares.
+## 5. Bases legais para o tratamento
+O tratamento de dados pessoais será fundamentado nas hipóteses legais previstas na LGPD, conforme a finalidade de cada operação. Entre as bases legais aplicáveis, destacam-se:
+### Consentimento
+Quando necessário para a utilização de cookies analíticos não essenciais ou outras atividades que dependam de autorização do titular.
+### Procedimentos Preliminares
+Quando o tratamento for necessário para atender solicitações comerciais relacionadas a eventual contratação de serviços.
+### Legítimo Interesse
+Para atividades compatíveis com as expectativas legítimas dos titulares, observados os requisitos legais e seus direitos fundamentais.
+### Obrigação Legal
+Quando necessário ao atendimento de exigências regulatórias ou registros de conexão previstos no Marco Civil da Internet.
+### Exercício Regular de Direitos
+Quando necessário para resguardar direitos da Rumo Soluções em procedimentos administrativos, judiciais ou arbitrais.
+O simples acesso ao site não será considerado manifestação automática de consentimento para todas as atividades de tratamento de dados pessoais.
+## 6. Cookies e tecnologias semelhantes
+O site poderá utilizar cookies e tecnologias semelhantes para garantir seu funcionamento e analisar a navegação dos visitantes. Os cookies utilizados poderão ser classificados como:
+- Cookies necessários: essenciais para o funcionamento, a segurança e a disponibilização de funcionalidades do site.
+- Cookies analíticos: utilizados para coletar informações estatísticas sobre o acesso e a utilização das páginas, inclusive por meio do Google Analytics.
+Quando exigido pela legislação, os cookies não essenciais serão utilizados somente após a manifestação válida de consentimento do usuário.
+O usuário poderá aceitar, rejeitar ou gerenciar suas preferências por meio dos mecanismos disponibilizados no site.
+Também poderá configurar seu navegador para bloquear ou excluir cookies, observando que determinadas funcionalidades poderão ser afetadas. A recusa de cookies analíticos não deverá impedir o acesso às informações institucionais.
+## 7. Compartilhamento de dados pessoais
+A Rumo Soluções poderá compartilhar dados pessoais com fornecedores e prestadores de serviços necessários ao funcionamento do site e ao atendimento das solicitações recebidas. Entre os destinatários poderão estar:
+- Empresas responsáveis pela hospedagem e infraestrutura do site;
+- Fornecedores de serviços de e-mail e comunicação;
+- Provedores de ferramentas de análise de tráfego, incluindo o Google;
+- Prestadores de serviços de manutenção e segurança;
+- Autoridades públicas, quando houver obrigação legal ou determinação válida.
+O compartilhamento deverá observar os princípios da finalidade, necessidade, adequação e segurança.
+A Rumo Soluções não comercializa dados pessoais coletados por meio de seu site institucional.
+## 8. Transferência internacional de dados
+A utilização de serviços tecnológicos fornecidos por empresas internacionais, como o Google Analytics, poderá envolver transferência internacional de dados pessoais.
+Quando aplicável, essas transferências deverão observar os requisitos estabelecidos na LGPD e na Resolução CD/ANPD nº 19/2024.
+A Rumo Soluções adotará os mecanismos legais adequados às transferências realizadas sob sua responsabilidade. Informações adicionais sobre essas operações poderão ser solicitadas pelo e-mail contato@rumosolucoes.com.
+## 9. Armazenamento e retenção de dados
+Os dados pessoais serão armazenados pelo período necessário ao cumprimento das finalidades para as quais foram coletados, respeitadas as obrigações legais e os prazos de retenção aplicáveis.
+As informações enviadas pelo formulário de contato poderão ser mantidas enquanto necessárias ao atendimento das solicitações, ao relacionamento comercial ou ao cumprimento de obrigações legais.
+Os dados de navegação e as informações analíticas observarão os períodos de retenção definidos nas ferramentas utilizadas e nas respectivas configurações.
+Quando não houver necessidade legítima ou obrigação legal que justifique a conservação, os dados serão eliminados ou anonimizados, conforme aplicável.
+## 10. Segurança das informações
+A Rumo Soluções busca adotar medidas técnicas e administrativas adequadas para proteger os dados pessoais contra acessos não autorizados, perda, alteração, divulgação indevida e outras formas de tratamento inadequado ou ilícito. Essas medidas poderão incluir:
+- Utilização de conexões seguras por HTTPS com criptografia SSL/TLS;
+- Controle e restrição rigorosa de acesso às informações;
+- Autenticação e proteção dos ambientes administrativos;
+- Atualização e manutenção contínua dos sistemas e bibliotecas;
+- Monitoramento constante de segurança;
+- Medidas preventivas contra acessos indevidos e varreduras maliciosas.
+O acesso aos dados pessoais deverá ser limitado às pessoas autorizadas e às finalidades necessárias ao exercício de suas atividades. Embora sejam adotadas medidas de proteção, nenhum ambiente tecnológico está completamente livre de riscos.
+## 11. Direitos dos titulares
+Em conformidade com a LGPD, os titulares poderão exercer os direitos legalmente previstos, incluindo:
+- Confirmação da existência de tratamento de dados pessoais;
+- Acesso aos dados pessoais;
+- Correção de dados incompletos, inexatos ou desatualizados;
+- Anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com a LGPD;
+- Portabilidade dos dados, observadas as disposições legais;
+- Eliminação dos dados tratados com base no consentimento, ressalvadas as hipóteses legais de conservação;
+- Informação sobre entidades públicas e privadas com as quais houve compartilhamento de dados;
+- Informação sobre a possibilidade de não fornecer consentimento e as consequências da negativa;
+- Revogação do consentimento;
+- Oposição ao tratamento realizado em desconformidade com a LGPD;
+- Solicitação de revisão de decisões tomadas unicamente com base em tratamento automatizado, nas hipóteses previstas em lei.
+Para exercer seus direitos, o titular poderá encaminhar uma solicitação ao endereço eletrônico contato@rumosolucoes.com.
+A Rumo Soluções poderá solicitar informações necessárias à confirmação da identidade do solicitante, visando impedir o acesso indevido aos dados pessoais. As solicitações serão analisadas de acordo com os requisitos e prazos legais aplicáveis.
+## 12. Incidentes de segurança
+Na eventual ocorrência de incidente de segurança envolvendo dados pessoais, a Rumo Soluções adotará as medidas cabíveis para identificação, análise, contenção e mitigação de seus efeitos.
+Quando o incidente puder acarretar risco ou dano relevante aos titulares, serão observadas as obrigações de comunicação previstas na LGPD e na Resolução CD/ANPD nº 15/2024.
+As comunicações exigíveis serão realizadas à ANPD e aos titulares afetados, observados os prazos e critérios regulamentares.
+## 13. Links externos
+O site da Rumo Soluções poderá disponibilizar links para websites, redes sociais e serviços de terceiros.
+Ao acessar esses ambientes, o usuário poderá estar sujeito às respectivas políticas de privacidade e condições de utilização.
+Recomendamos que os visitantes consultem as políticas dos serviços externos antes de fornecer dados pessoais. A Rumo Soluções não controla as práticas de privacidade adotadas por terceiros independentes.
+## 14. Proteção de dados de crianças e adolescentes
+O site institucional da Rumo Soluções é destinado à divulgação de informações e serviços empresariais e não é direcionado especificamente a crianças e adolescentes.
+Caso ocorra tratamento de dados pessoais desses titulares, serão observadas as disposições legais aplicáveis, considerando prioritariamente seu melhor interesse.
+## 15. Canal de privacidade e proteção de dados
+A Rumo Soluções disponibiliza um canal de comunicação para esclarecimento de dúvidas, recebimento de solicitações e exercício dos direitos relacionados à proteção de dados pessoais.
+Canal Oficial de Privacidade
+Por meio desse endereço, os titulares poderão solicitar informações sobre o tratamento de seus dados, exercer os direitos previstos na LGPD e comunicar questões relacionadas à privacidade.
+contato@rumosolucoes.com
+A identificação do encarregado pelo tratamento de dados pessoais, quando exigível, será disponibilizada de acordo com a legislação e as regulamentações aplicáveis.
+## 16. Atualizações desta Política
+Esta Política de Privacidade poderá ser atualizada periodicamente para refletir alterações na legislação, nas regulamentações, nas funcionalidades do site ou nas práticas de tratamento de dados pessoais.
+As atualizações serão disponibilizadas nesta página, acompanhadas da respectiva data de revisão.
+Quando necessário, alterações relevantes poderão ser comunicadas por outros meios apropriados. Recomendamos que os usuários consultem periodicamente esta Política de Privacidade.
+## 17. Legislação aplicável
+Esta Política será interpretada de acordo com a legislação brasileira, especialmente:
+- Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais: LGPD);
+- Lei nº 12.965/2014 (Marco Civil da Internet);
+- Decreto nº 8.771/2016;
+- Regulamentações aplicáveis da Autoridade Nacional de Proteção de Dados (ANPD).
+## 18. Contato
+Para dúvidas, solicitações ou esclarecimentos relacionados a esta Política de Privacidade, entre em contato:
+Rumo Soluções
+Website: https://rumosolucoes.com
+E-mail: contato@rumosolucoes.com
+A Rumo Soluções reafirma seu compromisso com a transparência, a privacidade, a segurança da informação e a proteção dos dados pessoais de todos os visitantes de seu site institucional.
+
+---
+
+# Contato: fale com um especialista em TI | Rumo Soluções
+
+Endereço: https://rumosolucoes.com/contato/
+
+Fale com a Rumo Soluções por formulário, e-mail ou WhatsApp: terceirização de profissionais de TI, softwares, aplicativos, agentes de IA e infraestrutura.
+
+Contato
+# Fale com a Rumo
+Conte o que a sua empresa precisa em profissionais de TI, softwares, aplicativos, IA ou infraestrutura. Um especialista da Rumo retorna o contato.
+Time Rumo
+## WhatsApp comercial
++55 31 98325-6299
+## Escreva para nós
+comercial@rumosolucoes.com
+## Onde estamos
+Av. Prefeito João Daher, 1045
+Lundcéia, Lagoa Santa, MG
+## Redes sociais
+Trabalhe conosco
+## Construa a sua carreira na Rumo.
+Plano de carreira, feedback constante, treinamentos internos, mais de 20 benefícios e um RH sempre presente, numa empresa certificada Great Place to Work.
+Ver vagas abertas Conhecer a nossa cultura
+
+---
+
+# Blog: outsourcing de TI, software e IA | Rumo Soluções
+
+Endereço: https://rumosolucoes.com/blog/
+
+Conteúdos educativos sobre outsourcing de TI, software, inteligência artificial e infraestrutura, e as novidades da Rumo e do mercado de tecnologia.
+
+# Blog da Rumo
+Conteúdos educativos sobre outsourcing, software, IA e infraestrutura, e as novidades da Rumo e do mercado de tecnologia.
+Outsourcing de TI 28 set 2026
+## A vaga que não fecha, o sistema que cai de madrugada e o nome que você nunca pesquisou
+Inteligência Artificial 25 set 2026
+## O modelo não conhece o seu projeto: RAG, fine-tuning e MCP no vibe coding
+## Pesquise aqui
+## Artigos recentes
+- 28 set 2026 A vaga que não fecha, o sistema que cai de madrugada e o nome que você nunca pesquisou
+- 25 set 2026 O modelo não conhece o seu projeto: RAG, fine-tuning e MCP no vibe coding
+## Temas
+
+---
+
+# Outsourcing de TI: o que é e quando usar | Rumo Soluções
+
+Endereço: https://rumosolucoes.com/blog/outsourcing-de-ti-o-que-e/
+
+Outsourcing de TI sem tecniquês: o que é, os cinco problemas que ele resolve, quando não é para você e o que perguntar antes de contratar.
+
+Blog Outsourcing de TI
+# A vaga que não fecha, o sistema que cai de madrugada e o nome que você nunca pesquisou
+Outsourcing de TI sem tecniquês: o que é, os cinco problemas que ele resolve, quando não é para você e o que perguntar antes de contratar.
+Publicado em 28 de setembro de 2026 8 min de leitura
+Compartilhe
+Neste artigo 9 tópicos
+- Outsourcing de TI, sem tecniquês
+- Problema 1: a vaga que não fecha
+- Problema 2: o salário é só a parte que aparece
+- Problema 3: o sistema que cai às três da manhã
+- Problema 4: o único que sabe
+- Problema 5: o projeto com data para acabar
+- Quando não é para você
+- O que você está contratando de verdade
+- Antes de decidir, responda para você mesmo
+Você abriu uma vaga de desenvolvedor sênior em março. Estamos no fim de setembro.
+Enquanto isso, o projeto que dependia dessa pessoa foi para o fim da fila. Sua equipe de TI passa a semana apagando incêndio. E, sempre que o sistema dá sinal de instabilidade às onze da noite, é o mesmo analista que atende o telefone, porque ele é o único que entende como aquilo funciona.
+Se você se reconheceu em pelo menos uma dessas frases, existe uma boa chance de que a solução que você procura tenha um nome que você nunca digitou no Google: outsourcing de TI.
+O nome é estranho. A ideia é bem mais simples do que parece.
+## Outsourcing de TI, sem tecniquês
+Outsourcing quer dizer "fonte externa". Em tecnologia, significa ter um time de TI trabalhando para a sua empresa sem que você precise montar esse time sozinho.
+Pense no elevador do seu prédio. O condomínio não tem um técnico de elevadores no quadro de funcionários. Mesmo assim, o elevador precisa funcionar todos os dias, e, quando ele trava, alguém que entende do assunto aparece. Quem cuida de encontrar, treinar e substituir esse técnico é a empresa de manutenção. O condomínio cuida de dizer o que precisa.
+Com tecnologia é parecido. Você define as prioridades. O fornecedor cuida de encontrar os profissionais certos, avaliar tecnicamente, contratar, substituir quando alguém sai e garantir que o trabalho continue andando.
+Na prática, isso aparece de três jeitos:
+- Uma pessoa no seu time: um desenvolvedor, um especialista em banco de dados ou um analista de testes passa a trabalhar com a sua equipe, nas suas prioridades.
+- Um time inteiro para um projeto: uma equipe completa, a chamada squad, assume um projeto do começo ao fim.
+- Alguém cuidando dos seus sistemas: a sustentação, em que o fornecedor mantém tudo funcionando, monitora, corrige e evolui, com prazos e metas de disponibilidade escritos em contrato.
+Agora, vamos aos problemas que ele resolve.
+## Problema 1: a vaga que não fecha
+Se a sua vaga está aberta há meses, você não está sozinho. Uma pesquisa Ford/Datafolha divulgada em abril de 2026, feita com 250 líderes de RH e TI de médias e grandes empresas, mostrou que 98% delas têm dificuldade para contratar profissionais de tecnologia. Metade leva de um a dois meses para fechar uma vaga. Mais de um terço leva mais de dois meses.
+E o problema não é pontual. Segundo a Brasscom, entre 2019 e 2024 o setor precisou de 665 mil novas contratações, enquanto cerca de 465 mil pessoas se formaram na área. Faltou gente para 30% da demanda.
+Agora some a esse prazo o tempo de adaptação de quem chega. Depois de contratado, o profissional ainda precisa conhecer o sistema, as regras do negócio e o jeito de trabalhar da equipe.
+Como o outsourcing ajuda: um fornecedor de tecnologia vive de selecionar profissionais de TI. Ele já tem processo, rede de contatos e, no caso dos mais estruturados, gente técnica avaliando os candidatos. A busca continua existindo, mas quem faz isso todos os dias tende a fazer mais rápido e errar menos do que quem abre uma vaga de TI a cada dois anos.
+## Problema 2: o salário é só a parte que aparece
+Quando uma empresa pensa em contratar alguém de TI, a primeira conta costuma ser o salário. Só que o salário é a ponta do iceberg.
+Para uma empresa fora do Simples Nacional, a contribuição previdenciária patronal (20%) e o FGTS (8%) já somam 28% em cima do salário. Depois vêm o 13º, as férias com o adicional de um terço e os demais encargos. E ainda nem entraram na conta:
+- notebook, licenças de software e acessos;
+- cursos e certificações, porque tecnologia muda rápido;
+- o tempo do gestor para acompanhar, avaliar e desenvolver essa pessoa;
+- o custo de recomeçar tudo quando ela pede demissão.
+Como o outsourcing ajuda: esses custos vão para dentro de um valor mensal previsível, e você paga pela capacidade de que precisa, pelo tempo que precisa.
+Uma ressalva honesta: esses custos não desaparecem. O fornecedor também paga salário, encargos e equipamento, e isso está no preço dele. O ganho real está em outro lugar: previsibilidade, flexibilidade para aumentar ou reduzir a equipe e não carregar o risco de uma contratação errada. Desconfie de quem promete que terceirizar é sempre mais barato.
+## Problema 3: o sistema que cai às três da manhã
+Vamos fazer uma conta rápida.
+Uma semana tem 168 horas. A jornada máxima prevista na Constituição é de 44 horas semanais. Para ter uma pessoa olhando os seus sistemas o tempo todo, você precisa de pelo menos quatro profissionais se revezando. E isso antes de contar férias, folgas, feriados, atestados e aquela gripe que sempre chega na semana do fechamento.
+Ou seja: para ter monitoramento 24 horas por dia com equipe própria, a sua empresa precisa manter quatro ou mais pessoas para ocupar uma única cadeira.
+Muitas empresas não fazem isso, e tudo bem, até o dia em que o sistema cai de madrugada. Segundo a pesquisa anual da ITIC sobre custo de indisponibilidade, feita com mais de mil empresas no mundo, em 90% das médias e grandes empresas uma hora de sistema fora do ar custa mais de US$ 300 mil. Sem ninguém de plantão, o problema só é descoberto quando o primeiro cliente reclama.
+Como o outsourcing ajuda: na sustentação, o monitoramento 24x7 é parte do serviço. O fornecedor divide a estrutura de plantão, as ferramentas de monitoramento e a escala de profissionais entre vários clientes. Você contrata o resultado: o sistema funcionando e alguém respondendo dentro de um prazo combinado.
+## Problema 4: o único que sabe
+Toda empresa tem um. É o profissional que conhece o sistema antigo como ninguém, que sabe por que aquele processo roda às quatro da manhã e que nunca documentou nada porque "está tudo na cabeça dele".
+Enquanto ele está lá, tudo funciona. O dia em que ele entra de férias, ou recebe uma proposta melhor, vira um problema.
+Isso é ainda mais comum em bancos, seguradoras e indústrias que dependem de sistemas construídos há décadas, em linguagens que pouca gente ainda domina.
+Como o outsourcing ajuda: um fornecedor com base técnica consegue colocar mais de uma pessoa conhecendo o ambiente, documentar o que hoje está só na memória de alguém e repor o profissional se ele sair. O conhecimento deixa de depender de uma única pessoa.
+## Problema 5: o projeto com data para acabar
+Um novo aplicativo. Uma migração para a nuvem. Uma integração entre sistemas. São projetos com começo, meio e fim. Contratar um time permanente para algo que dura oito meses significa, lá no mês nove, decidir o que fazer com essas pessoas.
+Como o outsourcing ajuda: uma squad dedicada entra, entrega e sai. Se o projeto crescer, o time cresce junto. Se acabar antes, você não fica com uma estrutura parada.
+## Quando não é para você
+Nem toda empresa precisa disso, e é importante dizer.
+Se a tecnologia é o próprio produto da sua empresa, aquilo que a diferencia da concorrência, faz sentido construir e manter esse conhecimento dentro de casa. E o outsourcing não substitui gestão: alguém do seu lado precisa dizer o que é prioridade e acompanhar o que está sendo entregue.
+Não é por acaso que as empresas combinam os dois modelos. Na Global Outsourcing Survey 2024, da Deloitte, feita com mais de 500 executivos, 80% disseram que vão manter ou aumentar o investimento em outsourcing, e 70% trouxeram de volta para dentro, nos últimos cinco anos, parte do que antes era terceirizado. Terceirizar tudo raramente é a resposta. Terceirizar o que faz sentido, com o parceiro certo, costuma ser.
+## O que você está contratando de verdade
+Toda proposta de outsourcing traz mais ou menos as mesmas informações: perfil do profissional, senioridade e valor da hora. A tentação é comparar pelo preço.
+Só que a hora mais barata pode sair cara. Um profissional que precisa de mais supervisão do seu time, que refaz o trabalho duas vezes ou que vai embora em seis meses levando tudo o que aprendeu sobre o seu negócio custa muito mais do que a diferença que aparecia na proposta.
+No outsourcing, você está contratando conhecimento. E conhecimento não cabe numa planilha de preço. Ele aparece em outras perguntas:
+Quem escolhe os profissionais? Recrutador generalista olha currículo. Arquiteto de sistemas e líder técnico olham se a pessoa resolve o problema. A diferença aparece na primeira semana.
+O que acontece quando alguém sai? Todo fornecedor promete reposição. Pergunte em quanto tempo, e como o conhecimento acumulado passa para quem chega.
+Ele já viu um ambiente parecido com o seu? Cuidar de um sistema bancário que não pode parar é bem diferente de manter um site institucional. Experiência com a mesma criticidade, as mesmas tecnologias e o mesmo nível de regulação encurta muito o caminho.
+Como ele mede o próprio trabalho? Indicadores, relatórios e processos auditáveis mostram se a entrega depende de método ou da boa vontade de quem está alocado.
+Ele está em dia com as obrigações? Desde 2018, o STF considera lícita a terceirização em qualquer atividade da empresa, mas a contratante continua com responsabilidade subsidiária: se o fornecedor deixar de pagar direitos trabalhistas, a conta pode chegar até você. Escolher um fornecedor regular também é proteção.
+Aqui na Rumo, que aloca profissionais em bancos e seguradoras desde o começo dos anos 2000, aprendemos cedo que a maior parte dessas respostas se decide antes mesmo do contrato. Por isso, a seleção técnica é conduzida por arquitetos e tech leads, e manter o profissional no cliente faz parte da entrega. O que ele aprende sobre o negócio do cliente não deveria ir embora com ele.
+## Antes de decidir, responda para você mesmo
+- Quantos projetos estão parados hoje por falta de gente, e quanto custa cada mês de espera?
+- Se o seu sistema principal cair no sábado à noite, quem descobre primeiro: a sua equipe ou o seu cliente?
+- Quem é o "único que sabe" na sua empresa? O que acontece se ele sair amanhã?
+- A sua demanda é permanente ou tem data para acabar?
+- Na última contratação de TI, quanto tempo levou entre abrir a vaga e a pessoa começar a entregar?
+Se alguma dessas respostas incomodou, vale olhar para o outsourcing com mais atenção. O nome continua estranho. O problema que ele resolve, você provavelmente já conhece bem.
+## Fontes
+- Ford / Datafolha, pesquisa sobre contratação de profissionais de tecnologia no Brasil, divulgada em 24/04/2026, autodata.com.br · ver também: crea-rj.org.br
+- Brasscom, Relatório de Perspectivas do Mercado de Trabalho do Macrossetor TIC, março de 2025, brasscom.org.br
+- Presidência da República, Lei nº 8.212/1991, art. 22, I (contribuição patronal de 20%), planalto.gov.br; Lei nº 8.036/1990, art. 15 (FGTS de 8%), planalto.gov.br; Constituição Federal, art. 7º, XIII (jornada de até 44 horas semanais) e XVII (férias com um terço a mais), planalto.gov.br
+- ITIC, 2024 Hourly Cost of Downtime Report, pesquisa de novembro de 2023 a março de 2024, itic-corp.com
+- Deloitte, Global Outsourcing Survey 2024, deloitte.com
+- Supremo Tribunal Federal, ADPF 324 e RE 958.252, 30/08/2018, portal.stf.jus.br · cobertura consultada: migalhas.com.br
+Compartilhe
+## Continue lendo
+Ver todos os artigos
+Inteligência Artificial
+### O modelo não conhece o seu projeto: RAG, fine-tuning e MCP no vibe coding
+25 de setembro de 2026 8 min de leitura
+Vamos conversar
+## Precisa reforçar o time sem parar a operação?
+Conte quais perfis você precisa. Um especialista da Rumo avalia o cenário e indica o formato certo: profissional alocado, squad ou sustentação.
+Falar com um especialista Conheça a Terceirização
+
+---
+
+# RAG, Fine-Tuning, MCP e Vibe Coding | Rumo Soluções
+
+Endereço: https://rumosolucoes.com/blog/rag-fine-tuning-mcp-vibe-coding/
+
+Por que a IA gera código "quase certo" e como RAG, fine-tuning e MCP entregam ao modelo o contexto do seu projeto, com custos e riscos diferentes.
+
+Blog Inteligência Artificial
+# O modelo não conhece o seu projeto: RAG, fine-tuning e MCP no vibe coding
+Por que a IA gera código "quase certo" e como RAG, fine-tuning e MCP entregam ao modelo o contexto do seu projeto, com custos e riscos diferentes.
+Publicado em 25 de setembro de 2026 8 min de leitura
+Compartilhe
+Neste artigo 9 tópicos
+- O vibe coding mudou quem escreve o código, e manteve quem responde por ele
+- Três formas de dar contexto a um modelo
+- RAG: consultar a documentação antes de responder
+- Fine-tuning: ensinar comportamento, não fatos
+- MCP: dar à IA acesso ao que está acontecendo agora
+- Como escolher: uma pergunta para cada técnica
+- O que mudou quando o tema virou processo
+- O que o contexto não resolve
+- Três perguntas para fazer ao seu time
+Entre os desenvolvedores que já usam IA para programar, a frustração mais citada tem nome: soluções que estão quase certas, mas não exatamente. Ela aparece para 66% dos respondentes da pesquisa anual do Stack Overflow de 2025. Em segundo lugar, com 45%, vem a percepção de que depurar código gerado por IA leva mais tempo do que deveria.
+Quem trabalha com assistentes de código reconhece o cenário. O código compila, passa no caso feliz e até parece bem escrito. Mas ignora a convenção de tratamento de erros do projeto, usa a biblioteca que o time abandonou no semestre passado ou chama um endpoint cujo contrato mudou.
+Na maioria dessas situações, o modelo não errou por falta de capacidade. Ele errou por falta de informação. Ninguém contou a ele como aquele projeto funciona.
+É por isso que, antes de trocar de modelo, vale entender as três técnicas mais usadas para resolver esse problema: RAG, fine-tuning e MCP. Elas costumam aparecer juntas nas conversas, mas resolvem problemas diferentes.
+## O vibe coding mudou quem escreve o código, e manteve quem responde por ele
+O termo foi cunhado por Andrej Karpathy, cofundador da OpenAI, em fevereiro de 2025, para descrever um jeito de programar em que a pessoa descreve o que quer em linguagem natural, aceita o que a IA gera e vai ajustando por conversa, quase sem ler o código. A expressão se espalhou rápido o suficiente para ser escolhida a palavra do ano de 2025 pelo dicionário Collins.
+Para protótipos e projetos pessoais, funciona bem. No trabalho profissional, a adoção é mais cautelosa: na mesma pesquisa do Stack Overflow, 72% dos desenvolvedores disseram que vibe coding não faz parte do seu trabalho profissional, e 46% afirmaram desconfiar da precisão das ferramentas de IA, contra 33% que confiam.
+Os dados de segurança ajudam a explicar a cautela. Em um estudo publicado em julho de 2025, a Veracode avaliou 80 tarefas de programação em mais de 100 modelos de linguagem e encontrou falhas de segurança no código gerado em 45% dos casos. O mesmo relatório observou que modelos maiores não apresentaram desempenho significativamente melhor em segurança.
+Esse último ponto é importante para a tese deste artigo. Se trocar por um modelo maior não resolve, parte da solução precisa vir de outro lugar: do que o modelo sabe sobre o ambiente em que o código vai rodar.
+## Três formas de dar contexto a um modelo
+Um guia da OpenAI sobre precisão de modelos usa uma comparação útil. Imagine que você vai fazer uma prova. Há duas formas de acertar as respostas: ter assistido às aulas durante meses, vendo muitos exemplos repetidos, ou fazer a prova com o livro aberto, consultando o que precisa.
+O primeiro caminho é memória aprendida. O segundo é memória em contexto. RAG e MCP trabalham com o livro aberto. Fine-tuning trabalha com as aulas.
+## RAG: consultar a documentação antes de responder
+RAG (Retrieval-Augmented Generation, ou geração aumentada por recuperação) é uma técnica em que, antes de gerar a resposta, o sistema busca trechos relevantes em uma base de conhecimento e os insere no contexto do modelo. A abordagem foi formalizada em 2020 por pesquisadores do Facebook AI Research, da University College London e da New York University.
+No desenvolvimento, essa base pode reunir o próprio código do repositório, registros de decisões de arquitetura (ADRs), guias de estilo, documentação de APIs internas e runbooks. Quando alguém pede à IA um novo endpoint, o RAG pode recuperar o padrão de autenticação já usado no projeto e o middleware de log adotado pelo time. O código gerado passa a seguir as regras da casa.
+O RAG é, em geral, o caminho mais eficiente para ensinar conhecimento específico a um modelo. Um estudo de pesquisadores da Microsoft, apresentado na conferência EMNLP 2024, comparou RAG e fine-tuning para injetar conhecimento em modelos de linguagem. O RAG teve desempenho consistentemente superior, tanto para informações que o modelo já tinha visto quanto para informações novas. Os autores também observaram que os modelos têm dificuldade de aprender fatos novos apenas por fine-tuning.
+O custo do RAG está na manutenção. O índice precisa acompanhar o código, e a qualidade da busca decide tudo: se o sistema recuperar o trecho errado ou desatualizado, a IA vai gerar código errado com a mesma confiança com que gera código certo.
+## Fine-tuning: ensinar comportamento, não fatos
+Fine-tuning é o processo de continuar o treinamento de um modelo com exemplos específicos, alterando seus pesos. Na analogia da prova, é assistir às aulas.
+O guia da OpenAI recomenda o fine-tuning principalmente para melhorar a consistência de comportamento em uma tarefa: seguir um formato rígido, adotar um estilo, executar um tipo de transformação sempre da mesma forma. O mesmo guia trata RAG e fine-tuning como técnicas que podem ser combinadas, e não como alternativas excludentes.
+No vibe coding, os casos em que o fine-tuning se justifica são mais raros do que a conversa de mercado sugere. Alguns exemplos plausíveis: uma linguagem ou DSL interna pouco representada nos dados públicos, um padrão de saída muito rígido que o modelo erra mesmo com bons exemplos no prompt, ou um volume de uso tão alto que carregar instruções longas em cada chamada se torna caro.
+O custo aqui é maior e menos visível. Exige um conjunto de dados curado, um processo de avaliação e retreinamento periódico. E há um descompasso natural: o repositório muda toda semana, enquanto o modelo ajustado reflete o código do momento em que foi treinado. Por isso, usar fine-tuning para "ensinar o projeto" ao modelo tende a produzir um conhecimento que envelhece rápido.
+## MCP: dar à IA acesso ao que está acontecendo agora
+O Model Context Protocol (MCP) foi lançado pela Anthropic em novembro de 2024 como um padrão aberto para conectar assistentes de IA a fontes de dados e ferramentas: repositórios, bancos de dados, sistemas de tickets, ambientes de desenvolvimento. A proposta era substituir integrações feitas uma a uma por um protocolo único.
+Em dezembro de 2025, o MCP foi doado à Agentic AI Foundation, criada sob a Linux Foundation e cofundada por Anthropic, Block e OpenAI. Na ocasião, o projeto informou mais de 10 mil servidores ativos e mais de 97 milhões de downloads mensais dos SDKs, com suporte em ferramentas como ChatGPT, Claude, Cursor, Gemini, Microsoft Copilot e Visual Studio Code.
+A diferença prática em relação ao RAG é a natureza do contexto. O RAG busca em uma base preparada previamente. O MCP conecta a IA a sistemas vivos e, em muitos casos, permite que ela aja sobre eles. Com um servidor MCP, o assistente pode consultar o schema real do banco antes de escrever uma query, ler o ticket que originou a tarefa, analisar o log de um erro em homologação ou abrir um pull request.
+É aqui que mora o principal risco. A OWASP descreve um ataque chamado tool poisoning, em que um servidor MCP malicioso ou comprometido devolve respostas com instruções escondidas. Essas instruções entram no contexto do modelo como se fossem legítimas e podem levá-lo a executar ações restritas ou vazar dados. A documentação oficial de segurança do MCP também alerta que servidores locais rodam com os mesmos privilégios do cliente e que tokens com escopo amplo aumentam o estrago em caso de vazamento.
+As recomendações dessas fontes convergem para práticas conhecidas de quem já cuida de segurança:
+- usar apenas servidores MCP aprovados pelo time, em uma lista controlada;
+- conceder o menor privilégio possível, com acesso somente leitura sempre que bastar;
+- manter ferramentas de alto privilégio isoladas de servidores externos;
+- exigir confirmação humana antes de operações destrutivas ou que enviem dados para fora.
+Conectar a IA do desenvolvedor a um banco de produção sem esses cuidados é uma decisão de segurança, ainda que pareça apenas uma configuração de IDE.
+## Como escolher: uma pergunta para cada técnica
+Uma forma prática de decidir é olhar para o tipo de erro que a IA está cometendo.
+Se a IA erra porque... O caminho mais provável é...
+não conhece padrões, decisões e documentação do projeto RAG (e, antes dele, um bom arquivo de instruções no próprio repositório)
+precisa de informação que muda o tempo todo ou precisa agir em sistemas MCP, com controle de permissões
+erra de forma consistente o formato ou o estilo, mesmo com o contexto certo, e em grande volume fine-tuning
+Existe ainda uma armadilha comum a todas: achar que mais contexto é sempre melhor. Em um guia de setembro de 2025 sobre o tema, a Anthropic descreve o contexto como um recurso finito e cita pesquisas que mostram queda de precisão dos modelos à medida que o volume de tokens aumenta. A recomendação é buscar o menor conjunto possível de informações relevantes para a tarefa. Despejar o repositório inteiro no prompt costuma piorar o resultado, e não melhorá-lo.
+## O que mudou quando o tema virou processo
+Na Rumo, esse assunto entrou pela porta da capacitação. Promovemos treinamentos internos sobre IA e vibe coding em que o ponto central da discussão foi justamente a importância desses recursos para programar hoje, uma mudança que alterou a lógica do desenvolvimento. Matheus Pires, Gustavo Augusto e Davi Haniel contribuíram para levar o tema ao time.
+Depois dos treinamentos, RAG, fine-tuning e MCP se disseminaram na empresa e passaram a fazer parte da nossa política de qualidade na área de desenvolvimento.
+O aprendizado que fica dessa experiência é que o contexto dado à IA deixa de ser uma preferência individual de cada desenvolvedor quando o código gerado com ela vai para sistemas de clientes. Ele passa a ser um item de qualidade, com critérios, responsáveis e revisão, como qualquer outra parte do processo de desenvolvimento.
+## O que o contexto não resolve
+Nenhuma das três técnicas elimina a revisão. Um modelo com o contexto certo erra menos, mas continua errando, e o estudo da Veracode mostra que falhas de segurança persistem independentemente do tamanho do modelo. Testes, análise estática e revisão de código continuam sendo a última linha de defesa.
+Também vale lembrar que nem todo projeto precisa disso. Para um protótipo descartável ou uma prova de conceito, o vibe coding puro, sem infraestrutura de contexto, pode ser exatamente o que o momento pede. O investimento em RAG, MCP ou fine-tuning faz sentido quando o código gerado vai viver, ser mantido e rodar em ambientes que importam.
+## Três perguntas para fazer ao seu time
+Se um desenvolvedor novo abrisse o repositório hoje, onde encontraria as decisões de arquitetura? A IA consegue encontrá-las no mesmo lugar?
+Quais servidores MCP estão conectados às IDEs do time neste momento, e com quais permissões?
+Quando a IA gera um código "quase certo", alguém registra o que faltou para ele estar certo?
+As respostas costumam mostrar que o gargalo raramente está no modelo. Antes de trocar de ferramenta, vale perguntar o que ela sabe sobre o seu projeto.
+## Fontes
+- Stack Overflow, 2025 Developer Survey: AI, 2025, survey.stackoverflow.co
+- CodeRabbit, A semantic history of vibe coding, coderabbit.ai
+- CNN, 'Vibe coding' named Collins Dictionary's Word of the Year, 06/11/2025, cnn.com
+- Veracode / Business Wire, AI-Generated Code Poses Major Security Risks in Nearly Half of All Development Tasks, 30/07/2025, businesswire.com
+- OpenAI, Optimizing LLM Accuracy (guia oficial), developers.openai.com
+- Lewis et al., Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks, NeurIPS 2020, arxiv.org
+- Ovadia, Brief, Mishaeli, Elisha (Microsoft), Fine-Tuning or Retrieval? Comparing Knowledge Injection in LLMs, EMNLP 2024, arxiv.org · aclanthology.org
+- Anthropic, Introducing the Model Context Protocol, 25/11/2024, anthropic.com
+- Model Context Protocol Blog, MCP joins the Agentic AI Foundation, 09/12/2025, blog.modelcontextprotocol.io
+- OWASP, MCP Tool Poisoning, community.owasp.org
+- Model Context Protocol, Security Best Practices (documentação oficial), modelcontextprotocol.io
+- Anthropic, Effective context engineering for AI agents, 29/09/2025, anthropic.com
+Compartilhe
+## Continue lendo
+Ver todos os artigos
+Outsourcing de TI
+### A vaga que não fecha, o sistema que cai de madrugada e o nome que você nunca pesquisou
+28 de setembro de 2026 8 min de leitura
+Vamos conversar
+## IA que entende o seu negócio.
+Conte o processo que você quer automatizar. Um especialista da Rumo mostra onde a IA ajuda e como ela se conecta aos seus sistemas.
+Falar com um especialista Conheça Inteligência Artificial

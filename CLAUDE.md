@@ -21,6 +21,10 @@ A arquitetura de comunicação da Rumo fica em `rumo-cowork/`, um submódulo do 
   - **A. Seguir o design system:** o pedido é adaptado à regra.
   - **B. Mudar a rota:** o design system muda junto com o site.
 
+## Depois de gerar ou editar uma página
+
+Rode `python scripts/otimizar-paginas.py`. Ele mantém títulos e descrições no tamanho certo, link canônico, dados estruturados, imagens em WebP com `srcset` e texto alternativo, carregamento sem bloqueio e os arquivos `llms.txt`, `llms-full.txt` e `robots.txt` (E112). Página nova entra na tabela `META` do script.
+
 ## Quando o verificador acusar divergência
 
 O hook roda `node scripts/check-ds.mjs` após cada edição. Trate o alerta como bloqueio: apresente a divergência e as saídas A e B e aguarde a escolha, salvo se o pedido já tiver indicado qual seguir.
