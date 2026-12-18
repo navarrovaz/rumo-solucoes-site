@@ -16,7 +16,7 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 import { join, dirname, basename } from 'node:path';
 import { aplicarPadrao } from '../padrao/padrao.mjs';
 
-export const BASE = 'https://navarrovaz.github.io/rumo-solucoes-site/'; // endereço público do site (trocar quando o domínio mudar)
+export const BASE = 'https://rumosolucoes.com/'; // endereço oficial do site (2026-12-18, troca do site no Azure)
 // Serviço que guarda avaliações e comentários (Supabase, ver supabase.sql). Vazio: as duas seções só aparecem no teste local
 // (localhost), gravando no navegador; no site publicado ficam escondidas até o serviço ser ligado. A chave é a pública: "publishable" (sb_publishable_...) ou a antiga "anon".
 export const API = { url: 'https://rsiyubuzpjibtibfxgoy.supabase.co', chave: 'sb_publishable_Z--mcoGQ9GEVe8BbxRZTJg_kq1kGHLx' }; // projeto rumo-blog (2026-12-16)
