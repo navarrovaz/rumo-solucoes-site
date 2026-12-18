@@ -318,7 +318,7 @@ O acento substitui o ciano **somente** em: eyebrow e tags da página, ícones de
 | Sófi | a definir | a definir | a definir | **[PENDENTE]** |
 | Genial | a definir | a definir | a definir | **[PENDENTE]** |
 | SGAE | a definir | a definir | a definir | **[PENDENTE]** |
-| Startvet | a definir | a definir | a definir | **[PENDENTE]** |
+| Telemedicina Veterinária | a definir | a definir | a definir | **[PENDENTE]** |
 
 Regras:
 
@@ -1250,7 +1250,7 @@ Seções reutilizáveis para montar as páginas. Cada uma tem um protagonista.
   /datacar
   /sgae
   /genial
-  /sofi, /startvet              Fora do menu por ora; seguem no rodapé
+  /sofi, /telemedicina-veterinaria              Fora do menu por ora; seguem no rodapé
 /cases                          Hub de cases (filtro por setor)
   /[case]                       Case
 /sobre                          História, missão, cultura, ISO, GPTW
@@ -1464,7 +1464,7 @@ A biblioteca está no arquivo do Figma citado no cabeçalho e espelha `tokens.cs
 |---|---|---|
 | **Primitivas** | (nenhum) | `ink/*`, `rumo/*`, `ice/*`, `success/*`, `error/*`, `logo/*` (cores originais das tecnologias, seção 2.7) |
 | **Tema** | Dark · Light | Todas as semânticas da seção 2.2 (`bg`, `surface`, `fg`, `brand`...), apontando para Primitivas |
-| **Produto** | Rumo · PriceFleet · Sófi · Genial · SGAE · Startvet | `accent`, `accent-text`, `on-accent` |
+| **Produto** | Rumo · PriceFleet · Sófi · Genial · SGAE · Telemedicina Veterinária | `accent`, `accent-text`, `on-accent` |
 | **Dimensões** | (nenhum) | Espaçamento, raios, larguras de borda, tamanhos de ícone |
 | **Tipografia** | Desktop · Mobile | Tamanhos dos níveis da escala (valores máximo e mínimo do `clamp`) |
 
@@ -1533,7 +1533,7 @@ Itens que mudam ou ampliam `rumo-cowork/Designer Gráfico/style/manual-de-design
 | # | Pendência | Bloqueia |
 |---|---|---|
 | P1 | Cor do logo: SVGs oficiais em `#05AAE2`, manual em `#00ACE5` (seção 13) | Exportação final do logo para o site |
-| P2 | Paletas e logos de Rumo AI, Sófi, Genial, SGAE e Startvet | Acentos das páginas de produto |
+| P2 | Paletas e logos de Rumo AI, Sófi, Genial, SGAE e Telemedicina Veterinária | Acentos das páginas de produto |
 | P3 | Sessão de fotos (lista na seção 7.2); `assets/fotos/` está vazia | Seções S09, Sobre, Carreiras |
 | P4 | Lista de clientes autorizados para logo wall, cases e depoimentos | S08, S10, depoimentos |
 | P5 | Referências de sites em Framer | Afinamento da direção (serão avaliadas contra este documento) |

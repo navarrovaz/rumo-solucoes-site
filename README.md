@@ -1,6 +1,6 @@
 # Rumo Soluções · Novo site
 
-Proposta da nova Home do site da Rumo Soluções, construída a partir do design system do site (v0.8.72).
+Proposta da nova Home do site da Rumo Soluções, construída a partir do design system do site (v0.8.73).
 
 **Ver online:** https://navarrovaz.github.io/rumo-solucoes-site/
 

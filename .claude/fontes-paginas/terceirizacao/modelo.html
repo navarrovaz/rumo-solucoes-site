@@ -508,7 +508,7 @@
   <div class="wrap">
     <div class="cab rv"><span class="micro-l">Proposta de terceirização</span><h2 class="h1" id="pdT" data-b="text">Vamos montar <span class="tone">o seu time.</span></h2><p class="lead">Conte o perfil que você precisa. A Rumo retorna com uma proposta para o seu cenário.</p></div>
     <div class="panel cd lit" id="panel" data-b="fill">
-      <!-- ENVIO POR E-MAIL (P12 do guia): o site está no GitHub Pages, sem servidor. O envio abre o e-mail do visitante com o pedido pronto, endereçado a DESTINO (no script). Trocar por serviço de formulários ou CRM quando houver. -->
+      <!-- ENVIO PELA API DO SITE (P12 resolvida, 2026-12-18): o mesmo backend do formulário de Contato (POST /api/contact-submissions, painel /admin/ e aviso por e-mail). Perfil, senioridade e formato vão no campo mensagem. No GitHub Pages não há API: o envio falha e a página oferece o WhatsApp e o e-mail comercial. -->
       <form class="form" id="form" novalidate>
         <div class="f"><label for="fPerfil">Perfil</label><select id="fPerfil" name="perfil">
           <option value="">Escolha um perfil</option>
@@ -529,10 +529,11 @@
         <div class="f"><label for="fNome">Nome</label><input id="fNome" name="nome" autocomplete="name" required aria-describedby="eNome"><span class="err" id="eNome" hidden></span></div>
         <div class="f"><label for="fEmp">Empresa</label><input id="fEmp" name="empresa" autocomplete="organization" required aria-describedby="eEmp"><span class="err" id="eEmp" hidden></span></div>
         <div class="f"><label for="fEmail">E-mail corporativo</label><input id="fEmail" name="email" type="email" autocomplete="email" required aria-describedby="eEmail"><span class="err" id="eEmail" hidden></span></div>
-        <div class="f"><label for="fTel">Telefone</label><input id="fTel" name="telefone" type="tel" autocomplete="tel"></div>
-        <div class="f full"><label for="fMsg">Mensagem</label><textarea id="fMsg" name="mensagem" rows="5" placeholder="Conte um pouco sobre o seu projeto ou o que o seu time precisa"></textarea></div>
+        <div class="f"><label for="fTel">Celular</label><input id="fTel" name="celular" type="tel" autocomplete="tel-national" inputmode="numeric" maxlength="15" placeholder="(31) 99999-9999" required aria-describedby="eTel"><span class="err" id="eTel" hidden></span></div>
+        <div class="f full"><label for="fMsg">Mensagem</label><textarea id="fMsg" name="mensagem" rows="5" maxlength="1700" placeholder="Conte um pouco sobre o seu projeto ou o que o seu time precisa"></textarea></div>
         <div class="send"><small>Seus dados servem só para responder a este pedido, conforme a LGPD.</small><button class="btn btn-primary" type="submit">Solicitar proposta <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button></div>
-        <div class="ok" id="ok" hidden role="status"><p class="h4">Seu pedido está pronto no seu e-mail.</p><p>Abrimos o seu programa de e-mail com tudo preenchido. É só enviar, e um especialista da Rumo responde.</p></div>
+        <p class="err full" id="eEnvio" role="alert" hidden></p>
+        <div class="ok" id="ok" hidden role="status"><p class="h4">Pedido enviado.</p><p>Um especialista da Rumo vai falar com você em breve.</p></div>
       </form>
     </div>
   </div>
@@ -662,7 +663,7 @@ $$('.qa-q').forEach(b => b.addEventListener('click', () => { const it = b.closes
   perfil.addEventListener('change', aplicar); aplicar();
 })();
 
-/* ---------- formulário (envio desligado) ---------- */
+/* ---------- formulário: envio para a API do site (mesmo backend do Contato) ---------- */
 const form = $('#form');
 const ICO = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>';
 function checar(id, eid, ok, msg){ const el = $(id), e = $(eid); el.setAttribute('aria-invalid', ok ? 'false' : 'true'); e.hidden = ok; e.innerHTML = ok ? '' : ICO + msg; return ok; }
@@ -670,25 +671,36 @@ const regras = [
   ['#fNome', '#eNome', () => $('#fNome').value.trim().length > 1, 'Informe o seu nome.'],
   ['#fEmp', '#eEmp', () => $('#fEmp').value.trim().length > 1, 'Informe a empresa.'],
   ['#fEmail', '#eEmail', () => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test($('#fEmail').value.trim()), 'Informe um e-mail válido.'],
+  ['#fTel', '#eTel', () => $('#fTel').value.replace(/\D/g, '').length === 11, 'Informe o celular com DDD e 9 dígitos. Ex.: (31) 99999-9999'],
 ];
+const tel = $('#fTel');
+tel.addEventListener('input', () => { const d = tel.value.replace(/\D/g, '').slice(0, 11); tel.value = !d ? '' : d.length <= 2 ? '(' + d : d.length <= 7 ? '(' + d.slice(0, 2) + ') ' + d.slice(2) : '(' + d.slice(0, 2) + ') ' + d.slice(2, 7) + '-' + d.slice(7); });
 regras.forEach(([id, eid, f, msg]) => $(id).addEventListener('input', () => { if ($(id).getAttribute('aria-invalid') === 'true') checar(id, eid, f(), msg); }));
-form.addEventListener('submit', e => {
+form.addEventListener('submit', async e => {
   e.preventDefault();
   const ok = regras.map(([id, eid, f, msg]) => checar(id, eid, f(), msg));
   const primeiro = regras.find((r, i) => !ok[i]);
   if (primeiro) { $(primeiro[0]).focus(); return; }
-  // envio pelo e-mail do visitante: monta o pedido e abre o programa de e-mail
-  const DESTINO = 'comercial@rumosolucoes.com';
+  // envio para a API do site: o pedido de terceirização vai no campo mensagem
   const val = id => ($(id).value || '').trim();
   const fmt = (form.querySelector('input[name="formato"]:checked') || {}).value || '';
-  const linhas = [['Perfil', val('#fPerfil')], ['Senioridade', $('#fNivel').disabled ? 'A definir na conversa' : val('#fNivel')], ['Formato', fmt], ['Nome', val('#fNome')], ['Empresa', val('#fEmp')], ['E-mail', val('#fEmail')], ['Telefone', val('#fTel')]]
+  const NL = String.fromCharCode(10);
+  const pedido = [['Perfil', val('#fPerfil')], ['Senioridade', $('#fNivel').disabled ? 'A definir na conversa' : val('#fNivel')], ['Formato', fmt]]
     .filter(([, v]) => v).map(([k, v]) => k + ': ' + v);
   const msg = val('#fMsg');
-  const NL = String.fromCharCode(10);
-  const corpo = linhas.join(NL) + (msg ? NL + NL + 'Mensagem:' + NL + msg : '');
-  location.href = 'mailto:' + DESTINO + '?subject=' + encodeURIComponent('Proposta de terceirização · ' + val('#fEmp')) + '&body=' + encodeURIComponent(corpo);
-  [...form.children].forEach(c => { if (c.id !== 'ok') c.hidden = true; });
-  $('#ok').hidden = false;
+  const corpo = { nome: val('#fNome'), celular: val('#fTel'), email: val('#fEmail'), empresa: val('#fEmp'), segmento: '',
+    mensagem: ['Pedido de proposta de terceirização', ...pedido].join(NL) + (msg ? NL + NL + msg : '') };
+  const bt = form.querySelector('button[type="submit"]'), falha = $('#eEnvio');
+  bt.disabled = true; falha.hidden = true;
+  try {
+    const r = await fetch('/api/contact-submissions', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(corpo) });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    [...form.children].forEach(c => { if (c.id !== 'ok') c.hidden = true; });
+    $('#ok').hidden = false;
+  } catch (erro) {
+    falha.innerHTML = ICO + '<span>Não foi possível enviar agora. Tente de novo em instantes ou fale com a gente pelo <a href="https://wa.me/5531983256299?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Rumo%20e%20quero%20falar%20com%20o%20time%20comercial" target="_blank" rel="noopener">WhatsApp</a> ou em <a href="mailto:comercial@rumosolucoes.com">comercial@rumosolucoes.com</a>.</span>';
+    falha.hidden = false;
+  } finally { bt.disabled = false; }
 });
 
 /* ---------- enxame de cursores: constrói cada seção quando ela entra na tela ---------- */

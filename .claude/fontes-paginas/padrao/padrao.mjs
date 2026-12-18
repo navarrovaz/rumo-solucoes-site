@@ -206,7 +206,7 @@ function noMain(h, fn) {
 
 // cta: card final próprio (o blog passa um por artigo, conforme o tema, 2026-12-16)
 export function aplicarPadrao(h, pagina, cta) {
-  if (!['home', 'infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae', 'datacar', 'genial', 'telemedicina-veterinaria', 'agente-rh', 'outsourcing', 'blog', 'contato'].includes(pagina)) throw new Error('página desconhecida: ' + pagina);
+  if (!['home', 'infra', 'ia', 'software', 'terceirizacao', 'pricefleet', 'sgae', 'datacar', 'genial', 'telemedicina-veterinaria', 'agente-rh', 'outsourcing', 'blog', 'contato', '404'].includes(pagina)) throw new Error('página desconhecida: ' + pagina);
   h = h.replace(/<style data-padrao>[\s\S]*?<\/style>\n?/, '').replace(/<script data-padrao>[\s\S]*?<\/script>\n?/, '');
   // fundo no preto da Home
   h = h.replace(/<html lang="pt-BR"(?![^>]*data-fundo)/, '<html lang="pt-BR" data-fundo="preto-puro"')

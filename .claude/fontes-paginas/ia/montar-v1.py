@@ -320,7 +320,7 @@ sofi = r'''<!-- S07 · Produtos: a Sófi, agente próprio em operação -->
         <span class="micro-l">Em operação</span>
         <h2 class="h2" id="sfT">A Sófi já atende <span class="tone">clientes e o time da Rumo.</span></h2>
         <p>Assistente virtual humanizada e multicanal, com foco em WhatsApp. Interpreta áudios, vídeos, prints, PDFs e mensagens de texto e faz a triagem antes de passar a conversa para um especialista.</p>
-        <div class="quem" aria-label="Quem a Sófi atende"><span>Startvet</span><span>SGAE</span><span>PriceFleet</span><span>Genial</span><span>Carbel</span><span>Barigui</span><span>RH e Infraestrutura da Rumo</span></div>
+        <div class="quem" aria-label="Quem a Sófi atende"><span>SGAE</span><span>PriceFleet</span><span>Genial</span><span>Carbel</span><span>Barigui</span><span>RH e Infraestrutura da Rumo</span></div>
       </div>
       <div class="fluxo-s cd lum" id="fluxoS">
         <div class="fs-col"><span class="tag">Chega</span>''' + ''.join('<span class="fs-in">%s%s</span>' % (svg(I[k]), t) for k, t in ENT) + r'''</div>

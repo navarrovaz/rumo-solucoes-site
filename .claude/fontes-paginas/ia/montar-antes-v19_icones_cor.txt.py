@@ -435,7 +435,7 @@ sofi = r'''<!-- S07 · Produtos: a Sófi em operação, num quadro fixo que a ro
             <span class="micro-l">Em operação</span>
             <h2 class="h2" id="sfT">A Sófi já atende <span class="tone">clientes e o time da Rumo.</span></h2>
             <p>Assistente virtual humanizada e multicanal, com foco em WhatsApp. Interpreta áudios, vídeos, prints, PDFs e mensagens de texto e faz a triagem antes de passar a conversa para um especialista.</p>
-            <div class="quem" aria-label="Quem a Sófi atende"><span>Startvet</span><span>SGAE</span><span>PriceFleet</span><span>Genial</span><span>Carbel</span><span>Barigui</span><span>RH e Infraestrutura da Rumo</span></div>
+            <div class="quem" aria-label="Quem a Sófi atende"><span>SGAE</span><span>PriceFleet</span><span>Genial</span><span>Carbel</span><span>Barigui</span><span>RH e Infraestrutura da Rumo</span></div>
             <div class="passos-s" role="group" aria-label="Etapas da Sófi"><button type="button" data-p="0" aria-current="true">1 · Chega</button><button type="button" data-p="1">2 · Triagem</button><button type="button" data-p="2">3 · Especialista</button></div>
           </div>
           <div class="fluxo-s cd lum" id="fluxoS" data-p="0">

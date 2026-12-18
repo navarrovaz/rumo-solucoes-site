@@ -140,7 +140,7 @@ const main = `<main id="top">
         <h2 class="ct-fim-t rv" id="fimT">Construa a sua carreira <span class="ac">na Rumo.</span></h2>
         <p class="ct-fim-l rv">Plano de carreira, feedback constante, treinamentos internos, mais de 20 benefícios e um RH sempre presente, numa empresa certificada Great Place to Work.</p>
         <div class="ct-fim-b rv">
-          <a class="btn btn-primary lg" href="https://www.linkedin.com/company/rumo-tecnologia/jobs/" target="_blank" rel="noopener">Ver vagas abertas ${I.seta}</a>
+          <a class="btn btn-primary lg" href="https://jobs.compleo.app/rumosolucoes/joblist" target="_blank" rel="noopener">Ver vagas abertas ${I.seta}</a>
           <a class="btn btn-secondary lg" href="../sobre/">Conhecer a nossa cultura</a>
         </div>
       </div>
