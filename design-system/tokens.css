@@ -205,7 +205,7 @@
   --success:        var(--color-success-500);
   --error:          var(--color-error-400);
 
-  --grain-opacity:  .04;
+  --grain-opacity:  .06; /* [v0.8.75, E113] a camada .texture .grain de todas as páginas */
   --grain-blend:    overlay;
 }
 
@@ -238,8 +238,8 @@
   --surface-soft-alt: var(--color-ice-50);
   --disc:           var(--color-ice-900);
 
-  --grain-opacity:  .025;
-  --grain-blend:    soft-light;
+  --grain-opacity:  .06; /* [v0.8.75, E113] igual ao preto: as páginas usam a mesma camada nas faixas claras */
+  --grain-blend:    overlay;
 }
 
 /* Preto puro no lugar de #050505: só na nova Home (v0.8.20, E55). A página marca <html data-fundo="preto-puro">.
@@ -363,8 +363,8 @@
 
 /* ============ 4. LAYOUT E MOVIMENTO ============ */
 :root {
-  --container-max: 1720px;
-  --page-margin:   clamp(1.5rem, 5.5vw, 5rem);
+  --container-max: 1440px; /* [v0.8.75, E113] o .wrap de todas as páginas publicadas; o manual previa 1720px */
+  --page-margin:   clamp(1rem, 5.5vw, 5rem); /* [v0.8.75, E113] 16px no celular, como no site; ou a área segura do aparelho, se maior */
   --gutter:        clamp(1rem, 1.6vw, 1.5rem);
   --section-y:       clamp(6rem, 11vw, 10rem);
   --section-y-tight: clamp(4rem, 8vw, 8rem);

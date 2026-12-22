@@ -1,8 +1,8 @@
 # Design System: Site Rumo Soluções
 
 > **Papel:** guia de design vivo do site e dos produtos digitais da Rumo Soluções. Fonte de verdade para qualquer página, seção, componente, landing page ou peça web, consultado por designers, desenvolvedores e agentes do Rumo-cowork.
-> **Status:** v0.8.74 de 2026-12-18: otimização para buscadores, assistentes de IA e celular (E112). Nenhum texto abaixo de 12px (`mono-micro` passa de 11 para 12px); títulos de 50 a 60 caracteres e descrições de 120 a 160; link canônico, Open Graph e dados estruturados em todas as páginas; imagens em WebP com versões para o celular e texto alternativo; fontes e bibliotecas sem travar o carregamento; `llms.txt`, `llms-full.txt` e `robots.txt` na raiz. Tudo aplicado por `python scripts/otimizar-paginas.py`, que deve rodar depois de gerar qualquer página. Antes, v0.8.73 de 2026-12-18: revisão antes da troca do site no Azure (E111). "Carreiras" leva às vagas na Compleo; as notícias da Home são os artigos do blog; os botões de compartilhar usam o endereço do próprio artigo; nova página 404 no visual do site; o formulário da Terceirização envia para a API do site, como o Contato (P12 resolvida). Antes, v0.8.72 de 2026-12-18: link "Contato" no menu do topo e no menu do celular de todas as páginas, depois de Blog, levando a `/contato/` (10.5, E110). Antes, v0.8.71 de 2026-12-18: página de Contato (`/contato/`) que abre no preto do site e tem, ao lado do rótulo "Contato", o botão "Ver versão clara", que troca para o tom neutro claro das páginas de produto e fica lembrado no navegador; tudo na composição da referência do usuário: título grande à esquerda e texto à direita, formulário num painel cinza-claro com a foto do time ao lado, quatro canais em colunas com ícone em círculo (WhatsApp, e-mail, endereço e redes sociais) e painel final de Trabalhe conosco com fotos verticais da cultura; texto da capa em até 3 linhas e uma linha cinza (`border`) entre as seções; menu claro só na versão clara desta página; o formulário envia para a API do site (`POST /api/contact-submissions`) com os campos dela (10.4, E109). Antes, v0.8.70 de 2026-12-16: balão flutuante do WhatsApp comercial em todas as páginas, a pedido do usuário (Rodapé, E108). Antes, v0.8.69 de 2026-12-16: o rodapé de todas as páginas passa a ter as redes sociais da Rumo (TikTok, Instagram, Facebook e LinkedIn) abaixo dos selos, a pedido do usuário (Rodapé, E107). Antes, v0.8.68 de 2026-12-16: a página do blog (`/blog/`) é refeita na estrutura da referência do usuário (frameworkdigital.com.br/blog): capa em painel com o degradê vivo da capa da Sobre, "BLOG DA RUMO" na margem esquerda do grid e a frase na margem direita, lista de artigos em uma coluna com barra lateral fixa (busca, recentes e temas) e paginação sempre visível; sem card final e com todo azul no azul da marca (`rumo-500`), a pedido do usuário (12.6, E106). Antes, v0.8.67 de 2026-12-16: blog no ar em código: página com a lista de artigos (`/blog/`) e página de artigo com corpo claro de leitura no tom neutro, texto na largura do grid, índice recolhível no topo, fotos e vídeos no meio do texto, tabela, compartilhar no LinkedIn e nos Stories do Instagram, avaliação de 1 a 5 estrelas e comentários com moderação (Supabase); o link "Blog" do menu e do rodapé e o "Ver todas as notícias" da Home passam a levar a `/blog/` (12.6, E105). Antes, v0.8.66 de 2026-12-15: o case de app de cliente passa a se chamar Telemedicina Veterinária, em `/produtos/telemedicina-veterinaria/`, sem citar a marca do cliente em texto, endereço, arquivos e imagens (marca desfocada nas telas e apagada da parede na capa); o texto vai para o passado, porque o serviço foi descontinuado; no menu Produtos, o segmento do item é "Saúde animal" (E104). Antes, v0.8.65 de 2026-12-15: o menu Produtos começa pelo Outsourcing de TI e cada item ganha, ao lado do nome, o segmento atendido em `text-caption` e `fg-subtle` (E103). Antes, v0.8.64 de 2026-12-15: três páginas novas no menu Produtos, no modelo das páginas de produto: Telemedicina Veterinária (case de app de cliente), Agente de RH e Outsourcing de TI, com rótulo próprio na hero; o link "Cases" sai do menu, do rodapé e da página Sobre (E102). Antes, v0.8.63 de 2026-12-15: na página Sobre, os rostos que flutuam na última seção passam a ser os avatares ilustrados da Cultura (E101). Antes, v0.8.62 de 2026-12-15: na página Sobre, o Rumo em Movimento ganha os fatos novos da base (participação voluntária, projeto sem fins lucrativos custeado em mais de 70% pela Rumo, prêmios e kit), o card do meio do GPTW passa a azul e a foto mostra o troféu, e a última seção volta à faixa azul-clara com os botões no padrão da capa (E100). Antes, v0.8.61 de 2026-12-15: na página Sobre, a foto da forma orgânica do Rumo em Movimento passa a ser a do grupo no dia de trilha, enviada pelo usuário (E99). Antes, v0.8.60 de 2026-12-15: na página Sobre, a última seção volta ao card final do padrão do site (E72), com os pixels em movimento, e deixa de ser exceção (E98). Antes, v0.8.59 de 2026-12-15: na página Sobre, os produtos passam a uma grade 2 × 2 com a estrutura de texto dos cards da Home (top headline, título em duas linhas, subtítulo em duas linhas e botão), e o cabeçalho da seção alinha título e texto pela base no grid de 12 colunas (E97). Antes, v0.8.58 de 2026-12-15: na página Sobre, a seção de produtos passa a seguir a blocagem da seção de produtos da Home, nas cores da página, e o botão final vira "Confira nossos cases" no padrão oficial `btn-primary btn-luz lg` (E96). Antes, v0.8.57 de 2026-12-15: na página Sobre, o Rumo em Movimento troca os espaços demarcados por fotos reais: a foto das equipes na forma orgânica e oito fotos na galeria horizontal (E95). Antes, v0.8.56 de 2026-12-15: na página Sobre, as duas fileiras das Ações internas trocam os espaços demarcados por dez fotos reais do time (E94). Antes, v0.8.55 de 2026-12-15: na página Sobre, os rostos dos cards da Cultura viram avatares ilustrados em SVG, o cabeçalho das Ações internas passa a ter o título à esquerda e o texto à direita, lado a lado, e o Rumo em Movimento abre como "o nosso maior case interno", com a assinatura do programa entre aspas abaixo do título (E93). Antes, v0.8.54 de 2026-12-15: na Nossa história da página Sobre, os marcos saem dos cards pastel coloridos para cards neutros (`bg-sunken`, contorno `border`, ícone em `azul-600`), todos do mesmo tamanho e com texto em duas linhas; os textos deixam de citar soluções da Rumo pelo nome (E92). Antes, v0.8.53 de 2026-12-15: a capa da página Sobre passa a ter o texto centralizado, só com rótulo, título, subtítulo e dois botões; o título fica em duas linhas, a primeira maior, e o subtítulo é mais estreito que o título; saem o fio e o card de vidro (E91). Antes, v0.8.52 de 2026-12-15: na página Sobre, sai a seção Onde estamos (mapa), as ações internas passam do preto para o painel azul da capa (`azul-600`, não o ciano da marca) e entram os selos: GPTW Brasil e GPTW Minas Gerais nos cards do GPTW e ISO 9001 no cabeçalho da ISO (E90). Antes, v0.8.51 de 2026-12-15: a página Sobre ganha o visual claro da referência Codify (codify.framer.website) com o conteúdo da E88 intacto: fundo branco e faixas em cinza-gelo, cards pastel em 16 px de raio, uma só faixa escura (ações internas) e um CTA final claro com rostos do time e formas em ciano, exceção ao card final da E72 só nesta página (E89). Antes, v0.8.50 de 2026-12-15: a página Sobre é refeita por inteiro na estrutura de dez blocos do usuário (capa mantida, segmentos em loop, história, mapa, cultura, ações internas, Rumo em Movimento, GPTW, ISO 9001 e produtos), no preto do site com faixas claras neutras; saem os tokens de título `h2-xl`, `h3-xl`, `h3-lg` e `h4-lg`, evolução E88. v0.8.49 de 2026-12-15: na página Sobre, todos os botões voltam ao padrão do site (`btn btn-primary lg` e `btn btn-secondary lg`, com a seta `ico`) e o bloco de título da capa volta ao tamanho das outras páginas (título em `hero-wide`, parágrafo `lead` curto, dois botões); sai o token `capa`, evolução E87. v0.8.48 de 2026-12-15: página Sobre a Rumo ainda mais perto da referência Sterling: capa com o degradê vivo da referência em WebGL (cores `capa-*`, empurrado pelo cursor), títulos e parágrafos com o número de caracteres por linha da referência, trecho azul dos títulos no `rumo-500`, botões azuis, fotos do Magnific nos serviços e setores, história em quatro etapas com fio de progresso e setores que trocam foto e legenda, com os tokens `capa`, `h2-xl`, `h3-xl`, `h3-lg`, `h4-lg`, `radius-xl` e `radius-2xl`, evolução E86. v0.8.47 de 2026-12-14: página Sobre a Rumo com a capa no degradê azul da referência Sterling, painéis e cards azuis no `azul-600` da seção 2 da Política de Qualidade, seções brancas onde a referência é branca e cada texto com o mesmo número de linhas da referência, evolução E85. v0.8.46 de 2026-12-14: página Sobre a Rumo refeita inteira na composição da referência Sterling, página branca com o gelo das faixas claras e painéis pretos arredondados, evolução E84. v0.8.45 de 2026-12-14: página Sobre a Rumo com faixas brancas, cinzas e azuis alternadas com o preto e capa editorial, evolução E83. v0.8.44 de 2026-12-14: página Sobre a Rumo (`/sobre/`) no preto do site, para clientes e talentos, evolução E82. v0.8.43 de 2026-12-14: página do Genial (`/produtos/genial/`) no modelo das páginas de produto, evolução E81. v0.8.42 de 2026-12-14: cores próprias na Política de Qualidade: faixas azuis com texto branco nas seções 2 (`azul-600`, `#0077CC`) e 5 (`azul-700`, `#0066CC`) e faixa da missão no marinho `marinho-950` (`#0A1628`), evolução E78; logos de clientes coloridos em cards que flutuam, evolução E79; fio, bolinhas das top headlines e botão principal da faixa clara em ciano `rumo-500`, e cards dos princípios animados, ainda em E78. Título do hero da página em `text-hero-wide`, maior que os das seções, evolução E80. v0.8.41 de 2026-12-14: página de Política de Qualidade (`/sobre/politica-de-qualidade/`) na composição da página do site antigo, com o tom neutro das faixas claras das páginas de produto e espaços demarcados onde ainda faltam fotos, evolução E77. v0.8.40 de 2026-12-13: ícones coloridos em círculo na seção "Por que a Rumo" da Terceirização, evolução E76, publicada em 2026-12-13. v0.8.39 de 2026-12-13: página do DataCar Navigator (`/produtos/datacar/`) no modelo das páginas de produto, evolução E75, publicada em 2026-12-13. v0.8.38 de 2026-12-13: página do SGAE (`/produtos/sgae/`) no modelo das páginas de produto, com o gerador comum `.claude/fontes-paginas/produto/modelo.mjs`, evolução E74, publicada em 2026-12-13. v0.8.37 de 2026-12-13: primeira página de produto, PriceFleet (`/produtos/pricefleet/`), que vira o modelo padrão das páginas de produto (12.4), com a blocagem, os textos e as imagens da página do produto no portfólio de cases, com faixas brancas e cinza neutras alternadas com o preto (sem o gelo), ciano só no preto e títulos 100% pretos no claro, evolução E73. v0.8.36 de 2026-12-13: padrão do site em todas as páginas (fundo preto puro, títulos em degradê e azul e card final da página de IA, menos na Terceirização, que mantém o formulário; top headline no modelo da página de IA, bolinha azul e texto mono em caixa alta, sem pílula; botões em loop desfeitos a pedido do usuário), evolução E72 (local). v0.8.35 de 2026-12-11: no hero da Infraestrutura, texto e botões embaixo à esquerda e card branco do diagnóstico embaixo à direita, sobre a foto inteira, evolução E71 (local). v0.8.34 de 2026-12-11: na página de Infraestrutura e Cibersegurança, o hero em bento dá lugar a uma foto que ocupa o hero inteiro, enviada pelo usuário, evolução E70 (local). v0.8.33 de 2026-12-11: na página de Infraestrutura e Cibersegurança, hero em bento, faixa de serviços coloridos, manifesto no lugar do card claro e perfis de infraestrutura no lugar de "Por que a Rumo", com diagramações variadas, evolução E69 (local). v0.8.32 de 2026-12-11: a página de Infraestrutura e Cibersegurança é refeita na identidade das páginas publicadas (fotos reais escuras e azuis do Magnific, card branco, ícones coloridos, status em verde) e o painel dos serviços sai do hero, evolução E68 (local). v0.8.31 de 2026-12-11: no hero da página de Infraestrutura e Cibersegurança, a foto do card dá lugar a um painel com os seis serviços (frase digitada com destaques, abas e rodapé), como o card da referência Cartesia, evolução E67 (local). v0.8.30 de 2026-12-11: na página de Infraestrutura e Cibersegurança, o hero com foto de fundo (E65) é recusado e entra o hero na referência Cartesia com a diagramação do Starks: moldura de linhas, texto centrado e a foto num card sobre uma faixa de pixels em degraus em degradê de ciano, evolução E66 (local). v0.8.29 de 2026-12-11: na página de Infraestrutura e Cibersegurança, o hero dos fios (E62) dá lugar ao S02 com foto e fade, na composição do hero com foto de Softwares: a foto de banco de imagem do bloco abaixo do hero (E64) vira o fundo do hero, espelhada, e o bloco sai, exceção a 7.1 e 7.2, evolução E65 (local). v0.8.28 de 2026-12-11: na página de Infraestrutura e Cibersegurança, a faixa de perfis e tecnologias abaixo do hero dá lugar a um retângulo grande com foto, na blocagem do bloco do Starks, exceção a 7.1 e 7.2 (foto de banco de imagem em caixa, sem fade), evolução E64 (local). v0.8.27 de 2026-12-11: a família do site passa a ser a **Inter**, a do site Starks, no lugar da Geist, em títulos, corpo e interface; a Geist Mono fica nos rótulos (3.1), evolução E63 (local). v0.8.26 de 2026-12-11: hero da página de Infraestrutura e Cibersegurança no conceito do site Starks (fios que convergem no símbolo da Rumo), efeito liberado no hero de página interna (S02), evolução E62 (local, em avaliação). v0.8.25 de 2026-12-11: hero da mesma página no conceito do site Signal (mapa de rede vivo com HUD), evolução E61 (recusada pelo usuário e substituída pela E62, não publicada). v0.8.24 de 2026-12-11: a nova Home é aprovada pelo usuário e publicada no lugar da anterior; as evoluções E49 a E58 deixam de ser locais. Entram na biblioteca as sete seções da nova Home (S24 a S30) e o peso 300 nos números da lista de Desafios (3.2), evolução E60. Na mesma entrega, a faixa de perfis profissionais abaixo do hero com os emblemas `dm-*` (2.12) e a faixa de pixels em gravata do hero de Softwares atrás do card "Quem somos", exceções a 2.12 e 9, evolução E59. v0.8.23 de 2026-12-11: card do DataCar na seção de produtos da nova Home com a peça do produto (foto de modelo com o laranja do DataCar e texto na imagem), exceção a 2.1 (laranja), 7.1 e 7.2, evolução E58 (publicada na v0.8.24). v0.8.22 de 2026-12-11: card do SGAE na seção de produtos da nova Home com a peça clara do produto (personagem 3D, celular inclinado com o app), exceção a 1.5, 7.4 e 7.5, evolução E57; na mesma rodada, os produtos da nova Home passam a ser PriceFleet, SGAE e DataCar (publicada na v0.8.24). v0.8.21 de 2026-12-11: quadros dos selos da seção Diferenciais da nova Home com a luz ciano girando pela borda em loop, exceção a 9 (loops perto de texto de leitura), evolução E56; na mesma entrega, a faixa "Empresas que confiam na Rumo" vira o slider da faixa de profissionais do hero, com os logos em cinza (M09) (publicada na v0.8.24). v0.8.20 de 2026-12-11: na nova Home, tudo o que era #050505 vira preto puro (`ink-950` e `bg` passam a `ink-1000` pelo escopo `[data-fundo="preto-puro"]` de `tokens.css`, e os véus e sombras escritos com transparência também), exceção a 1.4, 1.5 e à tabela de neutros; as demais páginas seguem em `ink-950`, evolução E55 (publicada na v0.8.24). v0.8.19 de 2026-12-11: seção Diferenciais da nova Home refeita pela referência do usuário (título à esquerda, três quadros com os selos e três cards), com os quadros dos selos em preto puro, no novo token `ink-1000` (#000000), exceção a 1.4 e 1.5; o símbolo em vidro da E53 sai da seção, evolução E54 (publicada na v0.8.24). v0.8.18 de 2026-12-10: símbolo em vidro 3D da S19 também na seção Diferenciais da nova Home, sozinho e girando devagar, exceção a 2.8, evolução E53 (substituída pela E54, não publicada). v0.8.17 de 2026-12-10: regra de título do site passa a ser degradê e azul (token `heading-gradient` e trecho principal em `brand-text`), no lugar dos dois tons branco e cinza, evolução E52; aplicada na nova Home, as demais páginas aguardam a migração (local). v0.8.16 de 2026-12-10: teste do degradê e azul nos títulos da nova Home, evolução E51 (publicada na v0.8.24). v0.8.15 de 2026-12-10: ícones dos cards de Serviços da nova Home com uma cor por serviço, exceção a 2.9, evolução E50 (publicada na v0.8.24). v0.8.14 de 2026-12-09: card claro "Quem somos" na nova Home, com o título "Sobre a *Rumo*" e a 2ª linha em Geist itálico 600, exceções a 1.5, 2.3 e 3.2, evolução E49 (publicada na v0.8.24). v0.8.13 de 2026-11-30: hero da Home com a 1ª frase do título em azul, a 2ª em branco e os quatro serviços do subtítulo em azul, exceções a 1.4 e 3.4, evolução E48. v0.8.12 de 2026-11-30: Home mais curta, com a S19 logo depois do hero, sem a faixa de tecnologias e sem o manifesto (12.2), evolução E47. v0.8.11 de 2026-11-30: títulos do site (display, h1, hero-wide, h2 e h3) em peso 500 e espaçamento -0,04em, como na página Softwares e Aplicativos (3.2, 3.3), evolução E46. v0.8.10 de 2026-11-29: página Softwares e Aplicativos com slider de segmentos atendidos, 3 cards animados em container dark (Aplicativos, Integração e Sustentação) com wireframes SaaS clean, jornada com desprendimento dos cards em escala 1:1 e tokens `dm-*` (2.12), evolução E45. v0.8.9 de 2026-11-29: hero de Softwares e Aplicativos na blocagem do Sluice, com o título no novo token `hero-wide` (3.3), evolução E44. v0.8.8 de 2026-11-26: retrato real de colaborador no hero da página Softwares e Aplicativos, exceção à 7.2, evolução E43. v0.8.7 de 2026-11-25: no menu de Serviços, "Software" e "Aplicativos Mobile" viram um item só, "Softwares e Aplicativos" (10.5, 12.1), evolução E42. v0.8.6 de 2026-11-24: demonstração da página de IA num card dark, com o WhatsApp Web em tela cheia e o RD Station CRM em sequência (2.10, 2.11, S06), evolução E41. v0.8.5 de 2026-11-24: perguntas frequentes no modelo da página de IA em todas as páginas (S13) e faixa de tecnologias da Home no bloco com divisórias da página de IA (S10b), evolução E40. v0.8.4 aprovada em 2026-11-23 (página de Inteligência Artificial revisada pelo usuário, 12.3): logos de Google Drive, Outlook e DeepSeek na faixa de tecnologias e regra para marcas de cor escura (2.7), interface do WhatsApp nas ilustrações de conversa (2.10) e exceção de loop para o celular do card de destaque (9.5), tudo na evolução E39, usados na página de Inteligência Artificial; o menu passa a apontar para ela. v0.8.3 aprovada em 2026-11-19 (página de Terceirização revisada pelo usuário): primeira página de serviço publicada (12.3), neon verde e violeta nos cards de modelo de contratação (2.9), enxame de cursores que constrói a página e contorno neon que segue o cursor (M19, M20), itens do menu sem página apontando para a Home (evolução E38). v0.8.2 de 2026-11-16: listas de Serviços (Terceirização, Software, Aplicativos Mobile, Inteligência Artificial, Infraestrutura) e Produtos (PriceFleet, DataCar, SGAE, Genial) na navegação, com mapa do site atualizado (10.5, 12.1, evolução E37). v0.8.1 de 2026-11-16: guia alinhado à Home publicada, que é a versão oficial (navegação sem mega menu, rodapé, vidro, S12 Notícias, S17 e numeração da Home; S18 em revisão; evolução E36). v0.8 aprovada em 2026-11-13 (Home em código revisada pelo usuário): serviços na Home com o símbolo da Rumo em vidro 3D como fio condutor (S19, E31), wordmark do arquivo do usuário em Plus Jakarta Sans com degradê prateado (2.8). v0.7 de 2026-11-12: Home reorganizada pela estratégia de posicionamento (S18 Especialistas; S05 e S10 saem da Home; evolução E27), containers no preto com borda neon (E28), logos da stack nas cores originais (E29) e manifesto travado com fundo ciano (E30). v0.6 de 2026-11-09: governança do design system (tokens em `design-system/tokens.css`, verificador automático e registro de pendências, evolução E26). v0.5 aprovada em 2026-10-23 (Home em código revisada pelo usuário): site só no preto infinito, textura de linhas + grão em movimento, spotlight que acompanha o cursor, CTA em todo card de serviço, faixa de tecnologias, avaliações do Google e perguntas frequentes (evoluções E19 a E25). v0.4 aprovada em 2026-10-22. Promovido a guia de contexto em `style/` em 2026-10-23. Evoluções E01 a E25 aplicadas ao manual de design (seção 18 deste documento).
-> **Referência em código:** Home · Desktop 1440 publicada em https://navarrovaz.github.io/rumo-solucoes-site/, com todos os efeitos deste guia funcionando.
+> **Status:** v0.8.75 de 2026-12-22: revisão do site publicado (E113). O guia passa a descrever o que está no ar em rumosolucoes.com, medido nas 19 páginas: retrato consolidado de botões, tipografia, cores, textura, fotografia e diagramação na nova seção 0.1; botões em `lg` (52 px) e `sm` (40 px), primário com luz no hero e ação em lista com círculo da seta (10.1); título do hero por tipo de página e peso 600 só em detalhes de interface (3.2, 3.3); superfícies claras neutras nas páginas de produto e institucionais, com o texto de apoio em `ink-600` (2.3, 2.4, 8.10); container de 1440 px com margens de 16 a 80 px (4.2, `tokens.css`); raios de 12 px em cards e 24 px em painéis (5.1); fotos em card sem fade, hero com foto de fundo e mosaico (7.2, 7.7); grão a 6% em todas as superfícies (8.1, `tokens.css`); o que destoa do padrão fica nas pendências P14 a P17. Antes, v0.8.74 de 2026-12-18: otimização para buscadores, assistentes de IA e celular (E112). Nenhum texto abaixo de 12px (`mono-micro` passa de 11 para 12px); títulos de 50 a 60 caracteres e descrições de 120 a 160; link canônico, Open Graph e dados estruturados em todas as páginas; imagens em WebP com versões para o celular e texto alternativo; fontes e bibliotecas sem travar o carregamento; `llms.txt`, `llms-full.txt` e `robots.txt` na raiz. Tudo aplicado por `python scripts/otimizar-paginas.py`, que deve rodar depois de gerar qualquer página. Antes, v0.8.73 de 2026-12-18: revisão antes da troca do site no Azure (E111). "Carreiras" leva às vagas na Compleo; as notícias da Home são os artigos do blog; os botões de compartilhar usam o endereço do próprio artigo; nova página 404 no visual do site; o formulário da Terceirização envia para a API do site, como o Contato (P12 resolvida). Antes, v0.8.72 de 2026-12-18: link "Contato" no menu do topo e no menu do celular de todas as páginas, depois de Blog, levando a `/contato/` (10.5, E110). Antes, v0.8.71 de 2026-12-18: página de Contato (`/contato/`) que abre no preto do site e tem, ao lado do rótulo "Contato", o botão "Ver versão clara", que troca para o tom neutro claro das páginas de produto e fica lembrado no navegador; tudo na composição da referência do usuário: título grande à esquerda e texto à direita, formulário num painel cinza-claro com a foto do time ao lado, quatro canais em colunas com ícone em círculo (WhatsApp, e-mail, endereço e redes sociais) e painel final de Trabalhe conosco com fotos verticais da cultura; texto da capa em até 3 linhas e uma linha cinza (`border`) entre as seções; menu claro só na versão clara desta página; o formulário envia para a API do site (`POST /api/contact-submissions`) com os campos dela (10.4, E109). Antes, v0.8.70 de 2026-12-16: balão flutuante do WhatsApp comercial em todas as páginas, a pedido do usuário (Rodapé, E108). Antes, v0.8.69 de 2026-12-16: o rodapé de todas as páginas passa a ter as redes sociais da Rumo (TikTok, Instagram, Facebook e LinkedIn) abaixo dos selos, a pedido do usuário (Rodapé, E107). Antes, v0.8.68 de 2026-12-16: a página do blog (`/blog/`) é refeita na estrutura da referência do usuário (frameworkdigital.com.br/blog): capa em painel com o degradê vivo da capa da Sobre, "BLOG DA RUMO" na margem esquerda do grid e a frase na margem direita, lista de artigos em uma coluna com barra lateral fixa (busca, recentes e temas) e paginação sempre visível; sem card final e com todo azul no azul da marca (`rumo-500`), a pedido do usuário (12.6, E106). Antes, v0.8.67 de 2026-12-16: blog no ar em código: página com a lista de artigos (`/blog/`) e página de artigo com corpo claro de leitura no tom neutro, texto na largura do grid, índice recolhível no topo, fotos e vídeos no meio do texto, tabela, compartilhar no LinkedIn e nos Stories do Instagram, avaliação de 1 a 5 estrelas e comentários com moderação (Supabase); o link "Blog" do menu e do rodapé e o "Ver todas as notícias" da Home passam a levar a `/blog/` (12.6, E105). Antes, v0.8.66 de 2026-12-15: o case de app de cliente passa a se chamar Telemedicina Veterinária, em `/produtos/telemedicina-veterinaria/`, sem citar a marca do cliente em texto, endereço, arquivos e imagens (marca desfocada nas telas e apagada da parede na capa); o texto vai para o passado, porque o serviço foi descontinuado; no menu Produtos, o segmento do item é "Saúde animal" (E104). Antes, v0.8.65 de 2026-12-15: o menu Produtos começa pelo Outsourcing de TI e cada item ganha, ao lado do nome, o segmento atendido em `text-caption` e `fg-subtle` (E103). Antes, v0.8.64 de 2026-12-15: três páginas novas no menu Produtos, no modelo das páginas de produto: Telemedicina Veterinária (case de app de cliente), Agente de RH e Outsourcing de TI, com rótulo próprio na hero; o link "Cases" sai do menu, do rodapé e da página Sobre (E102). Antes, v0.8.63 de 2026-12-15: na página Sobre, os rostos que flutuam na última seção passam a ser os avatares ilustrados da Cultura (E101). Antes, v0.8.62 de 2026-12-15: na página Sobre, o Rumo em Movimento ganha os fatos novos da base (participação voluntária, projeto sem fins lucrativos custeado em mais de 70% pela Rumo, prêmios e kit), o card do meio do GPTW passa a azul e a foto mostra o troféu, e a última seção volta à faixa azul-clara com os botões no padrão da capa (E100). Antes, v0.8.61 de 2026-12-15: na página Sobre, a foto da forma orgânica do Rumo em Movimento passa a ser a do grupo no dia de trilha, enviada pelo usuário (E99). Antes, v0.8.60 de 2026-12-15: na página Sobre, a última seção volta ao card final do padrão do site (E72), com os pixels em movimento, e deixa de ser exceção (E98). Antes, v0.8.59 de 2026-12-15: na página Sobre, os produtos passam a uma grade 2 × 2 com a estrutura de texto dos cards da Home (top headline, título em duas linhas, subtítulo em duas linhas e botão), e o cabeçalho da seção alinha título e texto pela base no grid de 12 colunas (E97). Antes, v0.8.58 de 2026-12-15: na página Sobre, a seção de produtos passa a seguir a blocagem da seção de produtos da Home, nas cores da página, e o botão final vira "Confira nossos cases" no padrão oficial `btn-primary btn-luz lg` (E96). Antes, v0.8.57 de 2026-12-15: na página Sobre, o Rumo em Movimento troca os espaços demarcados por fotos reais: a foto das equipes na forma orgânica e oito fotos na galeria horizontal (E95). Antes, v0.8.56 de 2026-12-15: na página Sobre, as duas fileiras das Ações internas trocam os espaços demarcados por dez fotos reais do time (E94). Antes, v0.8.55 de 2026-12-15: na página Sobre, os rostos dos cards da Cultura viram avatares ilustrados em SVG, o cabeçalho das Ações internas passa a ter o título à esquerda e o texto à direita, lado a lado, e o Rumo em Movimento abre como "o nosso maior case interno", com a assinatura do programa entre aspas abaixo do título (E93). Antes, v0.8.54 de 2026-12-15: na Nossa história da página Sobre, os marcos saem dos cards pastel coloridos para cards neutros (`bg-sunken`, contorno `border`, ícone em `azul-600`), todos do mesmo tamanho e com texto em duas linhas; os textos deixam de citar soluções da Rumo pelo nome (E92). Antes, v0.8.53 de 2026-12-15: a capa da página Sobre passa a ter o texto centralizado, só com rótulo, título, subtítulo e dois botões; o título fica em duas linhas, a primeira maior, e o subtítulo é mais estreito que o título; saem o fio e o card de vidro (E91). Antes, v0.8.52 de 2026-12-15: na página Sobre, sai a seção Onde estamos (mapa), as ações internas passam do preto para o painel azul da capa (`azul-600`, não o ciano da marca) e entram os selos: GPTW Brasil e GPTW Minas Gerais nos cards do GPTW e ISO 9001 no cabeçalho da ISO (E90). Antes, v0.8.51 de 2026-12-15: a página Sobre ganha o visual claro da referência Codify (codify.framer.website) com o conteúdo da E88 intacto: fundo branco e faixas em cinza-gelo, cards pastel em 16 px de raio, uma só faixa escura (ações internas) e um CTA final claro com rostos do time e formas em ciano, exceção ao card final da E72 só nesta página (E89). Antes, v0.8.50 de 2026-12-15: a página Sobre é refeita por inteiro na estrutura de dez blocos do usuário (capa mantida, segmentos em loop, história, mapa, cultura, ações internas, Rumo em Movimento, GPTW, ISO 9001 e produtos), no preto do site com faixas claras neutras; saem os tokens de título `h2-xl`, `h3-xl`, `h3-lg` e `h4-lg`, evolução E88. v0.8.49 de 2026-12-15: na página Sobre, todos os botões voltam ao padrão do site (`btn btn-primary lg` e `btn btn-secondary lg`, com a seta `ico`) e o bloco de título da capa volta ao tamanho das outras páginas (título em `hero-wide`, parágrafo `lead` curto, dois botões); sai o token `capa`, evolução E87. v0.8.48 de 2026-12-15: página Sobre a Rumo ainda mais perto da referência Sterling: capa com o degradê vivo da referência em WebGL (cores `capa-*`, empurrado pelo cursor), títulos e parágrafos com o número de caracteres por linha da referência, trecho azul dos títulos no `rumo-500`, botões azuis, fotos do Magnific nos serviços e setores, história em quatro etapas com fio de progresso e setores que trocam foto e legenda, com os tokens `capa`, `h2-xl`, `h3-xl`, `h3-lg`, `h4-lg`, `radius-xl` e `radius-2xl`, evolução E86. v0.8.47 de 2026-12-14: página Sobre a Rumo com a capa no degradê azul da referência Sterling, painéis e cards azuis no `azul-600` da seção 2 da Política de Qualidade, seções brancas onde a referência é branca e cada texto com o mesmo número de linhas da referência, evolução E85. v0.8.46 de 2026-12-14: página Sobre a Rumo refeita inteira na composição da referência Sterling, página branca com o gelo das faixas claras e painéis pretos arredondados, evolução E84. v0.8.45 de 2026-12-14: página Sobre a Rumo com faixas brancas, cinzas e azuis alternadas com o preto e capa editorial, evolução E83. v0.8.44 de 2026-12-14: página Sobre a Rumo (`/sobre/`) no preto do site, para clientes e talentos, evolução E82. v0.8.43 de 2026-12-14: página do Genial (`/produtos/genial/`) no modelo das páginas de produto, evolução E81. v0.8.42 de 2026-12-14: cores próprias na Política de Qualidade: faixas azuis com texto branco nas seções 2 (`azul-600`, `#0077CC`) e 5 (`azul-700`, `#0066CC`) e faixa da missão no marinho `marinho-950` (`#0A1628`), evolução E78; logos de clientes coloridos em cards que flutuam, evolução E79; fio, bolinhas das top headlines e botão principal da faixa clara em ciano `rumo-500`, e cards dos princípios animados, ainda em E78. Título do hero da página em `text-hero-wide`, maior que os das seções, evolução E80. v0.8.41 de 2026-12-14: página de Política de Qualidade (`/sobre/politica-de-qualidade/`) na composição da página do site antigo, com o tom neutro das faixas claras das páginas de produto e espaços demarcados onde ainda faltam fotos, evolução E77. v0.8.40 de 2026-12-13: ícones coloridos em círculo na seção "Por que a Rumo" da Terceirização, evolução E76, publicada em 2026-12-13. v0.8.39 de 2026-12-13: página do DataCar Navigator (`/produtos/datacar/`) no modelo das páginas de produto, evolução E75, publicada em 2026-12-13. v0.8.38 de 2026-12-13: página do SGAE (`/produtos/sgae/`) no modelo das páginas de produto, com o gerador comum `.claude/fontes-paginas/produto/modelo.mjs`, evolução E74, publicada em 2026-12-13. v0.8.37 de 2026-12-13: primeira página de produto, PriceFleet (`/produtos/pricefleet/`), que vira o modelo padrão das páginas de produto (12.4), com a blocagem, os textos e as imagens da página do produto no portfólio de cases, com faixas brancas e cinza neutras alternadas com o preto (sem o gelo), ciano só no preto e títulos 100% pretos no claro, evolução E73. v0.8.36 de 2026-12-13: padrão do site em todas as páginas (fundo preto puro, títulos em degradê e azul e card final da página de IA, menos na Terceirização, que mantém o formulário; top headline no modelo da página de IA, bolinha azul e texto mono em caixa alta, sem pílula; botões em loop desfeitos a pedido do usuário), evolução E72 (local). v0.8.35 de 2026-12-11: no hero da Infraestrutura, texto e botões embaixo à esquerda e card branco do diagnóstico embaixo à direita, sobre a foto inteira, evolução E71 (local). v0.8.34 de 2026-12-11: na página de Infraestrutura e Cibersegurança, o hero em bento dá lugar a uma foto que ocupa o hero inteiro, enviada pelo usuário, evolução E70 (local). v0.8.33 de 2026-12-11: na página de Infraestrutura e Cibersegurança, hero em bento, faixa de serviços coloridos, manifesto no lugar do card claro e perfis de infraestrutura no lugar de "Por que a Rumo", com diagramações variadas, evolução E69 (local). v0.8.32 de 2026-12-11: a página de Infraestrutura e Cibersegurança é refeita na identidade das páginas publicadas (fotos reais escuras e azuis do Magnific, card branco, ícones coloridos, status em verde) e o painel dos serviços sai do hero, evolução E68 (local). v0.8.31 de 2026-12-11: no hero da página de Infraestrutura e Cibersegurança, a foto do card dá lugar a um painel com os seis serviços (frase digitada com destaques, abas e rodapé), como o card da referência Cartesia, evolução E67 (local). v0.8.30 de 2026-12-11: na página de Infraestrutura e Cibersegurança, o hero com foto de fundo (E65) é recusado e entra o hero na referência Cartesia com a diagramação do Starks: moldura de linhas, texto centrado e a foto num card sobre uma faixa de pixels em degraus em degradê de ciano, evolução E66 (local). v0.8.29 de 2026-12-11: na página de Infraestrutura e Cibersegurança, o hero dos fios (E62) dá lugar ao S02 com foto e fade, na composição do hero com foto de Softwares: a foto de banco de imagem do bloco abaixo do hero (E64) vira o fundo do hero, espelhada, e o bloco sai, exceção a 7.1 e 7.2, evolução E65 (local). v0.8.28 de 2026-12-11: na página de Infraestrutura e Cibersegurança, a faixa de perfis e tecnologias abaixo do hero dá lugar a um retângulo grande com foto, na blocagem do bloco do Starks, exceção a 7.1 e 7.2 (foto de banco de imagem em caixa, sem fade), evolução E64 (local). v0.8.27 de 2026-12-11: a família do site passa a ser a **Inter**, a do site Starks, no lugar da Geist, em títulos, corpo e interface; a Geist Mono fica nos rótulos (3.1), evolução E63 (local). v0.8.26 de 2026-12-11: hero da página de Infraestrutura e Cibersegurança no conceito do site Starks (fios que convergem no símbolo da Rumo), efeito liberado no hero de página interna (S02), evolução E62 (local, em avaliação). v0.8.25 de 2026-12-11: hero da mesma página no conceito do site Signal (mapa de rede vivo com HUD), evolução E61 (recusada pelo usuário e substituída pela E62, não publicada). v0.8.24 de 2026-12-11: a nova Home é aprovada pelo usuário e publicada no lugar da anterior; as evoluções E49 a E58 deixam de ser locais. Entram na biblioteca as sete seções da nova Home (S24 a S30) e o peso 300 nos números da lista de Desafios (3.2), evolução E60. Na mesma entrega, a faixa de perfis profissionais abaixo do hero com os emblemas `dm-*` (2.12) e a faixa de pixels em gravata do hero de Softwares atrás do card "Quem somos", exceções a 2.12 e 9, evolução E59. v0.8.23 de 2026-12-11: card do DataCar na seção de produtos da nova Home com a peça do produto (foto de modelo com o laranja do DataCar e texto na imagem), exceção a 2.1 (laranja), 7.1 e 7.2, evolução E58 (publicada na v0.8.24). v0.8.22 de 2026-12-11: card do SGAE na seção de produtos da nova Home com a peça clara do produto (personagem 3D, celular inclinado com o app), exceção a 1.5, 7.4 e 7.5, evolução E57; na mesma rodada, os produtos da nova Home passam a ser PriceFleet, SGAE e DataCar (publicada na v0.8.24). v0.8.21 de 2026-12-11: quadros dos selos da seção Diferenciais da nova Home com a luz ciano girando pela borda em loop, exceção a 9 (loops perto de texto de leitura), evolução E56; na mesma entrega, a faixa "Empresas que confiam na Rumo" vira o slider da faixa de profissionais do hero, com os logos em cinza (M09) (publicada na v0.8.24). v0.8.20 de 2026-12-11: na nova Home, tudo o que era #050505 vira preto puro (`ink-950` e `bg` passam a `ink-1000` pelo escopo `[data-fundo="preto-puro"]` de `tokens.css`, e os véus e sombras escritos com transparência também), exceção a 1.4, 1.5 e à tabela de neutros; as demais páginas seguem em `ink-950`, evolução E55 (publicada na v0.8.24). v0.8.19 de 2026-12-11: seção Diferenciais da nova Home refeita pela referência do usuário (título à esquerda, três quadros com os selos e três cards), com os quadros dos selos em preto puro, no novo token `ink-1000` (#000000), exceção a 1.4 e 1.5; o símbolo em vidro da E53 sai da seção, evolução E54 (publicada na v0.8.24). v0.8.18 de 2026-12-10: símbolo em vidro 3D da S19 também na seção Diferenciais da nova Home, sozinho e girando devagar, exceção a 2.8, evolução E53 (substituída pela E54, não publicada). v0.8.17 de 2026-12-10: regra de título do site passa a ser degradê e azul (token `heading-gradient` e trecho principal em `brand-text`), no lugar dos dois tons branco e cinza, evolução E52; aplicada na nova Home, as demais páginas aguardam a migração (local). v0.8.16 de 2026-12-10: teste do degradê e azul nos títulos da nova Home, evolução E51 (publicada na v0.8.24). v0.8.15 de 2026-12-10: ícones dos cards de Serviços da nova Home com uma cor por serviço, exceção a 2.9, evolução E50 (publicada na v0.8.24). v0.8.14 de 2026-12-09: card claro "Quem somos" na nova Home, com o título "Sobre a *Rumo*" e a 2ª linha em Geist itálico 600, exceções a 1.5, 2.3 e 3.2, evolução E49 (publicada na v0.8.24). v0.8.13 de 2026-11-30: hero da Home com a 1ª frase do título em azul, a 2ª em branco e os quatro serviços do subtítulo em azul, exceções a 1.4 e 3.4, evolução E48. v0.8.12 de 2026-11-30: Home mais curta, com a S19 logo depois do hero, sem a faixa de tecnologias e sem o manifesto (12.2), evolução E47. v0.8.11 de 2026-11-30: títulos do site (display, h1, hero-wide, h2 e h3) em peso 500 e espaçamento -0,04em, como na página Softwares e Aplicativos (3.2, 3.3), evolução E46. v0.8.10 de 2026-11-29: página Softwares e Aplicativos com slider de segmentos atendidos, 3 cards animados em container dark (Aplicativos, Integração e Sustentação) com wireframes SaaS clean, jornada com desprendimento dos cards em escala 1:1 e tokens `dm-*` (2.12), evolução E45. v0.8.9 de 2026-11-29: hero de Softwares e Aplicativos na blocagem do Sluice, com o título no novo token `hero-wide` (3.3), evolução E44. v0.8.8 de 2026-11-26: retrato real de colaborador no hero da página Softwares e Aplicativos, exceção à 7.2, evolução E43. v0.8.7 de 2026-11-25: no menu de Serviços, "Software" e "Aplicativos Mobile" viram um item só, "Softwares e Aplicativos" (10.5, 12.1), evolução E42. v0.8.6 de 2026-11-24: demonstração da página de IA num card dark, com o WhatsApp Web em tela cheia e o RD Station CRM em sequência (2.10, 2.11, S06), evolução E41. v0.8.5 de 2026-11-24: perguntas frequentes no modelo da página de IA em todas as páginas (S13) e faixa de tecnologias da Home no bloco com divisórias da página de IA (S10b), evolução E40. v0.8.4 aprovada em 2026-11-23 (página de Inteligência Artificial revisada pelo usuário, 12.3): logos de Google Drive, Outlook e DeepSeek na faixa de tecnologias e regra para marcas de cor escura (2.7), interface do WhatsApp nas ilustrações de conversa (2.10) e exceção de loop para o celular do card de destaque (9.5), tudo na evolução E39, usados na página de Inteligência Artificial; o menu passa a apontar para ela. v0.8.3 aprovada em 2026-11-19 (página de Terceirização revisada pelo usuário): primeira página de serviço publicada (12.3), neon verde e violeta nos cards de modelo de contratação (2.9), enxame de cursores que constrói a página e contorno neon que segue o cursor (M19, M20), itens do menu sem página apontando para a Home (evolução E38). v0.8.2 de 2026-11-16: listas de Serviços (Terceirização, Software, Aplicativos Mobile, Inteligência Artificial, Infraestrutura) e Produtos (PriceFleet, DataCar, SGAE, Genial) na navegação, com mapa do site atualizado (10.5, 12.1, evolução E37). v0.8.1 de 2026-11-16: guia alinhado à Home publicada, que é a versão oficial (navegação sem mega menu, rodapé, vidro, S12 Notícias, S17 e numeração da Home; S18 em revisão; evolução E36). v0.8 aprovada em 2026-11-13 (Home em código revisada pelo usuário): serviços na Home com o símbolo da Rumo em vidro 3D como fio condutor (S19, E31), wordmark do arquivo do usuário em Plus Jakarta Sans com degradê prateado (2.8). v0.7 de 2026-11-12: Home reorganizada pela estratégia de posicionamento (S18 Especialistas; S05 e S10 saem da Home; evolução E27), containers no preto com borda neon (E28), logos da stack nas cores originais (E29) e manifesto travado com fundo ciano (E30). v0.6 de 2026-11-09: governança do design system (tokens em `design-system/tokens.css`, verificador automático e registro de pendências, evolução E26). v0.5 aprovada em 2026-10-23 (Home em código revisada pelo usuário): site só no preto infinito, textura de linhas + grão em movimento, spotlight que acompanha o cursor, CTA em todo card de serviço, faixa de tecnologias, avaliações do Google e perguntas frequentes (evoluções E19 a E25). v0.4 aprovada em 2026-10-22. Promovido a guia de contexto em `style/` em 2026-10-23. Evoluções E01 a E25 aplicadas ao manual de design (seção 18 deste documento).
+> **Referência em código:** o site publicado em https://rumosolucoes.com (desde 2026-12-18, a partir do `main` deste repositório), com todos os efeitos deste guia funcionando. O retrato do que está no ar fica na seção 0.1.
 > **Contexto visual:** este arquivo não tem imagens. Para ver cada padrão, consulte o PDF `Designer Gráfico/output/2026-10-22-design-system-site/Rumo-Solucoes-Design-System-Site-v0.4.pdf` (pasta Rumo-cowork do OneDrive; as saídas não estão no repositório) (42 páginas, sumário na página 2) e o Figma [Rumo · Site · Design System](https://www.figma.com/design/5t3Mwrd1SHHL1t9K7SGZKS) (time Marketing Rumo).
 > **Escopo:** site institucional rumosolucoes.com (marca mãe Rumo Soluções, com páginas de produto) e produtos digitais.
 > **Base:** `rumo-cowork/Designer Gráfico/style/manual-de-design.md` (identidade atual), evoluída para web. O resumo das regras do site está no manual, seção 18.
@@ -13,7 +13,7 @@
 
 ## Índice
 
-0. Como usar este documento
+0. Como usar este documento (0.1 Padrão do site publicado)
 1. Direção criativa
 2. Cor
 3. Tipografia
@@ -52,7 +52,8 @@ Este é o documento de contexto para quem projeta ou desenvolve qualquer página
 
 - Valores de token (`design-system/tokens.css`, seção 16) são a fonte de verdade técnica. Tabelas ao longo do texto explicam o porquê.
 - Itens **[EVOLUÇÃO]** marcam onde o site amplia o manual. Todos (E01 a E25) foram aprovados e aplicados ao manual em 2026-10-23.
-- Itens **[v0.5]** substituem regras anteriores deste guia. Onde uma regra antiga cita seção clara, vale a versão v0.5: o site não usa seções claras.
+- Itens **[v0.5]** substituem regras anteriores deste guia. Na v0.5 o site deixou de usar seções claras; desde a v0.8.37 elas voltaram, no tom neutro, nas páginas de produto e nas institucionais (0.1, 2.3). Home e páginas de serviço seguem só no preto.
+- A seção 0.1 resume o padrão do site publicado [v0.8.75]. Quando uma regra antiga de outra seção disser outra coisa, vale o resumo.
 - Para ver um padrão antes de aplicá-lo, abra a página correspondente do PDF (sumário na página 2) ou o Figma.
 - Mudanças aprovadas no site atualizam este arquivo, o Figma e o PDF juntos. Uma mudança de identidade (cor, tipografia, logo) também sobe para o manual.
 - Itens **[PENDENTE]** dependem de material ou decisão do usuário (seção 19).
@@ -88,6 +89,70 @@ Este é o documento de contexto para quem projeta ou desenvolve qualquer página
 | 12. Template Home | 39 |
 | 16. Tokens | 40 |
 | 20. Checklist de página | 41 |
+
+### 0.1 Padrão do site publicado [v0.8.75, E113]
+
+Retrato do que está no ar em rumosolucoes.com, medido nas 19 páginas publicadas em 2026-12-22 (commit `54310a6`, tela de 1440 px, estilos calculados pelo navegador). Use este resumo como ponto de partida de qualquer página nova; os detalhes ficam nas seções citadas. O que destoa do padrão está nas pendências P14 a P17 (seção 19), à espera de decisão.
+
+**Botões (10.1)**
+
+| Item | No ar |
+|---|---|
+| Formato | Pílula (`radius-pill`), texto `button` (15 px, 500, -0,005em), seta `ico` à direita, 10 px entre texto e seta |
+| Tamanhos | `lg`, igual ao padrão: 52 px de altura e 26 px de padding · `sm`: 40 px, 18 px e texto `small` (14 px) |
+| Primário | Fundo `brand` (#00ACE5), texto `on-brand` (preto puro, 8:1) |
+| Primário com luz | `btn-primary btn-luz`: mesmo visual do primário; a luz `light-near` → `light-core` dá uma volta pela borda ao entrar na tela e gira em loop sob o cursor. Só no CTA principal do hero |
+| Secundário | Transparente, contorno interno de 1 px em branco a 16% (34% no hover), texto `fg`. Na faixa clara, contorno `border-strong`; no painel azul, contorno branco a 55% |
+| Pares | Hero: `btn-primary btn-luz lg` + `btn-secondary lg` · Card final: `btn-primary lg` + link com seta · Menu: `btn-primary sm` "Diagnóstico gratuito" · Cards e verso de card: `sm` |
+| Ação em lista | Pílula de 52 px com contorno, como o secundário, e ao lado um círculo de 52 px em `brand` com a seta (lista de Desafios da Home) |
+
+**Tipografia (3)**
+
+| Item | No ar |
+|---|---|
+| Famílias | Inter em títulos, texto e interface; Geist Mono em top headlines, rótulos e títulos de coluna do rodapé. Plus Jakarta Sans só no wordmark em vidro (2.8) |
+| Pesos | 400 e 500. 600 só em detalhes de interface (3.2). 300 só nos números dos Desafios da Home |
+| Título do hero | Depende da página (3.3): `display` 80 px no Contato e na 404; `hero-wide` 60 px na Home, Terceirização, Softwares e Política de Qualidade; `h1` 64 px na IA, Privacidade e Blog; `h2` 48 px quando o hero tem foto (Infraestrutura, páginas de produto, Sobre) |
+| Título de seção | `h2` (48 px, 500, -0,04em) em todas as páginas: `heading-gradient` com um trecho em `brand-text` no preto; preto sólido no claro |
+| Títulos de card | `h3` 28 px nos cards grandes e `h4` 20 px nos cards, em 500 e `fg` |
+| Texto | `lead` 20 px (1,55) · `body` 17 px (1,6) · `small` 14 px · `caption` 13 px. Texto de apoio em `fg-muted`: #A1A1A1 no preto, #3D3D3D no claro |
+| Top headline | Bolinha de 6 px em `brand` + Geist Mono 12 px, caixa alta, +0,06em, `fg-muted`, sem caixa em volta (10.3) |
+| Mínimo | 12 px. Abaixo disso, só dentro de telas ilustrativas (mockups da Softwares e Aplicativos) |
+
+**Cores (2)**
+
+| Superfície | Onde | Cores |
+|---|---|---|
+| Preto puro | Todas as páginas marcam `data-fundo="preto-puro"`. Home e páginas de serviço inteiras; hero, Desafio, Resultados e card final dos produtos; cabeçalho dos artigos; Contato e Política de Privacidade | Fundo #000000 (`ink-950` vale `ink-1000`); cards em degradê `ink-925` → `ink-1000`; texto branco, `ink-400` e `ink-500`; ciano `rumo-500` em botões, trecho do título, bolinhas e ícones |
+| Claro neutro | Faixas claras dos produtos, da Sobre, da Política de Qualidade e do Blog (`data-tom="neutro"`) | Branco `ink-0` e cinza `ink-50`, alternados; títulos pretos; texto `ink-600` e `ink-550`; bordas `ink-200` e `ink-300`; números de tópico em `brand-text` |
+| Azul chapado | Ações internas da Sobre; duas faixas da Política de Qualidade | `azul-600` e `azul-700` com texto branco; `marinho-950` na faixa da missão da Qualidade |
+| Capa viva | Sobre e Blog | Degradê `capa-*` em WebGL |
+| Gelo | Card "Quem somos" da Home e faixa final da Sobre | `ice-0` → `ice-50` |
+
+**Textura (8.1)**
+
+Em todas as páginas, numa camada fixa acima do conteúdo e abaixo do menu: linhas de 1 px a cada 3 px a 2,8% e grão SVG a 6% em `overlay`, deslocando em 7 passos a cada 1,4 s (parado com movimento reduzido). Nas faixas claras as linhas usam `fg`, então ficam escuras. Cards no preto ficam no degradê `ink-925` → `ink-1000`, sem contorno ou com fio `border`. Grade de pontos com luz que segue o cursor só nos destaques: card final e hero da IA.
+
+**Fotografia (7)**
+
+| Uso | No ar |
+|---|---|
+| Foto de fundo do hero | Home, Infraestrutura e Política de Qualidade: a foto cobre o hero, com véu preto da esquerda e da base; texto e botões embaixo, à esquerda |
+| Foto em card (padrão) | Caixa com `radius-lg` (12 px), sem fade e sem contorno. Foto do hero dos produtos e capa do artigo em `radius-panel` (24 px). Sobre, Contato e Blog em 16 a 20 px |
+| Mosaico | Fotos de proporções diferentes lado a lado: Tradição no setor financeiro (Home), Ações internas e Rumo em Movimento (Sobre) |
+| Origem | Fotos reais do time quando a pessoa é da Rumo (Sobre, Contato, Política de Qualidade, Terceirização); banco de imagens Magnific, com a identidade escura e azul, nos serviços, produtos e Home; telas reais dos sistemas nos produtos, com nomes desfocados |
+| Tratamento | Escuro e frio, pessoas sem olhar para a câmera (exceto retratos reais autorizados); leve dessaturação (`saturate(.8) contrast(1.04)`) quando a foto destoa do conjunto; nunca filtro colorido |
+| Logos de clientes | Brancos monocromáticos no preto (`brightness(0) invert(1)`), em faixa que corre; coloridos só na Política de Qualidade |
+
+**Diagramação (4, 5)**
+
+| Item | No ar |
+|---|---|
+| Container | 1440 px, margens `clamp(16px, 5,5vw, 80px)` (ou a área segura do celular, se maior), grid de 12 colunas |
+| Ritmo | `section-y` entre seções (160 px; 158 px numa tela de 1440); `section-y-tight` (115 a 128 px) em faixas curtas e no fim do hero |
+| Raios | 12 px em cards e mídias; 24 px em painéis (card final, foto do hero dos produtos, foto do NOC, capa do artigo); pílula em botões e tags; círculo em discos de ícone e avatares; 16 e 20 px só nas páginas claras institucionais (Sobre, Contato, Blog) |
+| Cabeçalho de seção | Varia de uma seção para a seguinte (4.6): título à esquerda e texto à direita alinhados pela base, centrado, empilhado ou título com o conteúdo ao lado |
+| Fim da página | Home, serviços e produtos: perguntas frequentes (S13) → card final (S14) → rodapé. A Terceirização termina no formulário; o Blog, na paginação |
 
 ---
 
@@ -195,14 +260,14 @@ O manual tem três tons escuros (#050505, #171717, #262626). Um site precisa de 
 | Token | HEX | Papel |
 |---|---|---|
 | `ink-1000` | `#000000` | Preto puro: fundo dos quadros dos selos da Home [v0.8.19, E54] e, na página inteira, no lugar de todo `ink-950` (`data-fundo="preto-puro"`), primeiro na Home [v0.8.20, E55] e, desde a v0.8.36 (E72), em todas as páginas |
-| `ink-950` | `#050505` | Fundo base (oficial) |
+| `ink-950` | `#050505` | Fundo base (oficial). No site, todas as páginas marcam `data-fundo="preto-puro"` e o `ink-950` vale `ink-1000` [v0.8.75, 0.1]; o #050505 segue nas peças fora do site |
 | `ink-925` | `#0B0B0B` | Fundo afundado, rodapé, fim do degradê |
 | `ink-900` | `#121212` | Início do degradê radial de fundo |
 | `ink-850` | `#171717` | Superfície: cards, painéis, inputs (oficial) |
 | `ink-800` | `#1E1E1E` | Superfície elevada, hover de card |
 | `ink-750` | `#262626` | Borda e divisor (oficial) |
 | `ink-700` | `#2E2E2E` | Borda forte, hover de borda |
-| `ink-600` | `#3D3D3D` | Desabilitado, trilhas inativas |
+| `ink-600` | `#3D3D3D` | Desabilitado, trilhas inativas. No claro neutro, texto de apoio (`fg-muted`, 10,9:1 no branco) [v0.8.37, E73] |
 | `ink-500` | `#858585` | Texto terciário: legendas, metadados |
 | `ink-400` | `#A1A1A1` | Texto secundário: corpo (oficial) |
 | `ink-550` | `#616161` | Tom neutro [v0.8.37, E73]: texto de apoio no branco, só nas páginas de produto |
@@ -301,7 +366,9 @@ São estes nomes que os componentes usam. Cada um muda de valor conforme a super
 | Superfície | Proporção aproximada |
 |---|---|
 | Seções escuras | 75% fundos `ink` · 18% textos (branco e cinzas) · 5% ciano · 2% funcionais |
-| Página inteira [v0.5] | 100% no preto infinito. Nenhuma seção clara: o ritmo entre seções vem de espaço, fios de 1px que esmaecem nas pontas e mudanças de densidade dos efeitos |
+| Home e páginas de serviço [v0.5, v0.8.75] | 100% no preto puro. Nenhuma seção clara: o ritmo entre seções vem de espaço, fios de 1px que esmaecem nas pontas e mudanças de densidade dos efeitos |
+| Páginas de produto [v0.8.37, E73] | Preto no hero, no Desafio, nos Resultados e no card final; faixas claras neutras (branco `ink-0` e cinza `ink-50`, alternados) no meio. Cerca de metade da página em cada superfície |
+| Páginas institucionais [v0.8.75] | Sobre: página clara com a capa viva, uma faixa `azul-600` e o fim no gelo. Política de Qualidade: hero com foto, faixas azuis, marinho e cinza. Blog: capa e lista claras; artigo com cabeçalho preto e corpo branco. Contato e Política de Privacidade: preto (o Contato tem a versão clara opcional, E109) |
 | Card "Quem somos" [v0.8.14] | Exceção: card claro (fundo claro da 2.6) dentro da seção escura, com o preto em volta. Não é seção clara: a página continua no preto (E49) |
 | S03 travada [v0.7] | Exceção: durante o pin, o fundo vai do preto ao ciano e volta ao preto antes de soltar. Sobre o ciano, texto em `on-brand` (#050505), frase final em branco, provas pretas (E30) |
 
@@ -324,8 +391,20 @@ São estes nomes que os componentes usam. Cada um muda de valor conforme a super
 | `#F2555A` | `#050505` | 6,0:1 | AA |
 | `#C4262E` | `#FFFFFF` | 5,7:1 | AA |
 | `#0B7A10` | `#FFFFFF` | 5,5:1 | AA |
+| `#FFFFFF` | `#000000` (preto puro, todas as páginas) [v0.8.75] | 21:1 | AAA |
+| `#A1A1A1` | `#000000` | 8,1:1 | AAA |
+| `#858585` | `#000000` | 5,7:1 | AA |
+| `#000000` | `#00ACE5` (botão primário no preto puro) | 8,0:1 | AAA |
+| `#000000` | `#F4F4F4` (título na faixa cinza) | 19,1:1 | AAA |
+| `#3D3D3D` | `#FFFFFF` (texto de apoio no claro neutro) | 10,9:1 | AAA |
+| `#3D3D3D` | `#F4F4F4` | 9,9:1 | AAA |
+| `#616161` | `#FFFFFF` | 6,2:1 | AA |
+| `#616161` | `#F4F4F4` | 5,6:1 | AA |
+| `#00759C` | `#F4F4F4` (número de tópico na faixa cinza) | 4,7:1 | AA |
+| `#FFFFFF` | `#0077CC` (faixa azul) | 4,7:1 | AA |
+| `#00ACE5` | `#FFFFFF` | 2,6:1 | **Falha** em texto. No branco, o ciano só aparece em bolinhas, ícones e botões com texto preto; a exceção é o Blog (E106) |
 
-`#3D3D3D` e `#262626` nunca levam texto: são só estrutura.
+No preto, `#3D3D3D` e `#262626` nunca levam texto: são só estrutura. No claro neutro, `#3D3D3D` (`ink-600`) é o texto de apoio [v0.8.75].
 
 ### 2.5 Acentos de produto [EVOLUÇÃO]
 
@@ -519,7 +598,8 @@ Na página `servicos/softwares-e-aplicativos/index.html`, o slider de segmentos 
 | Lead, corpo, interface, navegação | 400 (Regular) |
 | Números do HUD | Geist Mono 400 |
 | Números da lista de Desafios [v0.8.24] | **300 (Light)**, só no `.ds-n` da Home (E60), em `text-h2` e `fg-subtle`. Fora dele, o site não usa 300 |
-| 700 ou mais | Não usar |
+| 600 (SemiBold) [v0.8.75] | Só em detalhes de interface: links do menu do celular (28 px), negrito do aviso do WhatsApp, iniciais dos avatares e o itálico do card "Quem somos". Nunca em títulos de seção ou de card (ver P16) |
+| 700 ou mais | Não usar. Exceção: dentro de telas ilustrativas (mockups), que seguem a interface que imitam |
 | Itálico [v0.8.14] | Só na 2ª linha do título do card "Quem somos" ("*Rumo*"), em Inter itálico 600 (Geist até a v0.8.26), carregado à parte (E49). Fora dele, o site não usa itálico |
 
 No máximo 3 pesos por tela.
@@ -546,6 +626,17 @@ Escala harmônica: o display tem cerca de **4x o lead** (Lumora: 68px sobre 18px
 | `button` | `0.9375rem` | 15 | 1 | -0.005em | 500 | Texto de botão |
 | `mono-micro` | `0.75rem` | 12 | 1 | 0.06em | Mono 400 | Camada HUD. CAIXA ALTA. Era 11px até a v0.8.74 (E112): nenhum texto do site fica abaixo de 12px |
 
+**Título do hero por tipo de página [v0.8.75, E113].** Medido no site publicado (1440 px):
+
+| Token | No ar | Páginas |
+|---|---|---|
+| `display` | 80 px | Contato e 404: texto curto, sem foto |
+| `hero-wide` | 60 px | Home, Terceirização, Softwares e Aplicativos, Política de Qualidade: título em duas linhas largas |
+| `h1` | 64 px (63 px em 1440) | Inteligência Artificial, Política de Privacidade, lista do Blog e artigo |
+| `h2` | 48 px | Hero com foto ao lado ou ao fundo: Infraestrutura, páginas de produto e Sobre (pedido do usuário em 2026-11-27: com foto ao lado, título, lead e botões menores) |
+
+Fora do hero, todo título de seção usa `h2` (48 px). Cards grandes usam `h3` (28 px) e cards comuns `h4` (20 px). A pergunta do FAQ (S13) fica em `body` (17 px) peso 400, com a resposta em `body` `fg-muted`.
+
 [EVOLUÇÃO] Corpo mínimo de **16px** (o manual aceitava 0.9rem, cerca de 14px). 16px é o mínimo confortável em tela e evita zoom automático em campos no iOS.
 
 ### 3.4 Regras de composição tipográfica
@@ -562,7 +653,7 @@ Escala harmônica: o display tem cerca de **4x o lead** (Lumora: 68px sobre 18px
 ### 3.5 Hierarquia padrão de uma seção
 
 ```
-[label]   SERVIÇOS                      → rumo-500, 12px, +0.12em
+[top headline] • SERVIÇOS               → bolinha brand + Geist Mono 12px, +0.06em, fg-muted (10.3)
 [h2]      Sua operação não pode parar.  → heading-gradient
           A nossa também não.           → brand-text (trecho principal)
 [lead]    Texto de apoio curto...       → ink-400, máx. 48ch
@@ -585,16 +676,16 @@ Espaços: label → título 24px · título → lead 24px a 32px · lead → aç
 | `lg` | 1024px | 12 | Notebook |
 | `xl` | 1280px | 12 | Desktop |
 | `2xl` | 1536px | 12 | Desktop grande |
-| `3xl` | 1720px | 12 | Container máximo (manual 6.2) |
+| `3xl` | 1720px | 12 | Container máximo do manual (6.2). O site para em 1440px (4.2) e só centraliza acima disso |
 
 ### 4.2 Grid
 
 | Item | Valor |
 |---|---|
-| Container máximo | 1720px (manual) |
-| Margem lateral | `clamp(1.5rem, 3.5vw, 4rem)` (manual) |
+| Container máximo [v0.8.75] | **1440px** (`container-max`, classe `.wrap` em todas as páginas). O manual previa 1720px; o site publicado usa 1440 |
+| Margem lateral [v0.8.75] | `clamp(1rem, 5.5vw, 5rem)` (`page-margin`): 16px no celular, 80px a partir de 1455px, ou a área segura do aparelho (`env(safe-area-inset-*)`), o que for maior. O manual previa `clamp(1.5rem, 3.5vw, 4rem)` |
 | Gutter | `clamp(1rem, 1.6vw, 1.5rem)` |
-| Coluna de leitura (artigo, case) | 720px, centralizada ou deslocada para a esquerda com índice lateral |
+| Coluna de leitura (artigo, case) | Desde a v0.8.67 (E105), o texto do artigo ocupa a largura do grid, com o índice recolhível no topo (12.6). A coluna de 720px fica para textos legais e cases |
 | Coluna de texto em seção | 5 a 6 colunas de 12 |
 
 Composições preferidas:
@@ -648,6 +739,25 @@ Base de 4px.
 | `z-toast` | 500 | Notificações |
 | `z-grain` | 900 | Camada de grão (`pointer-events: none`) |
 
+### 4.6 Diagramação das páginas publicadas [v0.8.75, E113]
+
+Composições que se repetem no site no ar. Use-as como repertório e alterne entre elas: duas seções seguidas com a mesma blocagem (título à esquerda e texto à direita, em paralelo) parecem cópia, e uma seção nova não copia a composição inteira de uma seção da Home (pedidos do usuário, E68 e E69).
+
+| Composição | Como é | Onde está |
+|---|---|---|
+| Cabeçalho lado a lado | Título `h2` nas colunas 1 a 7 e texto nas 9 a 12, alinhados pela base | Desafios da Home, Serviços prestados dos produtos, perguntas frequentes |
+| Cabeçalho centrado | Top headline, título e texto centrados, conteúdo abaixo | Sobre o projeto (produtos), capa da Sobre, card final |
+| Lista em linhas | Linhas de largura total separadas por fio: número, título, texto e ação | Desafios da Home, Desafio dos produtos (com foto P&B à esquerda) |
+| Grade de cards | 3 × 2 ou 3 × 1 no `gutter`, cards de altura igual | Serviços da Home, diferenciais da Terceirização |
+| Bento | Células de tamanhos diferentes, a maior com visual próprio | Hero da Terceirização |
+| Tela com card | Tela real numa moldura de navegador clara, com um card de texto avançando sobre ela e alternando os lados | A solução, nos produtos |
+| Foto e números | Título, texto e foto de um lado; números grandes com contagem do outro | Resultados dos produtos |
+| Mosaico | Fotos de proporções diferentes, com faixa de logos ou texto ao lado | Tradição no setor financeiro (Home), Ações internas (Sobre) |
+| Faixa que corre | Logos, perfis ou segmentos em loop horizontal, com as pontas esmaecendo | Perfis abaixo do hero (Home), clientes (Terceirização), segmentos (Sobre) |
+| Card final | Painel de 24px com a ampulheta de pixels e a grade de pontos, top headline, título, texto, botão primário e link | Fim de quase todas as páginas (S14) |
+
+Todo bloco fica dentro do `.wrap`. Fotos de fundo do hero e faixas que correm podem sangrar até a borda da tela; o texto delas, não.
+
 ---
 
 ## 5. Forma: raios, bordas e profundidade
@@ -657,15 +767,16 @@ Base de 4px.
 | Token | Valor | Uso |
 |---|---|---|
 | `radius-xs` | 4px | Checkbox, código inline, marcadores |
-| `radius-sm` | 6px | Botão pequeno, input pequeno, tooltip |
-| `radius-md` | 8px | Botão, input, container de ícone |
-| `radius-lg` | 12px | Card, mídia, mockup |
-| `radius-xl` [v0.8.48] | 16px | Botões e fotos de card da página Sobre (E86) |
-| `radius-2xl` [v0.8.48] | 20px | Cards da página Sobre (E86) |
-| `radius-panel` | 24px | Somente cantos superiores do painel claro que sobe sobre a seção escura (seção 8.10) |
-| `radius-pill` | 999px | Tag, filtro, status |
+| `radius-sm` | 6px | Input pequeno, tooltip, peças pequenas das telas ilustrativas |
+| `radius-md` | 8px | Input, container de ícone quadrado, miniaturas |
+| `radius-lg` | 12px | **Padrão de card e de foto em card**, mídia, mockup, bloco da faixa de tecnologias |
+| `radius-xl` [v0.8.48] | 16px | Fotos e cards das páginas claras institucionais: Sobre (E86) e Contato (E109) |
+| `radius-2xl` [v0.8.48] | 20px | Cards da Sobre, foto do time no Contato, capas e painel do Blog (E106) |
+| `radius-panel` | 24px | [v0.8.75] **Painéis grandes:** card final (S14), foto do hero das páginas de produto, foto do NOC na Infraestrutura, capa do artigo, cards de produto da Home e da Sobre. Desde a v0.5 não há painel claro subindo sobre a seção escura |
+| `radius-pill` | 999px | Botões [v0.8, E34], tag, filtro, status |
+| `50%` | círculo | Discos de ícone, avatares, botão da seta, balão do WhatsApp |
 
-Nada de card com raio acima de 12px. Nada de canto totalmente reto em botão.
+[v0.8.75] Cards de conteúdo ficam em 12px; painéis de largura grande, em 24px; 16 e 20px só nas páginas claras institucionais. Nada de canto totalmente reto em botão, card ou foto em card. Fotos de fundo de hero não têm raio; as duas fotos do GPTW na Política de Qualidade também ficam retas, na composição do site antigo (E77).
 
 ### 5.2 Bordas
 
@@ -743,8 +854,9 @@ Para os seis serviços, pode existir um conjunto próprio desenhado sobre o grid
 
 1. **Fotografia real** da Rumo (equipe, sede, eventos, Rumo Academy, NOC);
 2. **mockups reais** dos produtos e de entregas;
-3. **composições gráficas** (tipografia + mapa de rede + HUD + 3D);
-4. **imagens geradas por IA**, somente conceituais.
+3. **banco de imagens** [v0.8.75] (Magnific), escolhido pela identidade escura e azul do site, onde ainda não há foto real: serviços, produtos e Home. Desde a v0.8.32 (E68), por pedido do usuário. Pessoas do banco nunca são apresentadas como colaboradores ou clientes da Rumo;
+4. **composições gráficas** (tipografia + mapa de rede + HUD + 3D);
+5. **imagens geradas por IA**, somente conceituais.
 
 ### 7.2 Fotografia
 
@@ -754,12 +866,21 @@ Para os seis serviços, pode existir um conjunto próprio desenhado sobre o grid
 - contraste alto, pretos levemente levantados (curva com ponto preto em cerca de 8 a 12);
 - temperatura neutra a fria; luz ciano só quando vier de fonte real (monitor, luminária);
 - vinheta suave e grão por cima, alinhado ao grão do site;
-- integração ao fundo com fade radial (nunca foto em caixa rígida sem motivo, manual 10.6);
+- [v0.8.75] três formas de pôr a foto na página, como está no ar (0.1):
+  - **foto em card (padrão):** caixa com `radius-lg` (`radius-panel` em painéis grandes), `object-fit: cover`, sem fade, sem contorno e sem sombra no preto;
+  - **foto de fundo do hero:** cobre o hero inteiro, por trás do menu, com véu preto da esquerda e da base, e o texto embaixo à esquerda (Home, Infraestrutura, Política de Qualidade);
+  - **mosaico:** fotos de proporções diferentes lado a lado, todas em card (Tradição na Home, Ações internas e Rumo em Movimento na Sobre).
+  O fade radial (8.7) fica para mídia solta no preto, fora de card;
+- leve dessaturação no navegador (`filter: saturate(.8) contrast(1.04)`) quando a foto de banco destoa das vizinhas, como no mosaico da Home; nunca filtro colorido;
 - texto sobre foto: overlay `#050505` de 40% a 70% (manual 10.2). **Exceção [v0.8]:** nas imagens dos cards de serviço da S19, o degradê vai de 0% no topo a 97% na base, por pedido do usuário (E35).
 
-**Tratamento (seções claras):** natural, levemente dessaturado, sem overlay escuro, cantos `radius-lg`.
+**Tratamento (seções claras):** natural, levemente dessaturado, sem overlay escuro, cantos `radius-lg` (16 a 20px na Sobre e no Contato).
 
-**Lista de fotos para produzir [PENDENTE: `assets/fotos/` está vazia]:**
+**Logos de clientes [v0.8.75]:** no preto, brancos monocromáticos (`filter: brightness(0) invert(1)`), com a mesma altura óptica, em faixa que corre; coloridos só na Política de Qualidade (E79). Só clientes autorizados (base, seção 16).
+
+**Arquivos:** as fotos ficam por página em `assets/<página>/` (por exemplo `assets/home/`, `assets/infraestrutura/`, `assets/sobre/`), em WebP com versões para o celular (E112).
+
+**Lista de fotos reais para produzir [PENDENTE]** (onde hoje há banco de imagens):
 
 | Tema | Enquadramento |
 |---|---|
@@ -815,11 +936,17 @@ Seções sem foto se apoiam em tipografia + camada técnica:
 
 | Uso | Proporção |
 |---|---|
-| Hero de página interna | 21:9 ou tela cheia com fade |
+| Hero com foto de fundo [v0.8.75] | Largura da tela e altura do hero (de 1,6:1 a 2:1 em 1440), `object-fit: cover`, com véu |
+| Foto do hero das páginas de produto [v0.8.75] | 6:5 |
+| Card de produto (Home, Softwares, Sobre) [v0.8.75] | 12:7 |
+| Card de serviço com foto (Softwares) [v0.8.75] | 8:9 |
+| Linha do Desafio (produtos) [v0.8.75] | 8:3, em P&B |
+| Tela do sistema (produtos) | Proporção real da tela, em geral 16:9 |
+| Foto de Resultados (produtos) [v0.8.75] | 4:5 |
+| Capa de artigo | 16:9 (14:9 na lista do Blog) |
+| Mosaico [v0.8.75] | Proporções misturadas, de 0,7 a 1,9 |
 | Card de case | 16:10 |
-| Card de artigo | 16:9 |
 | Retrato de liderança | 4:5 |
-| Mockup de produto | Proporção real da tela |
 | Thumbnail de vídeo | 16:9 |
 
 ---
@@ -835,8 +962,9 @@ Toda superfície do site tem grão, como em todas as peças aprovadas.
 | Item | Valor |
 |---|---|
 | Implementação | Uma única camada fixa em tela cheia, com ruído SVG (`feTurbulence`, `baseFrequency` cerca de 0.8) ou PNG de ruído 256px repetido |
-| Opacidade | Escuro: 3,5% a 5% · Claro: 2,5% |
-| Mistura | `mix-blend-mode: overlay` (escuro) ou `soft-light` (claro) |
+| Opacidade [v0.8.75] | **6%** na camada de grão, no preto e no claro, como em todas as páginas no ar (`grain-opacity`). Até a v0.8.74 o guia pedia 3,5% a 5% no escuro e 2,5% no claro |
+| Mistura [v0.8.75] | `mix-blend-mode: overlay` nas duas superfícies (`grain-blend`). As linhas (8.1b) usam a cor `fg` da superfície, escuras no claro |
+| Camada | Uma só por página, `position: fixed`, acima do conteúdo e abaixo do menu (`z-index` 200), com o grão e as linhas juntos (`.texture .grain` e `.texture .lines`); o verificador recusa página sem as duas |
 | Interação | `pointer-events: none`, `z-grain` |
 | Movimento [v0.5] | Grão em movimento: a camada (80px maior que a tela) desloca até 24px em 7 passos a cada 1,4s (`steps(7)`), só com `transform`. Parado em movimento reduzido |
 
@@ -1001,9 +1129,11 @@ No site, a borda de topo do card acompanha o cursor no eixo x.
 | Cursor [v0.5] | Luz de topo segue o x; spotlight interno e borda acesa seguem x e y do cursor (seção 8.8). Só desktop (`@media (hover: hover)`) |
 | Limite | Não usar em botões, inputs ou listas |
 
-### 8.10 Ritmo entre seções [v0.5]
+### 8.10 Ritmo entre seções [v0.5, v0.8.75]
 
-O site não troca de superfície: tudo acontece no preto infinito. O painel claro que subia sobre a seção escura foi retirado na v0.5 (decisão do usuário: "distorceu muito a identidade visual").
+**Como está no ar [v0.8.75]:** Home e páginas de serviço não trocam de superfície e seguem a tabela abaixo. Nas páginas de produto e nas institucionais, o ritmo vem da troca de superfície: preto, branco `ink-0` e cinza `ink-50` em faixas de largura total, sem fio entre elas; o `section-y` é o mesmo nas três. Nas páginas de produto, duas faixas seguidas nunca têm o mesmo tom; na Sobre, seções brancas seguidas se separam só pelo espaço. No Contato, uma linha `border` separa as seções (E109).
+
+**Histórico [v0.5]:** o site não trocava de superfície: tudo acontecia no preto infinito. O painel claro que subia sobre a seção escura foi retirado na v0.5 (decisão do usuário: "distorceu muito a identidade visual").
 
 | Recurso | Especificação |
 |---|---|
@@ -1150,21 +1280,34 @@ Todo componente tem os estados: padrão, hover, foco visível, pressionado e des
 
 | Tamanho | Altura | Padding horizontal | Texto | Ícone |
 |---|---|---|---|---|
-| Padrão [v0.8] | 52px | 26px | 15px / 500 (`button`) | 16px |
-| `sm` [v0.8] | 40px | 18px | 14px / 500 | 16px |
+| `lg` = padrão [v0.8, v0.8.75] | 52px | 26px | 15px / 500 (`button`) | 16px |
+| `sm` [v0.8] | 40px | 18px | 14px / 500 (`small`) | 16px |
 
-Raio `radius-pill` em todos os botões [v0.8] (E34). Um tamanho só nas seções; o `sm` fica para o menu e o verso dos cards. Ícone à direita (seta), gap de 8px.
+[v0.8.75] As páginas escrevem `btn btn-primary lg`; `lg` e o tamanho padrão são o mesmo (52px). Raio `radius-pill` em todos os botões [v0.8] (E34). Ícone à direita (seta `ico`), 10px entre texto e seta; no hover a seta anda 4px para a direita e, ao clicar, o botão desce 1px.
 
 | Variante | Padrão | Hover | Pressionado | Desabilitado |
 |---|---|---|---|---|
-| **Primário** | fundo `brand`, texto `on-brand` | fundo `brand-hover` + controle aceso (Glow/Brand, seção 8.8) | fundo `brand-pressed` | fundo `ink-750`, texto `ink-500` |
-| **Secundário** | transparente, borda branco 16%, texto `fg` | borda branco 32%, fundo branco 4% | fundo branco 8% | borda `ink-750`, texto `ink-600` |
+| **Primário** | fundo `brand`, texto `on-brand` (preto puro no site, 8:1) | fundo `brand-hover` + controle aceso: realce branco de 1px no topo, anel `light-near` a 45% e halos de 12px (`light-near`) e 34px (`brand`) (seção 8.8) | fundo `brand-pressed` | fundo `ink-750`, texto `ink-500` |
+| **Primário com luz** [v0.8.36, v0.8.75] (`btn-primary btn-luz`) | igual ao primário, com 2px de borda por onde passa a luz: um arco cônico `light-near` → `light-core` dá uma volta pela borda ao entrar na tela (`dur-cinematic`, depois de `dur-slow`) | a luz gira em loop (`dur-cinematic`, linear) enquanto o cursor está sobre o botão | igual ao primário | igual ao primário |
+| **Secundário** | transparente, contorno interno de 1px em branco a 16%, texto `fg` | contorno branco a 34%, fundo branco a 3% | desce 1px | borda `ink-750`, texto `ink-600` |
 | **Link** | texto `brand-text` + seta | seta +4px | `brand-pressed` | `fg-subtle` |
 | **Ícone** | 40px × 40px, borda `border` | borda `border-strong` | fundo `surface` | opacidade 40% |
 
-No claro: primário igual; secundário com borda `ice-300` e texto `ice-900`.
+No claro [v0.8.75]: primário igual; secundário com texto `fg` (preto) e contorno `border-strong`; sobre painel azul (`azul-600`), secundário com texto branco e contorno branco a 55%.
 
-Regras: um CTA primário por seção (manual 4.5); botão primário nunca ocupa largura total em desktop; rótulos de verbo + objeto ("Agendar diagnóstico").
+**Onde cada um aparece no site [v0.8.75]:**
+
+| Lugar | Botões |
+|---|---|
+| Hero | `btn-primary btn-luz lg` + `btn-secondary lg`, também no hero com foto |
+| Card final (S14) | `btn-primary lg` + link com seta |
+| Menu | `btn-primary sm` "Diagnóstico gratuito" e link "Rumo AI ↗" |
+| Cards, verso dos cards e faixas internas | `btn-secondary sm` ou `btn-primary sm` |
+| Ação em lista (Desafios da Home) | Pílula de 52px com o contorno do secundário (texto `button`, centrado, padding de 20px) + círculo de 52px em `brand` com a seta de 18px em `on-brand`. A pílula nomeia o destino e o círculo é a ação; a seta anda 3px no hover da linha |
+| Formulário (Contato) | Pílula `brand` com o círculo da seta ao lado, como na referência do usuário (E109) |
+| Formulário (Terceirização) | `btn-primary` de 52px no pé do formulário |
+
+Regras: um CTA primário por seção (manual 4.5); o primário com luz é o CTA principal do hero (na Softwares e na Sobre ele também aparece no meio da página); botão primário nunca ocupa largura total em desktop; rótulos de verbo + objeto ("Solicitar proposta", "Fale com um especialista").
 
 ### 10.2 Link em texto
 
@@ -1175,7 +1318,7 @@ Regras: um CTA primário por seção (manual 4.5); botão primário nunca ocupa 
 
 | Componente | Especificação |
 |---|---|
-| **Top headline [v0.8.36, E72]** | Modelo da página de IA (`.micro-l`) em todas as páginas, no hero e acima dos títulos de seção: ponto de 6px em `brand`, gap de 10px e texto em `font-mono`, `label` (12px), espaçamento `label`, caixa alta, peso 400, cor `fg-muted`. **Sem caixa em volta:** nada de pílula, fundo ou contorno. Substitui o rótulo com o ícone 3 × 3, o eyebrow em azul, o olho em degradê e a pílula da Terceirização |
+| **Top headline [v0.8.36, E72]** | Modelo da página de IA (`.micro-l`) em todas as páginas, no hero e acima dos títulos de seção: ponto de 6px em `brand`, gap de 10px e texto em `font-mono`, `label` (12px), espaçamento `label`, caixa alta, peso 400, cor `fg-muted`. **Sem caixa em volta:** nada de pílula, fundo ou contorno. Substitui o rótulo com o ícone 3 × 3, o eyebrow em azul, o olho em degradê e a pílula da Terceirização. Cor por superfície [v0.8.75]: `ink-400` no preto, `ink-600` no claro neutro, branco no painel azul; a bolinha fica sempre em `brand`. Nos cards de produto (Home, Softwares), o rótulo "Produto · Setor" usa o mesmo tipo, mas em `brand-text` (ver P14) |
 | **Label de seção** | `label`, `brand-text`, opcionalmente precedido de um nó de 4px ou de `//` em `mono-micro`. Desde a v0.8.36, os rótulos acima dos títulos usam a top headline |
 | **Tag de categoria** | Pill de 28px de altura, padding 12px, `label` sem caixa alta e em 13px, borda `border`, texto `fg-muted` |
 | **Tag ativa (filtro)** | Borda `rumo-a28`, fundo `rumo-a08`, texto `fg` |
@@ -1231,13 +1374,13 @@ Formulário de Contato [v0.8.71, E109]: os campos seguem a API do site (`POST /a
 | **Stat** | `stat` em `fg` + unidade em `fg-muted` → `small` com o rótulo | Separadores verticais de 1px entre stats |
 | **Depoimento** | Citação em `lead` peso 300 → nome, cargo, empresa, logo | Somente depoimentos reais, com autorização |
 | **Avaliação do Google** [v0.5] | Estrelas (nota real) → trecho da avaliação → avatar com iniciais, nome, cargo ou empresa e mês/ano | Card escuro com spotlight. Só avaliações reais do perfil da empresa, texto exato, com autorização. Enquanto não houver, o card mostra "Aguardando avaliação" |
-| **Pergunta frequente** [v0.5] | Pergunta em 19px peso 500 → botão circular de 34px com "+" que gira 45° → resposta em `body` `fg-muted` | Acordeão com uma pergunta aberta por vez, fio de 1px entre itens, primeira aberta. Abre em `dur-base` |
+| **Pergunta frequente** [v0.5, v0.8.75] | Desde a v0.8.5 segue a S13: pergunta em `body` (17px) peso 400 → "+" num círculo de 28px com contorno, que gira para "×" em `brand` → resposta em `body` `fg-muted` | Acordeão com uma pergunta aberta por vez, fio de 1px entre itens, primeira aberta. Abre em `dur-base` |
 
 ### 10.7 Demais componentes
 
 | Componente | Especificação |
 |---|---|
-| **Acordeão (FAQ)** | Linhas com borda inferior `border`; título 18px / 500; ícone `Plus` que gira 45°; conteúdo em `fg-muted`; altura anima em `dur-base` |
+| **Acordeão (FAQ)** | Padrão da S13 [v0.8.75]. Linhas com borda inferior `border`; pergunta em `body` (17px) / 400; ícone `Plus` que gira 45°; conteúdo em `fg-muted`; altura anima em `dur-base` |
 | **Abas** | Texto 15px / 500; indicador de 2px em `brand` deslizando (M15) |
 | **Linha do tempo** | Rota horizontal (desktop) ou vertical (mobile) com nós; ano em `mono-micro` + título `h4` + texto curto. Começa em 1997 |
 | **Logo wall** | Logos monocromáticos `ink-500`, altura óptica igual (24px a 32px), em grid ou marquee (M09). Exceção [v0.8.42, E79]: na Política de Qualidade, logos nas cores originais em cards brancos flutuantes |
@@ -1291,7 +1434,7 @@ Seções reutilizáveis para montar as páginas. Cada uma tem um protagonista.
 | **S10b** | Faixa de tecnologias [v0.5, v0.8.5] | Logos da stack (`rumo-cowork/knowledge/rumo.md`, seção 5.1) em marquee, dentro do grid, num bloco `ink-950` com contorno de 1px, cantos `radius-lg` e as pontas esmaecendo para o preto; cada tecnologia numa célula de 88px com divisória vertical, logo de 32px e nome de 20px (E40) | Escura | M09. Na Home, logo abaixo do hero; na página de IA, no pé do hero, sem legenda |
 | **S11** | Diagnóstico gratuito | Oferta + CTA | Escura | Luz de topo no painel, HUD |
 | **S12** | Conteúdo e notícias [v0.8.1] | Cards de artigo ou notícia. Na Home, "Notícias": três cards escuros (certificação, cultura, inovação) com imagem conceitual e link "Ver todas as notícias" | Escura [v0.5] | Hover de card |
-| **S13** | Perguntas frequentes [v0.5, v0.8.5] | Padrão único em todas as páginas, o da página de IA (E40): cabeçalho à esquerda com `h2` "Perguntas frequentes" e uma frase de apoio, link para falar com o time alinhado à direita; abaixo, a lista ocupa o grid inteiro, da esquerda à direita, com fio de 1px entre as perguntas e no fim, pergunta em 16px peso 500 e "+" num círculo de 28px com contorno à direita, que gira para "×" em `brand` quando aberta. Todas começam fechadas e só uma abre por vez | Escura | Nenhum. Respostas só com fatos de `rumo-cowork/knowledge/rumo.md` |
+| **S13** | Perguntas frequentes [v0.5, v0.8.5] | Padrão único em todas as páginas, o da página de IA (E40): cabeçalho à esquerda com `h2` "Perguntas frequentes" e uma frase de apoio, link para falar com o time alinhado à direita; abaixo, a lista ocupa o grid inteiro, da esquerda à direita, com fio de 1px entre as perguntas e no fim, pergunta em `body` (17px) peso 400 [v0.8.75, como está no ar] e "+" num círculo de 28px com contorno à direita, que gira para "×" em `brand` quando aberta. Todas começam fechadas e só uma abre por vez | Escura | Nenhum. Respostas só com fatos de `rumo-cowork/knowledge/rumo.md` |
 | **S14** | CTA final | `h1` + um CTA | Escura | Dot grid com spotlight + luz de topo. **[v0.8.36, E72]** Em todas as páginas, menos na Terceirização (formulário): o card da página de IA, `radius-panel`, com a ampulheta de pixels da Home por trás, grade de pontos com foco de luz que segue o cursor, rótulo `micro-l`, `h2` em degradê e azul, lead, botão primário e link, como na página de IA. É a última seção da página, depois do FAQ |
 | **S15** | Linha do tempo | Rota 1997 → hoje | Escura | M05 |
 | **S16** | Corpo de leitura | Texto 720px | Escura [v0.5] | Nenhum |
@@ -1704,6 +1847,7 @@ Itens que mudam ou ampliam `rumo-cowork/Designer Gráfico/style/manual-de-design
 | E99 | Sobre: nova foto na capa do Rumo em Movimento [v0.8.61] | Foto das equipes na quadra de areia (E95) | A forma orgânica ao lado do título recebe a foto do grupo de uniforme no dia de trilha, enviada pelo usuário (1747 × 867), recortada em quadrado no centro (`assets/sobre/rm-equipes.webp`, 867 × 867). O recorte deixa de fora as pontas da foto, onde estão os dois guias da empresa de aventura. | Pedido do usuário: "troque a foto da capa da seção Rumo em Movimento". |
 | E100 | Sobre: fatos do Rumo em Movimento, GPTW em azul e CTA claro de volta [v0.8.62] | Rumo em Movimento com "quem quiser forma equipe", "50% da inscrição pagos pela Rumo" e encontros descritos como trilha e luta; card do meio do GPTW em `ink-950` com o número em ciano; foto do GPTW em 21:9 centralizada, sem o troféu; última seção no card padrão (E98) | Rumo em Movimento: o texto diz que a inscrição é voluntária e cita o kit (uniforme, garrafinha e outros itens); o terceiro número vira "+70% do custo pago pela Rumo, sem fins lucrativos"; o passo Encontros fala de experiências imersivas na natureza, no esporte e em treinos funcionais; o passo Pontuação vira Premiação, com R$ 1.500, R$ 500 e R$ 250 para os três primeiros. Fatos registrados na base (4.4). GPTW: o card do meio passa a `azul-600`, o mesmo azul das Ações internas, com número e texto em `ink-0`; a foto larga passa a 16:9 ancorada embaixo (`object-position: 50% 90%`) para mostrar o troféu. Última seção: volta a faixa azul-clara da E89, com título centralizado, rostos e formas flutuantes, a pedido do usuário; desfaz a E98. Os botões passam ao padrão da capa: "Trabalhe conosco" em `btn-primary btn-luz lg` e "Fale com o comercial" em `btn-secondary lg` com seta e contorno `border-strong`, visível no claro. | Pedido do usuário: participação "voluntária"; "o primeiro colocado ganha 1500 reais, o segundo 500 e o terceiro 250"; "projeto sem fins lucrativos custeado mais de 70% pela Rumo"; "o kit que eles recebem, uniforme, garrafinha"; encontros como "experiências imersivas na natureza, esporte, funcional"; "troque o card preto por azul"; "ajuste a foto para aparecer o troféu"; na última seção, "gostei da forma que estava antes… volte ao que estava e padronize os botões". |
 | E101 | Sobre: avatares na última seção [v0.8.63] | Fotos recortadas do time nos três círculos flutuantes (`assets/sobre/av-1..3.webp`) | Os círculos usam os mesmos avatares ilustrados em SVG da Cultura (`assets/sobre/avatar-1..3.svg`, E93), com a moldura branca e a sombra de antes. A página não usa mais fotos recortadas do time como avatar. | Pedido do usuário: "as fotos em círculo da última seção precisam entrar no padrão avatar". |
+| E113 | Guia alinhado ao site publicado [v0.8.75] | O guia ainda descrevia regras que o site no ar não segue: container de 1720px e margem de até 64px, nenhuma seção clara no site, grão de 3,5% a 5% (2,5% no claro em `soft-light`), card com raio de no máximo 12px, foto integrada ao fundo com fade, `#3D3D3D` sem texto, títulos em 600 no checklist, botão em um tamanho só e sem a variante com luz, sem uma referência única de como o site é hoje | Seção 0.1 com o retrato das 19 páginas no ar (botões, tipografia, cores, textura, fotografia e diagramação), medido em 1440px em 2026-12-22. `tokens.css`: `container-max` de 1720px para 1440px, `page-margin` de `clamp(1.5rem, 5.5vw, 5rem)` para `clamp(1rem, 5.5vw, 5rem)`, `grain-opacity` 6% e `grain-blend` `overlay` também no claro. Guia: superfícies por tipo de página (2.3, 8.10), contrastes do preto puro e do claro neutro (2.4), peso 600 só em detalhes de interface (3.2), título do hero por tipo de página e FAQ em `body` 400 (3.3, S13), top headline (3.5, 10.3), grid de 1440px (4.2), repertório de diagramações (4.6), raios por uso (5.1), banco de imagens na hierarquia, três formas de pôr a foto, logos de clientes e proporções (7.1, 7.2, 7.7), grão (8.1), botões `lg`/`sm`, primário com luz, ação em lista e onde cada um aparece (10.1), checklist (20). O que destoa do padrão virou pendência (P14 a P17), sem mudar o site | Pedido do usuário: "revisasse o site que foi publicado e atualizasse o design system no que tange a padrão de botões, tipografia, cores, textura, fotografias, diagramação". A versão oficial é a publicada (decisão de 2026-11-16) |
 | E112 | Otimização para buscadores, IA e celular [v0.8.74] | Um diagnóstico do site no ar (nota 6,6) apontou: textos de 11px, títulos e descrições fora do tamanho, falta de link canônico, de dados estruturados, de `llms.txt` e de `sitemap.xml`, imagens sem `srcset` e sem texto alternativo, PNG e JPG em vez de WebP, fontes e scripts que travam o carregamento e links só com ícone | `--text-mono-micro` de `0.6875rem` para `0.75rem` e os `font-size:11px` das páginas trocados por `var(--text-label)`: nenhum texto abaixo de 12px. Novo `scripts/otimizar-paginas.py`, que roda depois de qualquer geração de página e faz o resto: título (50 a 60) e descrição (120 a 160) pela tabela META, canônico, Open Graph, JSON-LD (Organization, WebSite, página, BreadcrumbList e Service) com os fatos já publicados no rodapé, fontes do Google com `preload`, bibliotecas com `defer` e os scripts da página depois delas como `type="module"`, WebP no lugar de PNG/JPG quando menor, versões de 480, 800 e 1200px com `srcset`, texto alternativo em todas as imagens, `.sr-only` nos links só com ícone, `llms.txt`, `llms-full.txt` e `robots.txt`. No Azure: `sitemap.xml` na raiz, compressão e cache no nginx | Pedido do usuário, com o relatório do diagnóstico: "CORRIJA TODOS OS PROBLEMAS" |
 | E111 | Revisão antes da troca do site [v0.8.73] | "Carreiras" levava à Home; as notícias da Home apontavam para `noticias/`, que não existe mais; o compartilhar no LinkedIn usava o endereço do GitHub Pages; a 404 era a do site anterior; o formulário da Terceirização abria o e-mail do visitante | "Carreiras" (menu, menu do celular e rodapé) e "Ver vagas abertas" do Contato levam a `https://jobs.compleo.app/rumosolucoes/joblist`, em nova aba. As notícias da Home são os dois artigos do blog, cada cartão no seu artigo, em duas colunas, com o título "Do blog da Rumo". Compartilhar usa `https://rumosolucoes.com/blog/<artigo>/`. Nova `404.html` na raiz, com menu, rodapé e títulos do padrão (E72) e links pela raiz do site (`<base>`), para qualquer endereço que não existe. O formulário da Terceirização envia para a API do site. A marca do app de telemedicina veterinária saiu também dos arquivos internos do repositório e do Figma. As bibliotecas externas (Lenis, GSAP) carregam com `integrity` (SRI) e `crossorigin`: ao trocar a versão, recalcule o hash. Os formulários mostram um aviso próprio quando a API limita os envios (429). Saiu do artigo de outsourcing a reportagem de apoio que não existe mais | Revisão de segurança e links pedida pelo usuário; respostas do usuário: "Carreiras deve ir para https://jobs.compleo.app/rumosolucoes/joblist", "noticias da home deve ir para a pagina blog e cada artigo pro seu respectivo artigo", "eles precisam compartilhar o link do proprio artigo", formulário "precisa chegar e seguir o back end do antigo site", "nao é para citar [a marca] em lugar nenhum" |
 | E110 | Contato no menu [v0.8.72] | Links do menu: Serviços, Produtos, Sobre, Carreiras e Blog; a página de contato só era alcançada pelo botão "Diagnóstico gratuito" e pelo rodapé | "Contato" como último link do menu, depois de Blog, no computador (14px, como os demais) e no menu do celular, em todas as páginas, levando a `/contato/`. As fontes que guardam o menu (a Home em `.claude/fontes-paginas/home-v2/fonte-home-anterior.html`) também ganham o link; as demais páginas copiam o menu das páginas publicadas. | Pedido do usuário: "temos que adicionar a opção Contato no menu superior de todas as páginas"; ele escolheu mudar a rota (saída B) |
@@ -1722,7 +1866,7 @@ Itens que mudam ou ampliam `rumo-cowork/Designer Gráfico/style/manual-de-design
 |---|---|---|
 | P1 | Cor do logo: SVGs oficiais em `#05AAE2`, manual em `#00ACE5` (seção 13) | Exportação final do logo para o site |
 | P2 | Paletas e logos de Rumo AI, Sófi, Genial, SGAE e Telemedicina Veterinária | Acentos das páginas de produto |
-| P3 | Sessão de fotos (lista na seção 7.2); `assets/fotos/` está vazia | Seções S09, Sobre, Carreiras |
+| P3 | Sessão de fotos reais (lista na seção 7.2) para trocar o banco de imagens dos serviços, produtos e Home [v0.8.75: Sobre, Contato e Política de Qualidade já têm fotos reais do time] | Fotos reais em serviços e produtos, Carreiras |
 | P4 | Lista de clientes autorizados para logo wall, cases e depoimentos | S08, S10, depoimentos |
 | P5 | Referências de sites em Framer | Afinamento da direção (serão avaliadas contra este documento) |
 | P6 | ~~Destino do arquivo no Figma~~ Resolvida: arquivo `Rumo · Site · Design System` no time Marketing Rumo | |
@@ -1733,6 +1877,10 @@ Itens que mudam ou ampliam `rumo-cowork/Designer Gráfico/style/manual-de-design
 | P11 | Divergências do site anteriores à v0.6, listadas em `design-system/pendencias.json`: decidir entre ajustar o site ou registrar a rota no design system | Conformidade total da Home |
 | P12 | ~~Envio do formulário de proposta da Terceirização: hoje abre o e-mail do visitante com o pedido pronto; ligar um serviço de formulários ou CRM [v0.8.3]~~ Resolvida na v0.8.73 (E111): o formulário envia para a API do site | Medição de conversão da página |
 | P13 | Espelhar a v0.8.3 no Figma (tokens neon, M19, M20 e a página de Terceirização): a conexão do Figma precisa ser autorizada | Paridade Figma e código |
+| P14 | [v0.8.75] Rótulo dos cards de produto em `brand-text` (Home e Softwares, três em cada) enquanto o mesmo rótulo na Sobre e todas as top headlines estão em `fg-muted` (E72). **A:** passar para `fg-muted` com a bolinha. **B:** registrar o azul como rótulo de card de produto | Coerência das top headlines |
+| P15 | [v0.8.75] Títulos de card em 20px com dois espaçamentos: -0,01em, o do token `h4` (Home, Softwares), e -0,04em (produtos, Política de Qualidade, Privacidade, artigo); Terceirização e Infraestrutura misturam os dois. **A:** todos no token. **B:** mudar o token `h4` para -0,04em | Escala tipográfica (3.3) |
+| P16 | [v0.8.75] A Sobre usa peso 600 nos títulos de card (17 a 28px, nove `h3`, seis `h4`), fora da regra 3.2. **A:** voltar para 500. **B:** liberar 600 nos cards das páginas claras | Pesos (3.2) |
+| P17 | [v0.8.75] Pergunta do FAQ: o guia pedia 16px peso 500 (S13) e o site usa 17px peso 400 em todas as páginas. O guia passou a descrever o site (saída B provisória, E113); confirmar ou pedir 16px/500 de volta | Perguntas frequentes (S13) |
 
 ---
 
@@ -1752,22 +1900,26 @@ Antes de considerar uma página pronta:
 - [ ] Títulos em `heading-gradient` com um só trecho em `brand-text` (no claro, `fg` sólido)?
 - [ ] Nenhum bloco de ciano chapado (exceto o fundo da S03 travada, E30), nenhum card branco sobre preto?
 - [ ] Verde só em status real? Vermelho só em erro?
-- [ ] Contrastes AA conferidos? Nenhuma seção clara no site [v0.5]?
+- [ ] Contrastes AA conferidos (2.4)? Faixas claras só nas páginas de produto e institucionais, no tom neutro [v0.8.75]?
 
 **Tipografia**
 - [ ] Só Inter (+ Geist Mono em labels e HUD)?
-- [ ] Títulos em 600 (H4 em 500), tracking negativo, `text-wrap: balance`?
+- [ ] Títulos em 500, tracking negativo, `text-wrap: balance`? Título do hero no tamanho do tipo de página (3.3) [v0.8.75]?
+- [ ] Top headline com bolinha e mono em `fg-muted`, sem caixa em volta?
 - [ ] Corpo de 16px ou mais, até 65 caracteres por linha?
 
 **Layout**
-- [ ] Alinhado ao grid de 12 colunas?
+- [ ] Alinhado ao grid de 12 colunas, dentro do `.wrap` de 1440px [v0.8.75]?
+- [ ] Seções seguidas com diagramações diferentes (4.6)?
+- [ ] Raios: 12px em cards e fotos, 24px em painéis, pílula em botões (5.1)?
+- [ ] Botões no padrão: `lg` ou `sm`, primário com luz + secundário no hero, primário + link no card final (10.1)?
 - [ ] `section-y` respeitado? Nenhum canto sem função?
 - [ ] Funciona em 375px sem rolagem horizontal?
 
 **Imagem e efeitos**
 - [ ] Grão em movimento e linhas de varredura em toda a página [v0.5]?
 - [ ] Spotlight do cursor nos containers interativos (só desktop) [v0.5]?
-- [ ] Fotos reais tratadas e integradas com fade?
+- [ ] Fotos em card com raio, de fundo no hero com véu, ou em mosaico (7.2)? Reais quando a pessoa é da Rumo; banco de imagens com a identidade escura e azul nos demais [v0.8.75]?
 - [ ] Mockups fiéis ao produto real?
 - [ ] Nenhum glow em logo, símbolo, ícone ou texto?
 - [ ] Toda luz tem fonte quase branca e queda azul claro → ciano → transparente (nenhum círculo desfocado)?
