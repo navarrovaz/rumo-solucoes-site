@@ -31,6 +31,7 @@ Este arquivo resume o site para assistentes de IA. O conteúdo completo das pág
 ## Blog
 
 - [Blog: outsourcing de TI, software e IA | Rumo Soluções](https://rumosolucoes.com/blog/): Conteúdos educativos sobre outsourcing de TI, software, inteligência artificial e infraestrutura, e as novidades da Rumo e do mercado de tecnologia.
+- [Retrospectiva 2026: cultura, IA e ISO 9001 | Rumo Soluções](https://rumosolucoes.com/blog/retrospectiva-2026-rumo-a-2027/): O ano da Rumo em 2026: cultura, Rumo em Movimento, quarto ano no GPTW, agentes de IA, PriceFleet, SGAE, ISO 9001 e o que esperamos de 2027.
 - [Outsourcing de TI: o que é e quando usar | Rumo Soluções](https://rumosolucoes.com/blog/outsourcing-de-ti-o-que-e/): Outsourcing de TI sem tecniquês: o que é, os cinco problemas que ele resolve, quando não é para você e o que perguntar antes de contratar.
 - [RAG, Fine-Tuning, MCP e Vibe Coding | Rumo Soluções](https://rumosolucoes.com/blog/rag-fine-tuning-mcp-vibe-coding/): Por que a IA gera código "quase certo" e como RAG, fine-tuning e MCP entregam ao modelo o contexto do seu projeto, com custos e riscos diferentes.
 

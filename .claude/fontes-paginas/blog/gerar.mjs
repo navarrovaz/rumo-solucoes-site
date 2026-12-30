@@ -13,6 +13,13 @@ import { lerArtigo, gerarArtigo, gerarHub } from './modelo.mjs';
 
 const ARTIGOS = [
   {
+    slug: 'retrospectiva-2026-rumo-a-2027',
+    arquivo: '2026-12-30-retrospectiva-2026-rumo-a-2027.md',
+    tema: 'rumo',
+    resumo: 'O ano da Rumo em 2026: cultura, Rumo em Movimento, quarto ano no GPTW, agentes de IA, PriceFleet, SGAE, ISO 9001 e o que esperamos de 2027.',
+    capaAlt: 'Colagem de fotos da Rumo em 2026: troféus do Great Place to Work, o time no estande do Minas Summit e a equipe reunida na trilha do Rumo em Movimento',
+  },
+  {
     slug: 'outsourcing-de-ti-o-que-e',
     arquivo: '2026-09-28-outsourcing-de-ti-o-que-e.md',
     tema: 'outsourcing',

@@ -31,6 +31,7 @@ META = {
     'blog/': {'t': 'Blog: outsourcing de TI, software e IA'},
     'blog/outsourcing-de-ti-o-que-e/': {'t': 'Outsourcing de TI: o que é e quando usar'},
     'blog/rag-fine-tuning-mcp-vibe-coding/': {'t': 'RAG, Fine-Tuning, MCP e Vibe Coding'},
+    'blog/retrospectiva-2026-rumo-a-2027/': {'t': 'Retrospectiva 2026: cultura, IA e ISO 9001'},
     'servicos/terceirizacao/': {'t': 'Terceirização de Profissionais de TI', 'servico': 'Terceirização de profissionais de TI'},
     'servicos/softwares-e-aplicativos/': {'t': 'Softwares e Aplicativos sob Medida', 'servico': 'Desenvolvimento de softwares e aplicativos'},
     'servicos/inteligencia-artificial/': {'t': 'Agentes de IA sob Medida para Empresas', 'servico': 'Agentes de inteligência artificial'},
@@ -287,7 +288,8 @@ def otimizar_links(h):
         return '%s%s<span class="sr-only">%s</span></a>' % (tag, corpo, texto)
 
     h2 = re.sub(r'(<a\b[^>]*>)(.*?)</a>', troca, h, flags=re.S)
-    if h2 != h and '.sr-only{' not in h2:
+    # a regra entra sempre que a página usa sr-only: páginas geradas (blog) podem trazer o texto pronto do menu copiado
+    if 'class="sr-only"' in h2 and '.sr-only{' not in h2:
         h2 = h2.replace('</style>', SR_ONLY + '\n</style>', 1)
     return h2
 
@@ -363,7 +365,7 @@ GRUPOS = [
     ('Produtos e cases', ['produtos/outsourcing/', 'produtos/pricefleet/', 'produtos/datacar/', 'produtos/sgae/', 'produtos/genial/',
                           'produtos/agente-rh/', 'produtos/telemedicina-veterinaria/']),
     ('Empresa', ['sobre/', 'sobre/politica-de-qualidade/', 'sobre/politica-de-privacidade/', 'contato/']),
-    ('Blog', ['blog/', 'blog/outsourcing-de-ti-o-que-e/', 'blog/rag-fine-tuning-mcp-vibe-coding/']),
+    ('Blog', ['blog/', 'blog/retrospectiva-2026-rumo-a-2027/', 'blog/outsourcing-de-ti-o-que-e/', 'blog/rag-fine-tuning-mcp-vibe-coding/']),
 ]
 
 RESUMO = ('> A Rumo Soluções (Rumo Informática Ltda.) é uma empresa de tecnologia de Lagoa Santa (MG), desde 1997. '

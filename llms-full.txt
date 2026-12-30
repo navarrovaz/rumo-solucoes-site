@@ -1334,15 +1334,114 @@ Conteúdos educativos sobre outsourcing de TI, software, inteligência artificia
 
 # Blog da Rumo
 Conteúdos educativos sobre outsourcing, software, IA e infraestrutura, e as novidades da Rumo e do mercado de tecnologia.
+Rumo Soluções 30 dez 2026
+## Retrospectiva 2026: Rumo a 2027
 Outsourcing de TI 28 set 2026
 ## A vaga que não fecha, o sistema que cai de madrugada e o nome que você nunca pesquisou
 Inteligência Artificial 25 set 2026
 ## O modelo não conhece o seu projeto: RAG, fine-tuning e MCP no vibe coding
 ## Pesquise aqui
 ## Artigos recentes
+- 30 dez 2026 Retrospectiva 2026: Rumo a 2027
 - 28 set 2026 A vaga que não fecha, o sistema que cai de madrugada e o nome que você nunca pesquisou
 - 25 set 2026 O modelo não conhece o seu projeto: RAG, fine-tuning e MCP no vibe coding
 ## Temas
+
+---
+
+# Retrospectiva 2026: cultura, IA e ISO 9001 | Rumo Soluções
+
+Endereço: https://rumosolucoes.com/blog/retrospectiva-2026-rumo-a-2027/
+
+O ano da Rumo em 2026: cultura, Rumo em Movimento, quarto ano no GPTW, agentes de IA, PriceFleet, SGAE, ISO 9001 e o que esperamos de 2027.
+
+Blog Rumo Soluções
+# Retrospectiva 2026: Rumo a 2027
+O ano da Rumo em 2026: cultura, Rumo em Movimento, quarto ano no GPTW, agentes de IA, PriceFleet, SGAE, ISO 9001 e o que esperamos de 2027.
+Publicado em 30 de dezembro de 2026 8 min de leitura
+Compartilhe
+Neste artigo 9 tópicos
+- A cultura que a gente vive todo dia
+- Rumo em Movimento: saúde também é assunto de trabalho
+- Pelo quarto ano, um ótimo lugar para trabalhar
+- Inteligência artificial: do teste para a rotina
+- Infraestrutura: quem sustenta tudo isso
+- A PriceFleet chegou a um mercado maior
+- SGAE: a gestão da água sem papel
+- ISO 9001: a nossa qualidade agora tem certificado
+- Rumo a 2027
+Mais um ano chegou ao fim, e com ele vem aquela vontade de lembrar tudo que a gente viveu. Para a Rumo, 2026 foi um ano de evolução. Entregamos projetos que mudaram a rotina dos nossos clientes, levamos as nossas soluções a novos mercados e elevamos o padrão do nosso trabalho. E fizemos tudo isso com a cultura de sempre, no jeito de receber quem chega, de comemorar junto e de reconhecer quem ajuda a construir essa história.
+Neste artigo, a gente começa pelas pessoas. Fala da cultura do dia a dia, do Rumo em Movimento, nosso programa de saúde e qualidade de vida, e do reconhecimento da Rumo como uma das melhores empresas para trabalhar no Brasil (de novo). Depois, conta como a inteligência artificial entrou na nossa rotina e na dos nossos clientes.
+O texto segue com o crescimento da PriceFleet, nossa startup para locadoras de veículos, e do SGAE, nosso sistema de gestão de água e esgoto, e chega à conquista da ISO 9001, certificação internacional de gestão da qualidade.
+No fim, a gente fala do que espera de 2027. Pega um café e vem com a gente!
+## A cultura que a gente vive todo dia
+Palestra sobre saúde mental, na matriz
+Quem trabalha com tecnologia passa boa parte do dia olhando para uma tela. Por isso, a gente faz tanta questão de criar motivos para sair dela e estar junto.
+Em 2026, eles apareceram o ano inteiro, nas datas comemorativas, nas conquistas do time e nos encontros presenciais. São momentos em que o cargo fica de lado e que a gente faz questão de promover para sobrar espaço para conhecer melhor o(a) colega que, no dia a dia, às vezes é só um nome no Teams.
+Para a gente, cultura é o que se repete todo dia, até quando não tem festa. É abrir espaço para ouvir, ajudar e comemorar a conquista do colega como se fosse da gente. Foi assim que a Rumo viveu 2026, e é essa cultura que está por trás de tudo o que você vai ler a seguir.
+## Rumo em Movimento: saúde também é assunto de trabalho
+Avaliação nutricional na matriz, Rumo em Movimento
+Quem já prometeu começar a academia na segunda-feira sabe: criar o hábito sozinho é difícil.
+Com os colegas por perto, a desculpa fica mais fraca. Essa é a ideia do Rumo em Movimento, programa que a Rumo criou em 2023 para levar mais saúde e qualidade de vida ao time e combater o sedentarismo, tão comum em quem trabalha com tecnologia. Desde então, ele acontece todos os anos e, em 2026, chegou à 4ª edição, cada vez mais consolidado.
+A regra é simples: os participantes formam equipes e encaram uma jornada de três meses. Cada um passa pela nutricionista, recebe um plano alimentar e sai de lá com uma meta só sua. Depois, é registrar os treinos, cumprir os desafios da semana e somar pontos. No fim, as três pessoas com a maior pontuação são premiadas com até R$1.500,00.
+Neste ano, 30 participantes se dividiram em três times, de setembro a novembro. Em 13 semanas, foram 1.330 registros de atividade física, com um puxando o outro. Sete atletas mantiveram três dias ou mais de atividade por semana, do começo ao fim. E o esforço apareceu na reavaliação: somando os 23 participantes que voltaram à nutricionista, foram mais de 32 kg de gordura a menos e quase 15 kg de massa magra a mais.
+Em setembro, a turma escalou os paredões do Parque Estadual do Sumidouro e em novembro, participamos de uma manhã de treino funcional, artes marciais e defesa pessoal na Roque School, em Lagoa Santa. A premiação ficou para dezembro, na Confraternização.
+Os números, as fotos e a história completa estão na página da 4ª edição do Rumo em Movimento.
+## Pelo quarto ano, um ótimo lugar para trabalhar
+Premiações GPTW, Brasil e Minas Gerais
+A gente pode falar bem da própria cultura à vontade. Melhor ainda é quando quem fala é o time. O Great Place to Work (GPTW) é uma consultoria global que ouve os funcionários para avaliar o ambiente de trabalho e, em 2026, a Rumo renovou o selo pelo quarto ano consecutivo.
+No mesmo ano, vieram três colocações:
+- 45º lugar entre as Melhores Empresas para Trabalhar no Brasil;
+- 10º em Minas Gerais;
+- 19º entre as empresas de tecnologia do país.
+Pavila Linhares e Bruno Heringer de Carvalho foram a São Paulo buscar os troféus do ranking nacional e do de tecnologia, que são do time inteiro.
+No nosso setor, isso tem um peso a mais, porque falta gente. Segundo a Brasscom, entre 2019 e 2024 o setor precisou de 665 mil novas contratações, e cerca de 465 mil pessoas se formaram na área. Com tanta vaga aberta, quem é bom escolhe onde quer ficar. Por isso, ouvir do próprio time que a Rumo é um bom lugar vale tanto quanto o troféu. É essa gente que está em cada projeto que vem a seguir.
+## Inteligência artificial: do teste para a rotina
+Minas Summit, estande Rumo
+No trabalho, o assunto favorito de 2026 foi a inteligência artificial, e a novidade da vez foram os agentes.
+E o que é um agente de IA? É um programa que não fica só na conversa: ele consulta um sistema, registra um pedido, avisa quem precisa agir. O interesse é grande, mas muita empresa ainda está no ensaio. Em uma pesquisa da Deloitte feita em 2025, 95% das empresas brasileiras ouvidas planejavam usar agentes em até dois anos, mas 58% tinham colocado em operação, no máximo, 20% dos projetos que testaram.
+A Rumo viu esse interesse crescer e começou por casa. Criamos o "Bate-papo online: IA & Vibe Coding", treinamentos internos para discutir tendências, novidades e ferramentas.
+Também colocamos muita coisa em prática. Neste ano, a gente criou agentes para clientes de diferentes áreas, conectados entre si e às tarefas do dia a dia de cada operação.
+Já são mais de 100 robôs criados e em operação, mais de 50 tarefas 100% automatizadas e mais de R$ 1 milhão em economia com automação.
+## Infraestrutura: quem sustenta tudo isso
+Criar com inteligência artificial ficou mais fácil. Manter no ar é outra história. Todo robô e todo agente depende de servidor, rede, banco de dados e controle de acesso. Se um deles falha, a automação para junto. Por isso, a infraestrutura é um setor primordial para qualquer empresa que queira usar IA de verdade.
+É esse o trabalho do nosso time, que cuida de servidores, redes, bancos de dados e ambientes em nuvem e dá suporte técnico a quem usa tudo isso. Em 2026, essa base ficou mais forte em segurança e continuidade.
+Na nossa central de monitoramento, as automações acompanham os ambientes em tempo real, notam quando algo sai do normal e chamam o time de infraestrutura antes que o problema cresça. A máquina avisa, e quem resolve é a gente.
+## A PriceFleet chegou a um mercado maior
+Expo ABLA 2026, participação PriceFleet
+A *PriceFleet* é a startup da Rumo que ajuda locadoras de veículos a definir o preço de cada contrato. Ela surgiu de uma lacuna do próprio setor: muita locadora ainda fazia essa conta em planilhas espalhadas ou na intuição, sem enxergar quanto o carro valeria no fim do contrato.
+Nosso time criou a plataforma do zero para resolver isso. Ela reúne dados do mercado, calcula custos e margem, projeta o valor de revenda do veículo e mostra se a proposta compensa antes de ser enviada.
+Em 2026, com dois anos completos e em ritmo acelerado, a PriceFleet alcançou uma nova fatia do mercado. Foram mais de 40 novos clientes, entre eles Stellantis e Mitsubishi Corporation, nomes de peso da indústria automotiva, que buscavam uma plataforma capaz de crescer junto com a operação. Para quem nasceu com a missão de aposentar planilhas, é um salto e tanto.
+## SGAE: a gestão da água sem papel
+Quem também cresceu foi o *SGAE*, nosso sistema de gestão de água e esgoto, feito para autarquias municipais e concessionárias de saneamento.
+Ele surgiu há mais de dez anos, para um setor que ainda dependia de papel. A leitura do hidrômetro era anotada à mão ou estimada, alguém digitava tudo no escritório e o boleto só saía dias depois. Para pedir uma segunda via, o morador enfrentava fila.
+De lá para cá, o SGAE ganhou muita coisa. Hoje, o leiturista registra a medição no celular, com foto do hidrômetro e localização, mesmo sem internet. O boleto é emitido no mesmo dia da leitura. E o morador pede segunda via, consulta débitos e recebe avisos de falta de água pelo WhatsApp.
+Em 2026, o sistema ganhou cliente e ampliou a cobertura. Na prática, o papel perdeu mais um pouco de espaço.
+## ISO 9001: a nossa qualidade agora tem certificado
+Auditoria externa, Rumo Soluções
+Troféu rende foto bonita. Processo, nem tanto. Mas a ISO 9001 foi uma das maiores mudanças do nosso ano, então merece o seu momento de fama.
+Em julho, encaramos a primeira auditoria de qualidade, e nenhuma área ficou de fora. Em setembro, veio a certificação internacional que reconhece os nossos padrões de qualidade. Ela cobre o que a gente faz todos os dias: desenvolver serviços de TI e automação, cuidar de sistemas e fornecer profissionais especializados.
+O principal objetivo da ISO 9001 é fazer a empresa entregar com qualidade de forma constante, atender ao que o cliente precisa e melhorar sempre. Para quem contrata a Rumo, isso traz previsibilidade: o cuidado é o mesmo em um sistema novo ou em um profissional alocado.
+No dia a dia, cada entrega passa por conferência e, se algo sai errado, a gente trata a causa em vez de só apagar o incêndio. Em tempos de IA, isso pesa ainda mais.
+Para a gente, a certificação é também um preparo. Com processos claros, fica mais seguro receber projetos maiores, crescer o time e adotar novas tecnologias. O certificado chegou, e o trabalho de melhorar continua todos os dias.
+## Rumo a 2027
+A Rumo termina 2026 mais madura do que começou. As nossas soluções chegaram a mais clientes, a inteligência artificial entrou de vez na rotina e a nossa gestão da qualidade conquistou uma certificação internacional.
+Para 2027, a gente espera uma inteligência artificial ainda mais presente no dia a dia das empresas.
+Com mais agentes trabalhando, uma pergunta ganha importância: quem cuida deles, com segurança, quando a empresa cresce? Esse é o papel que a Rumo quer cumprir, com agentes e automações feitos para a rotina de cada cliente e uma infraestrutura pronta para sustentar tudo.
+O outsourcing de TI caminha junto. Quanto mais tecnologia uma empresa adota, mais ela precisa de gente preparada para criar, cuidar e evoluir o que foi construído.
+A Rumo começou em 1997, na época dos mainframes, aqueles computadores enormes das grandes empresas. De lá para cá, a tecnologia mudou muitas vezes, e a gente mudou junto. O que não mudou foi o jeito Rumo de trabalhar: um time que gosta de estar junto, conhece o cliente e não abre mão de entregar bem feito.
+Compartilhe
+## Continue lendo
+Ver todos os artigos
+Outsourcing de TI
+### A vaga que não fecha, o sistema que cai de madrugada e o nome que você nunca pesquisou
+28 de setembro de 2026 8 min de leitura Inteligência Artificial
+### O modelo não conhece o seu projeto: RAG, fine-tuning e MCP no vibe coding
+25 de setembro de 2026 8 min de leitura
+Vamos conversar
+## Vamos escrever o próximo capítulo juntos?
+Conte o desafio da sua empresa. Um especialista da Rumo indica o caminho: outsourcing de TI, software, agentes de IA ou infraestrutura.
+Falar com um especialista Conheça a Rumo
 
 ---
 
@@ -1439,7 +1538,9 @@ Se alguma dessas respostas incomodou, vale olhar para o outsourcing com mais ate
 Compartilhe
 ## Continue lendo
 Ver todos os artigos
-Inteligência Artificial
+Rumo Soluções
+### Retrospectiva 2026: Rumo a 2027
+30 de dezembro de 2026 8 min de leitura Inteligência Artificial
 ### O modelo não conhece o seu projeto: RAG, fine-tuning e MCP no vibe coding
 25 de setembro de 2026 8 min de leitura
 Vamos conversar
@@ -1538,7 +1639,9 @@ As respostas costumam mostrar que o gargalo raramente está no modelo. Antes de 
 Compartilhe
 ## Continue lendo
 Ver todos os artigos
-Outsourcing de TI
+Rumo Soluções
+### Retrospectiva 2026: Rumo a 2027
+30 de dezembro de 2026 8 min de leitura Outsourcing de TI
 ### A vaga que não fecha, o sistema que cai de madrugada e o nome que você nunca pesquisou
 28 de setembro de 2026 8 min de leitura
 Vamos conversar

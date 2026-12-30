@@ -59,6 +59,13 @@ export const TEMAS = {
       texto: 'Um especialista avalia a sua infraestrutura e indica o que precisa de atenção, sem custo e sem compromisso.',
       primario: ['Solicitar diagnóstico gratuito', MAIL + 'Infraestrutura%20(blog)'], secundario: ['Conheça Infraestrutura', '../../servicos/infraestrutura/'] },
   },
+  rumo: {
+    nome: 'Rumo Soluções',
+    cta: { id: 'contato', hid: 'ctT', olho: 'Vamos conversar',
+      titulo: 'Vamos escrever <span class="ac">o próximo capítulo juntos?</span>',
+      texto: 'Conte o desafio da sua empresa. Um especialista da Rumo indica o caminho: outsourcing de TI, software, agentes de IA ou infraestrutura.',
+      primario: ['Falar com um especialista', MAIL + 'Blog%20da%20Rumo'], secundario: ['Conheça a Rumo', '../../sobre/'] },
+  },
 };
 
 // ---------------------------------------------------------------- leitura do .md
@@ -157,7 +164,8 @@ function base(raiz) {
     .replaceAll('href="../../blog/">Blog', 'href="../">Blog');
   return {
     css: trecho(':root{color-scheme:dark}', '/* ---------- S02 · hero') + '\n' + trecho('/* ---------- rodapé', '/* ---------- responsivo'),
-    corpo: trecho('</style></head><body>', '<header class="nav"').replace('</style></head><body>', ''),
+    // desde a E112 o otimizador grava os dados estruturados antes do </head>; o corpo começa no <body>
+    corpo: trecho('<body>', '<header class="nav"').replace('<body>', ''),
     menu: links(trecho('<header class="nav"', '<main id="top">').trimEnd()),
     rodape: links(trecho('<footer>', '</footer>', true)),
     js: trecho('<script src="https://cdn.jsdelivr.net/npm/lenis', '/* ---------- hero: a luz de cima'),
